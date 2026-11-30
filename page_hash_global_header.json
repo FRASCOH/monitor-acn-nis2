@@ -1,29 +1,48 @@
 {
-  "hash": "ff517c402ad511289d219852f0da4fe32a9a61a64116dd2bdfc58079645a8c47",
-  "last_check": "2026-11-30T03:42:40.304667+01:00",
-  "last_change_date": "2026-10-07T15:45:10.626324+02:00",
+  "hash": "3a08932377f4a3fcc2041e6d5a3c6add3e1b924b9ec33168edd3547f427e8d6f",
+  "last_check": "2026-11-30T13:19:48.639073+01:00",
+  "last_change_date": "2026-11-30T13:19:48.638959+01:00",
   "last_additions": [
-    "[HEADER] Divulgazione coordinata delle vulnerabilit\u00e0"
+    "[HEADER] redirect glossario csirt"
   ],
-  "last_removals": [],
-  "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"Divulgazione coordinata delle vulnerabilit\u00e0\".",
+  "last_removals": [
+    "[HEADER] Glossario"
+  ],
+  "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"redirect glossario csirt\".",
   "is_minor": true,
   "diff_blocks": [
     {
+      "type": "delete",
+      "context_pre": [
+        "[HEADER] Il Team dell'Agenzia per la risposta agli incidenti cyber",
+        "[HEADER] Scopri CSIRT Italia",
+        "[HEADER] Chi siamo"
+      ],
+      "before": [
+        "[HEADER] Glossario"
+      ],
+      "after": [],
+      "context_post": [
+        "[HEADER] Alert e Bollettini",
+        "[HEADER] Pubblicazioni",
+        "[HEADER] La settimana cibernetica"
+      ]
+    },
+    {
       "type": "insert",
       "context_pre": [
-        "[HEADER] Pubblicazioni",
-        "[HEADER] La settimana cibernetica",
-        "[HEADER] Operational Summary"
+        "[HEADER] Divulgazione coordinata delle vulnerabilit\u00e0",
+        "[HEADER] Feed Pubblico MISP",
+        "[HEADER] Domande frequenti"
       ],
       "before": [],
       "after": [
-        "[HEADER] Divulgazione coordinata delle vulnerabilit\u00e0"
+        "[HEADER] redirect glossario csirt"
       ],
       "context_post": [
-        "[HEADER] Feed Pubblico MISP",
-        "[HEADER] Domande frequenti",
-        "[HEADER] NCC Italia"
+        "[HEADER] NCC Italia",
+        "[HEADER] NCC Italia",
+        "[HEADER] L\u2019Agenzia \u00e8 Centro nazionale di coordinamento per l\u2019Italia (NCC) ai sensi del D.L. 14 giugno 2021, n. 82 e del Regolamento (UE) 2021/887."
       ]
     }
   ]

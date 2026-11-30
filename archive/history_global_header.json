@@ -1,5 +1,53 @@
 [
   {
+    "timestamp": "2026-11-30T13:19:48.638569+01:00",
+    "date_formatted": "30/11/2026 13:19",
+    "additions": [
+      "[HEADER] redirect glossario csirt"
+    ],
+    "removals": [
+      "[HEADER] Glossario"
+    ],
+    "is_minor": true,
+    "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"redirect glossario csirt\".",
+    "diff_blocks": [
+      {
+        "type": "delete",
+        "context_pre": [
+          "[HEADER] Il Team dell'Agenzia per la risposta agli incidenti cyber",
+          "[HEADER] Scopri CSIRT Italia",
+          "[HEADER] Chi siamo"
+        ],
+        "before": [
+          "[HEADER] Glossario"
+        ],
+        "after": [],
+        "context_post": [
+          "[HEADER] Alert e Bollettini",
+          "[HEADER] Pubblicazioni",
+          "[HEADER] La settimana cibernetica"
+        ]
+      },
+      {
+        "type": "insert",
+        "context_pre": [
+          "[HEADER] Divulgazione coordinata delle vulnerabilit\u00e0",
+          "[HEADER] Feed Pubblico MISP",
+          "[HEADER] Domande frequenti"
+        ],
+        "before": [],
+        "after": [
+          "[HEADER] redirect glossario csirt"
+        ],
+        "context_post": [
+          "[HEADER] NCC Italia",
+          "[HEADER] NCC Italia",
+          "[HEADER] L\u2019Agenzia \u00e8 Centro nazionale di coordinamento per l\u2019Italia (NCC) ai sensi del D.L. 14 giugno 2021, n. 82 e del Regolamento (UE) 2021/887."
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-10-07T15:45:10.626020+02:00",
     "date_formatted": "07/10/2026 15:45",
     "additions": [
