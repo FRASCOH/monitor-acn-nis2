@@ -6,7 +6,79 @@
     <atom:link href="https://frascoh.github.io/monitor-acn-nis2/feed.xml" rel="self" type="application/rss+xml" />
     <description>Monitoraggio in tempo reale delle variazioni normative ACN e Direttiva NIS2 in Italia.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 20 Nov 2026 11:27:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:51:34 +0100</lastBuildDate>
+    <item>
+      <title>[MEDIO] 📄 PDF: ISTAT_lista_AAPP_30settembre2025_def_2.pdf</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-pdf_39f9f139a9</link>
+      <guid isPermaLink="false">pdf_39f9f139a9-2026-12-01T20:51:34.437721+01:00</guid>
+      <pubDate>Tue, 01 Dec 2026 20:51:34 +0100</pubDate>
+      <description>Aggiornati i contenuti con novità relative a: "e comunitario (Regolamento UE n. 549/2013 sul Sistema Europeo dei Conti Nazionali e Regionali nell'Unione".
+Variazioni rilevate: +307 aggiunte / -307 rimozioni.
+Fonte ufficiale ACN: https://www.istat.it/wp-content/uploads/2022/10/ISTAT_lista_AAPP_30settembre2025_def_2.pdf</description>
+    </item>
+    <item>
+      <title>[MEDIO] 📄 PDF: ISTAT_lista_AAPP_30settembre2024.pdf</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-pdf_80b8113e88</link>
+      <guid isPermaLink="false">pdf_80b8113e88-2026-12-01T20:51:34.387425+01:00</guid>
+      <pubDate>Tue, 01 Dec 2026 20:51:34 +0100</pubDate>
+      <description>Aggiornati i contenuti con novità relative a: "L’elenco è compilato sulla base delle norme classificatorie e definitorie proprie del sistema statistico na...".
+Variazioni rilevate: +280 aggiunte / -280 rimozioni.
+Fonte ufficiale ACN: https://www.istat.it/wp-content/uploads/2022/10/ISTAT_lista_AAPP_30settembre2024.pdf</description>
+    </item>
+    <item>
+      <title>[MEDIO] 📄 PDF: RegolamentoCloud.pdf</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-pdf_403942e3c6</link>
+      <guid isPermaLink="false">pdf_403942e3c6-2026-12-01T20:51:33.664819+01:00</guid>
+      <pubDate>Tue, 01 Dec 2026 20:51:33 +0100</pubDate>
+      <description>Pubblicato nuovo decreto: "decreto-legge n. 179 del 2012, i siti che ospitano reti e sistemi informativi atti alla".
+Variazioni rilevate: +2607 aggiunte / -1895 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/documents/20119/111690/RegolamentoCloud.pdf</description>
+    </item>
+    <item>
+      <title>[MEDIO] 📄 PDF: 1642754054-all1det307acn.pdf</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-pdf_9a28ca48f3</link>
+      <guid isPermaLink="false">pdf_9a28ca48f3-2026-12-01T20:51:23.115175+01:00</guid>
+      <pubDate>Tue, 01 Dec 2026 20:51:23 +0100</pubDate>
+      <description>Aggiornati i contenuti con novità relative a: "“AGGIORNAMENTO DEGLI ULTERIORI LIVELLI MINIMI DI SICUREZZA, CAPACITÀ".
+Variazioni rilevate: +3532 aggiunte / -135 rimozioni.
+Fonte ufficiale ACN: https://assets.innovazione.gov.it/1642754054-all1det307acn.pdf</description>
+    </item>
+    <item>
+      <title>[MEDIO] 📄 PDF: 1642694063-det_306_all1_20220118_modello.pdf</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-pdf_cb7f4eec7e</link>
+      <guid isPermaLink="false">pdf_cb7f4eec7e-2026-12-01T20:51:22.329741+01:00</guid>
+      <pubDate>Tue, 01 Dec 2026 20:51:22 +0100</pubDate>
+      <description>Aggiornati i contenuti con novità relative a: "DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIONE".
+Variazioni rilevate: +109 aggiunte / -82 rimozioni.
+Fonte ufficiale ACN: https://assets.innovazione.gov.it/1642694063-det_306_all1_20220118_modello.pdf</description>
+    </item>
+    <item>
+      <title>ACN Atti Generali</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-atti_generali</link>
+      <guid isPermaLink="false">atti_generali-2026-11-27T20:55:20.278077+01:00</guid>
+      <pubDate>Fri, 27 Nov 2026 20:55:20 +0100</pubDate>
+      <description>Aggiornati i contenuti con novità relative a: "Ammontare complessivo dei debiti".
+Variazioni rilevate: +1 aggiunte / -0 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/atti-generali</description>
+    </item>
+    <item>
+      <title>NIS: Notizie Ed Eventi</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-nis_notizie_ed_eventi</link>
+      <guid isPermaLink="false">nis_notizie_ed_eventi-2026-11-26T20:53:42.896613+01:00</guid>
+      <pubDate>Thu, 26 Nov 2026 20:53:42 +0100</pubDate>
+      <description>Aggiornati i contenuti con novità relative a: "ACN avvia un ciclo di incontri con i settori critici NIS".
+Variazioni rilevate: +10 aggiunte / -6 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/nis/notizie-ed-eventi</description>
+    </item>
+    <item>
+      <title>NIS Home</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-nis_home</link>
+      <guid isPermaLink="false">nis_home-2026-11-26T20:53:01.669382+01:00</guid>
+      <pubDate>Thu, 26 Nov 2026 20:53:01 +0100</pubDate>
+      <description>Aggiornati i contenuti con novità relative a: "ACN avvia un ciclo di incontri con i settori critici NIS".
+Variazioni rilevate: +3 aggiunte / -3 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/nis</description>
+    </item>
     <item>
       <title>ACN Atti Generali</title>
       <link>https://frascoh.github.io/monitor-acn-nis2/#card-atti_generali</link>

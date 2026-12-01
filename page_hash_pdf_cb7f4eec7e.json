@@ -1,10 +1,673 @@
 {
-  "hash": "0d3103827487dbd25bbf7d78e35653725ee6d889eb20d1b30c400a52a5ff7b7f",
-  "last_check": "2026-12-01T03:36:06.498107+01:00",
-  "last_change_date": null,
-  "last_additions": [],
-  "last_removals": [],
-  "ai_summary": "",
+  "hash": "e801185fc6a7b587348cb7a1f22ff96b1e396e547b9cea18414597d2fad81bf9",
+  "last_check": "2026-12-01T20:51:22.330579+01:00",
+  "last_change_date": "2026-12-01T20:51:22.330448+01:00",
+  "last_additions": [
+    "1",
+    "Allegato 1",
+    "DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIONE",
+    "(Articolo 4 del Regolamento adottato dall\u2019Agenzia per l\u2019Italia Digitale, ai sensi dell\u2019articolo 33-",
+    "septies, comma 4, del decreto-legge 18 ottobre 2012, n. 179, convertito, con modificazioni, dalla",
+    "1. Ai fini del presente documento si intende per:",
+    "a.",
+    "ACN, l\u2019Agenzia per la cybersicurezza nazionale, di cui al decreto-legge 14 giugno",
+    "2021, n. 82, convertito, con modificazioni, dalla legge 4 agosto 2021, n. 109;",
+    "b.",
+    "DTD, il Dipartimento per la trasformazione digitale della Presidenza del Consiglio dei",
+    "c.",
+    "Regolamento, il regolamento di cui all\u2019articolo 33-septies, comma 4, del decreto legge",
+    "18 ottobre 2012, n. 179, convertito, con modificazioni, dalla legge 17 dicembre 2012,",
+    "n. 221, recante \u201clivelli minimi di sicurezza, capacit\u00e0 elaborativa, risparmio energetico",
+    "e affidabilit\u00e0 delle infrastrutture digitali per la PA e le caratteristiche di qualit\u00e0,",
+    "sicurezza, performance e scalabilit\u00e0, portabilit\u00e0 dei servizi cloud per la pubblica",
+    "amministrazione, le modalit\u00e0 di migrazione nonch\u00e9 le modalit\u00e0 di qualificazione dei",
+    "servizi cloud per la pubblica amministrazione\u201d, adottato dall\u2019 AgID con",
+    "d.",
+    "Amministrazioni centrali, le amministrazioni centrali individuate dall\u2019articolo 1,",
+    "e.",
+    "Amministrazioni locali, le amministrazioni locali individuate dall\u2019articolo 1, comma",
+    "f.",
+    "Amministrazioni, le amministrazioni centrali di cui alla lettera d) e le amministrazioni",
+    "g.",
+    "Dati dell\u2019amministrazione, le informazioni trattate dall\u2019amministrazione, o da terzi",
+    "h.",
+    "Dati digitali dell\u2019amministrazione, trattati tramite reti e sistemi informativi",
+    "dell\u2019amministrazione o tramite reti e sistemi informativi di terzi per conto",
+    "i.",
+    "Servizi",
+    "dell\u2019amministrazione,",
+    "servizi",
+    "erogati",
+    "verso",
+    "terzi",
+    "o",
+    "internamente",
+    "j.",
+    "Servizi digitali dell\u2019amministrazione, servizi informatici erogati tramite reti e sistemi",
+    "informativi dell\u2019amministrazione o tramite reti e sistemi informativi di terzi per conto",
+    "dell\u2019amministrazione, verso terzi, internamente all\u2019amministrazione o a supporto di",
+    "servizi dell\u2019amministrazione, ad esclusione dei servizi ICT di base;",
+    "k.",
+    "Servizi ICT di base, servizi informatici erogati tramite reti e sistemi informativi a",
+    "l.",
+    "Piattaforma digitale, la piattaforma digitale messa a disposizione dal DTD, entro il 30",
+    "maggio 2022, per le attivit\u00e0 inerenti il PNRR.",
+    "Il presente documento definisce, in conformit\u00e0 alle previsioni di cui all\u2019articolo 4 del",
+    "Regolamento, un modello per la predisposizione e l\u2019aggiornamento dell\u2019elenco e della",
+    "la relativa modalit\u00e0 di trasmissione all\u2019ACN ai fini della verifica di conformit\u00e0 di cui",
+    "all\u2019articolo 5 del Regolamento.",
+    "(Predisposizione e trasmissione dell\u2019elenco e della classificazione)",
+    "1. Il modello per la predisposizione dell\u2019elenco e della classificazione dei dati digitali e",
+    "dei servizi digitali della pubblica amministrazione prevede \u00e8 basato sulla compilazione",
+    "di un questionario elaborato dall\u2019ACN, d\u2019intesa con il DTD, al fine di agevolare le",
+    "pubbliche",
+    "amministrazioni",
+    "nell\u2019analisi",
+    "guidata",
+    "e",
+    "semplificata",
+    "dell\u2019impatto",
+    "dell\u2019eventuale compromissione dei propri dati e dei servizi sotto il profilo della",
+    "2. Il questionario di cui al comma 1 \u00e8 reso disponibile tramite i canali di comunicazione",
+    "dell\u2019ACN e del DTD e, al pari del presente modello, nel rispetto di quanto previsto",
+    "dall\u2019articolo 4, comma 3, del Regolamento, \u00e8 aggiornato su base periodica almeno una",
+    "3. L\u2019ACN, d\u2019intesa con il DTD, pu\u00f2 predisporre, per gruppi di amministrazioni",
+    "4. Nell\u2019ipotesi prevista dal comma 3, le amministrazioni che appartengono al gruppo",
+    "omogeneo individuato dall\u2019ACN, d\u2019intesa con il DTD, prendono visione dell\u2019elenco",
+    "predefinito e della relativa classificazione pubblicati nella sezione dedicata della",
+    "piattaforma digitale e, tramite le funzionalit\u00e0 offerte dalla stessa piattaforma digitale,",
+    "a. accettare, nei termini previsti dall\u2019articolo 5, comma 1, del Regolamento, l\u2019elenco",
+    "predefinito e la relativa classificazione. In tal caso l\u2019elenco e la classificazione di",
+    "cui all\u2019articolo 3 del Regolamento si intendono convalidati ai sensi dell\u2019articolo 5,",
+    "b. aggiornare l\u2019elenco predefinito e la relativa classificazione se non trattano tutti i",
+    "dati e i servizi che non sono trattati. L\u2019aggiornamento dell\u2019elenco e della",
+    "classificazione \u00e8 trasmesso all\u2019ACN, nei termini previsti dall\u2019articolo 5, comma 1,",
+    "del Regolamento e mediante la piattaforma digitale, per la verifica di conformit\u00e0",
+    "c. ampliare l\u2019elenco predefinito e la relativa classificazione se trattano dati e servizi",
+    "non previsti. In tal caso l\u2019elenco ampliato \u00e8 trasmesso all\u2019ACN, nei termini previsti",
+    "dall\u2019articolo 5, comma 1, del Regolamento e mediante la piattaforma digitale,",
+    "unitamente al questionario di cui al comma 1 compilato in ogni sua parte per ogni",
+    "dato e servizio trattato e non presente nell\u2019elencazione. L\u2019elenco ampliato e il",
+    "questionario sono soggetti alla verifica di conformit\u00e0 di cui all\u2019articolo 5, comma",
+    "3",
+    "d. rifiutare l\u2019elenco predefinito e la relativa classificazione se, in ragione di",
+    "documentate motivazioni, gli stessi non sono ritenuti idonei per il contesto di",
+    "riferimento. In tal caso l\u2019amministrazione trasmette all\u2019ACN, nei termini previsti",
+    "dall\u2019articolo 5, comma 1, del Regolamento e mediante la piattaforma digitale, il",
+    "questionario di cui al comma 1, compilato in ogni sua parte per ogni dato e servizio",
+    "trattato, unitamente alla documentazione a supporto del rifiuto dell\u2019elenco",
+    "predefinito e della relativa classificazione. Il questionario \u00e8 soggetto alla verifica",
+    "di conformit\u00e0 di cui all\u2019articolo 5, comma 3, del Regolamento.",
+    "5. Le amministrazioni, fatto salvo quanto previsto dai commi 3 e 4, trasmettono all\u2019ACN,",
+    "piattaforma digitale, il questionario di cui al comma 1, compilato in ogni sua parte per",
+    "ogni dato e servizio trattato, unitamente alla classificazione che scaturisce dalla sua",
+    "6. Le amministrazioni, ai sensi di quanto previsto dall\u2019articolo 5, comma 2, del",
+    "Regolamento, aggiornano l\u2019elenco e la classificazione dei dati e dei servizi digitali di",
+    "cui all\u2019articolo 3 dello stesso Regolamento e li trasmettono all\u2019ACN con le modalit\u00e0",
+    "previste ai commi 4 e 5, in presenza di dati e servizi ulteriori rispetto a quelli gi\u00e0 oggetto",
+    "1. Al fine di predisporre l\u2019elenco predefinito e la relativa classificazione di cui all\u2019articolo 3,",
+    "articolo 3, l\u2019ACN, d\u2019intesa con il DTD, pu\u00f2 sottoporre a gruppi rappresentativi di",
+    "amministrazioni omogenee, il questionario di cui all\u2019articolo 3, comma 1. Le",
+    "2. Le amministrazioni, per la trasmissione all\u2019ACN dell\u2019elenco e della classificazione dei dati",
+    "e dei servizi di cui all\u2019articolo 3 del Regolamento mediante la piattaforma digitale,",
+    "utilizzano il questionario di cui al comma 1 o, nei casi previsti dall\u2019articolo 3, comma 5,",
+    "in funzione della piattaforma digitale comunicata tramite i canali di comunicazione"
+  ],
+  "last_removals": [
+    "1 Allegato 1",
+    "DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIO NE",
+    "(Articolo 4 del Regolamento adottato dall\u2019Agenzia p er l\u2019Italia Digitale, ai sensi dell\u2019articolo 33-",
+    "septies, comma 4, del decreto-legge 18 ottobre 2012 , n. 179 , convertito, con modificazioni, dalla",
+    "1.  Ai fini del presente documento si intende per:",
+    "a.  ACN, l\u2019Agenzia per la cybersicurezza nazionale, di cui al decreto-legge 14 giugno",
+    "2021, n. 82, convertito, con modificazioni, dalla l egge 4 agosto 2021, n. 109 ;",
+    "b.  DTD, il Dipartimento per la trasformazione digitale  della Presidenza del Consiglio dei",
+    "c.  Regolamento, il regolamento di cui all\u2019articolo 33- septies, comma 4, del decreto legge",
+    "18 ottobre 2012, n. 179, convertito, con modificazi oni, dalla legge 17 dicembre 2012,",
+    "n. 221, recante \u201clivelli minimi di sicurezza, capac it\u00e0 elaborativa, risparmio energetico",
+    "e affidabilit\u00e0 delle infrastrutture digitali per la  PA e le caratteristiche di qualit\u00e0,",
+    "sicurezza, performance e scalabilit\u00e0, portabilit\u00e0 d ei servizi cloud per la pubblica",
+    "amministrazione, le modalit\u00e0 di migrazione nonch\u00e9 l e modalit\u00e0 di qualificazione dei",
+    "servizi cloud per la pubblica amministrazione\u201d, ado ttato dall\u2019 AgID con",
+    "d.  Amministrazioni centrali, le amministrazioni centra li individuate dall\u2019articolo 1,",
+    "e.  Amministrazioni locali, le amministrazioni locali i ndividuate dall\u2019articolo 1, comma",
+    "f.  Amministrazioni, le amministrazioni centrali di cui  alla lettera d) e le amministrazioni",
+    "g.  Dati dell\u2019amministrazione, le informazioni trattate  dall\u2019amministrazione, o da terzi",
+    "h.  Dati digitali dell\u2019amministrazione, trattati tramit e reti e sistemi informativi",
+    "dell\u2019amministrazione o tramite reti e sistemi infor mativi di terzi per conto",
+    "i.  Servizi dell\u2019amministrazione, servizi erogati verso  terzi o internamente",
+    "j.  Servizi digitali dell\u2019amministrazione, servizi info rmatici erogati tramite reti e sistemi",
+    "informativi dell\u2019amministrazione o tramite reti e s istemi informativi di terzi per conto",
+    "dell\u2019amministrazione, verso terzi, internamente all \u2019amministrazione o a supporto di",
+    "servizi dell\u2019amministrazione, ad esclusione dei ser vizi ICT di base;",
+    "k.  Servizi ICT di base, servizi informatici erogati tr amite reti e sistemi informativi a",
+    "l.  Piattaforma digitale, la piattaforma digitale messa  a disposizione dal DTD , entro il 30",
+    "maggio 2022,  per le attivit\u00e0 inerenti il PNRR.",
+    "Il presente  documento definisce, in conformit\u00e0 alle previsioni  di cui all\u2019articolo 4 del",
+    "Regolamento, un modello per la predisposizione e l\u2019 aggiornamento dell\u2019elenco e della",
+    "la relativa modalit\u00e0 di trasmissione all\u2019ACN ai fin i della verifica di conformit\u00e0 di cui",
+    "all\u2019articolo 5 del Regolamento .",
+    "(Predisposizione e trasmissione dell\u2019elenco e della  classificazione)",
+    "1.  Il modello per la predisposizione dell\u2019elenco e del la classificazione dei dati digitali e",
+    "dei servizi digitali della pubblica amministrazione  prevede \u00e8 basato sulla compilazione",
+    "di un questionario elaborato dall\u2019ACN, d\u2019intesa con  il DTD, al fine di agevolare le",
+    "pubbliche amministrazioni nell\u2019analisi guidata e se mplificata dell\u2019impatto",
+    "dell\u2019eventuale compromissione dei propri dati e dei  servizi sotto il profilo della",
+    "2.  Il questionario di cui al comma 1 \u00e8 reso disponibil e tramite i canali di comunicazione",
+    "dell\u2019ACN e del DTD e, al pari del presente modello,  nel rispetto di quanto previsto",
+    "dall\u2019articolo 4, comma 3, del Regolamento, \u00e8 aggior nato su base periodica almeno una",
+    "3.  L\u2019ACN, d\u2019intesa con il DTD, pu\u00f2 predisporre, per gr uppi di amministrazioni",
+    "4.  Nell\u2019ipotesi prevista dal comma 3, le amministrazio ni che appartengono al gruppo",
+    "omogeneo individuato dall\u2019ACN, d\u2019intesa con il DTD,  prendono visione dell\u2019elenco",
+    "predefinito e della relativa classificazione pubbli cati nella sezione dedicata della",
+    "piattaforma digitale e, tramite le funzionalit\u00e0 off erte dalla stessa piattaforma digitale,",
+    "a.   accettare, nei termini previsti dall\u2019articolo 5, c omma 1, del Regolamento, l\u2019elenco",
+    "predefinito e la relativa classificazione. In tal c aso l\u2019elenco e la classificazione di",
+    "cui all\u2019articolo 3 del Regolamento si intendono con validati ai sensi dell\u2019articolo 5,",
+    "b. aggiornare l\u2019elenco predefinito e la relativa cl assificazione se non trattano tutti i",
+    "dati e i servizi che non sono trattati. L\u2019aggiornam ento dell\u2019elenco e della",
+    "classificazione \u00e8 trasmesso all\u2019ACN, nei termini pr evisti dall\u2019articolo 5, comma 1,",
+    "del Regolamento e mediante la piattaforma digitale,  per la verifica di conformit\u00e0",
+    "c.   ampliare l\u2019elenco predefinito e la relativa classi ficazione se trattano dati e servizi",
+    "non previsti. In tal caso l\u2019elenco ampliato \u00e8 trasm esso all\u2019ACN, nei termini previsti",
+    "dall\u2019articolo 5, comma 1, del Regolamento e mediant e la piattaforma digitale,",
+    "unitamente al questionario di cui al comma 1 compil ato in ogni sua parte per ogni",
+    "dato e servizio trattato e non presente nell\u2019elenca zione. L\u2019elenco ampliato e il",
+    "questionario sono soggetti alla verifica di conform it\u00e0 di cui all\u2019articolo 5, comma",
+    "3 d. rifiutare l\u2019elenco predefinito e la relativa cla ssificazione se, in ragione di",
+    "documentate motivazioni, gli stessi non sono ritenu ti idonei per il contesto di",
+    "riferimento. In tal caso l\u2019amministrazione trasmett e all\u2019ACN, nei termini previsti",
+    "dall\u2019articolo 5, comma 1, del Regolamento e mediant e la piattaforma digitale, il",
+    "questionario di cui al comma 1, compilato in ogni s ua parte per ogni dato e servizio",
+    "trattato, unitamente alla documentazione a supporto  del rifiuto dell\u2019elenco",
+    "predefinito e della relativa classificazione. Il qu estionario \u00e8 soggetto alla verifica",
+    "di conformit\u00e0 di cui all\u2019articolo 5, comma 3, del R egolamento.",
+    "5.  Le amministrazioni, fatto salvo quanto previsto dai  commi 3 e 4, trasmettono all\u2019ACN,",
+    "piattaforma digitale, il questionario di cui al com ma 1, compilato in ogni sua parte per",
+    "ogni dato e servizio trattato, unitamente alla clas sificazione che scaturisce dalla sua",
+    "6.  Le amministrazioni, ai sensi di quanto previsto dal l\u2019articolo 5, comma 2, del",
+    "Regolamento, aggiornano l\u2019elenco e la classificazio ne dei dati e dei servizi digitali di",
+    "cui all\u2019articolo 3 dello stesso Regolamento e li tr asmettono all\u2019ACN con le modalit\u00e0",
+    "previste ai commi 4 e 5, in presenza di dati e serv izi ulteriori rispetto a quelli gi\u00e0 oggetto",
+    "1.  Al fine di predisporre l\u2019elenco predefinito e la re lativa classificazione di cui all\u2019articolo 3,",
+    "articolo 3, l\u2019ACN, d\u2019intesa con il DTD, pu\u00f2 sottopo rre a gruppi rappresentativi di",
+    "amministrazioni omogenee, il questionario di cui al l\u2019articolo 3, comma 1. Le",
+    "2.  Le amministrazioni, per la trasmissione all\u2019ACN del l\u2019elenco e della classificazione dei dati",
+    "e dei servizi di cui all\u2019articolo 3 del Regolamento  mediante la piattaforma digitale,",
+    "utilizzano il questionario di cui al comma 1 o, nei  casi previsti dall\u2019articolo 3, comma 5,",
+    "in funzione della piattaforma digitale comunicata t ramite i canali di comunicazione"
+  ],
+  "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIONE\".",
   "is_minor": false,
-  "diff_blocks": []
+  "diff_blocks": [
+    {
+      "type": "replace",
+      "context_pre": [],
+      "before": [
+        "1 Allegato 1"
+      ],
+      "after": [
+        "1",
+        "Allegato 1"
+      ],
+      "context_post": [
+        "MODELLO PER LA PREDISPOSIZIONE DELL\u2019ELENCO E DELLA CLASSIFICAZIONE",
+        "DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIO NE",
+        "(Articolo 4 del Regolamento adottato dall\u2019Agenzia p er l\u2019Italia Digitale, ai sensi dell\u2019articolo 33-"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "1 Allegato 1",
+        "MODELLO PER LA PREDISPOSIZIONE DELL\u2019ELENCO E DELLA CLASSIFICAZIONE"
+      ],
+      "before": [
+        "DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIO NE",
+        "(Articolo 4 del Regolamento adottato dall\u2019Agenzia p er l\u2019Italia Digitale, ai sensi dell\u2019articolo 33-",
+        "septies, comma 4, del decreto-legge 18 ottobre 2012 , n. 179 , convertito, con modificazioni, dalla"
+      ],
+      "after": [
+        "DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIONE",
+        "(Articolo 4 del Regolamento adottato dall\u2019Agenzia per l\u2019Italia Digitale, ai sensi dell\u2019articolo 33-",
+        "septies, comma 4, del decreto-legge 18 ottobre 2012, n. 179, convertito, con modificazioni, dalla"
+      ],
+      "context_post": [
+        "legge 17 dicembre 2012, n. 221)",
+        "Articolo 1",
+        "(Definizioni)"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "legge 17 dicembre 2012, n. 221)",
+        "Articolo 1",
+        "(Definizioni)"
+      ],
+      "before": [
+        "1.  Ai fini del presente documento si intende per:",
+        "a.  ACN, l\u2019Agenzia per la cybersicurezza nazionale, di cui al decreto-legge 14 giugno",
+        "2021, n. 82, convertito, con modificazioni, dalla l egge 4 agosto 2021, n. 109 ;",
+        "b.  DTD, il Dipartimento per la trasformazione digitale  della Presidenza del Consiglio dei"
+      ],
+      "after": [
+        "1. Ai fini del presente documento si intende per:",
+        "a.",
+        "ACN, l\u2019Agenzia per la cybersicurezza nazionale, di cui al decreto-legge 14 giugno",
+        "2021, n. 82, convertito, con modificazioni, dalla legge 4 agosto 2021, n. 109;",
+        "b.",
+        "DTD, il Dipartimento per la trasformazione digitale della Presidenza del Consiglio dei"
+      ],
+      "context_post": [
+        "ministri;",
+        "c.  Regolamento, il regolamento di cui all\u2019articolo 33- septies, comma 4, del decreto legge",
+        "18 ottobre 2012, n. 179, convertito, con modificazi oni, dalla legge 17 dicembre 2012,"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "2021, n. 82, convertito, con modificazioni, dalla l egge 4 agosto 2021, n. 109 ;",
+        "b.  DTD, il Dipartimento per la trasformazione digitale  della Presidenza del Consiglio dei",
+        "ministri;"
+      ],
+      "before": [
+        "c.  Regolamento, il regolamento di cui all\u2019articolo 33- septies, comma 4, del decreto legge",
+        "18 ottobre 2012, n. 179, convertito, con modificazi oni, dalla legge 17 dicembre 2012,",
+        "n. 221, recante \u201clivelli minimi di sicurezza, capac it\u00e0 elaborativa, risparmio energetico",
+        "e affidabilit\u00e0 delle infrastrutture digitali per la  PA e le caratteristiche di qualit\u00e0,",
+        "sicurezza, performance e scalabilit\u00e0, portabilit\u00e0 d ei servizi cloud per la pubblica",
+        "amministrazione, le modalit\u00e0 di migrazione nonch\u00e9 l e modalit\u00e0 di qualificazione dei",
+        "servizi cloud per la pubblica amministrazione\u201d, ado ttato dall\u2019 AgID con"
+      ],
+      "after": [
+        "c.",
+        "Regolamento, il regolamento di cui all\u2019articolo 33-septies, comma 4, del decreto legge",
+        "18 ottobre 2012, n. 179, convertito, con modificazioni, dalla legge 17 dicembre 2012,",
+        "n. 221, recante \u201clivelli minimi di sicurezza, capacit\u00e0 elaborativa, risparmio energetico",
+        "e affidabilit\u00e0 delle infrastrutture digitali per la PA e le caratteristiche di qualit\u00e0,",
+        "sicurezza, performance e scalabilit\u00e0, portabilit\u00e0 dei servizi cloud per la pubblica",
+        "amministrazione, le modalit\u00e0 di migrazione nonch\u00e9 le modalit\u00e0 di qualificazione dei",
+        "servizi cloud per la pubblica amministrazione\u201d, adottato dall\u2019 AgID con"
+      ],
+      "context_post": [
+        "Determinazione n. 628/2021 del 15 dicembre 2021;",
+        "d.  Amministrazioni centrali, le amministrazioni centra li individuate dall\u2019articolo 1,",
+        "comma 3, della legge 31 dicembre 2009, n. 196;"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "amministrazione, le modalit\u00e0 di migrazione nonch\u00e9 l e modalit\u00e0 di qualificazione dei",
+        "servizi cloud per la pubblica amministrazione\u201d, ado ttato dall\u2019 AgID con",
+        "Determinazione n. 628/2021 del 15 dicembre 2021;"
+      ],
+      "before": [
+        "d.  Amministrazioni centrali, le amministrazioni centra li individuate dall\u2019articolo 1,"
+      ],
+      "after": [
+        "d.",
+        "Amministrazioni centrali, le amministrazioni centrali individuate dall\u2019articolo 1,"
+      ],
+      "context_post": [
+        "comma 3, della legge 31 dicembre 2009, n. 196;",
+        "e.  Amministrazioni locali, le amministrazioni locali i ndividuate dall\u2019articolo 1, comma",
+        "3, della legge 31 dicembre 2009, n. 196;"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "Determinazione n. 628/2021 del 15 dicembre 2021;",
+        "d.  Amministrazioni centrali, le amministrazioni centra li individuate dall\u2019articolo 1,",
+        "comma 3, della legge 31 dicembre 2009, n. 196;"
+      ],
+      "before": [
+        "e.  Amministrazioni locali, le amministrazioni locali i ndividuate dall\u2019articolo 1, comma"
+      ],
+      "after": [
+        "e.",
+        "Amministrazioni locali, le amministrazioni locali individuate dall\u2019articolo 1, comma"
+      ],
+      "context_post": [
+        "3, della legge 31 dicembre 2009, n. 196;",
+        "f.  Amministrazioni, le amministrazioni centrali di cui  alla lettera d) e le amministrazioni",
+        "locali di cui alla lettera e);"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "comma 3, della legge 31 dicembre 2009, n. 196;",
+        "e.  Amministrazioni locali, le amministrazioni locali i ndividuate dall\u2019articolo 1, comma",
+        "3, della legge 31 dicembre 2009, n. 196;"
+      ],
+      "before": [
+        "f.  Amministrazioni, le amministrazioni centrali di cui  alla lettera d) e le amministrazioni"
+      ],
+      "after": [
+        "f.",
+        "Amministrazioni, le amministrazioni centrali di cui alla lettera d) e le amministrazioni"
+      ],
+      "context_post": [
+        "locali di cui alla lettera e);",
+        "g.  Dati dell\u2019amministrazione, le informazioni trattate  dall\u2019amministrazione, o da terzi",
+        "per conto dell\u2019amministrazione."
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "3, della legge 31 dicembre 2009, n. 196;",
+        "f.  Amministrazioni, le amministrazioni centrali di cui  alla lettera d) e le amministrazioni",
+        "locali di cui alla lettera e);"
+      ],
+      "before": [
+        "g.  Dati dell\u2019amministrazione, le informazioni trattate  dall\u2019amministrazione, o da terzi"
+      ],
+      "after": [
+        "g.",
+        "Dati dell\u2019amministrazione, le informazioni trattate dall\u2019amministrazione, o da terzi"
+      ],
+      "context_post": [
+        "per conto dell\u2019amministrazione.",
+        "h.  Dati digitali dell\u2019amministrazione, trattati tramit e reti e sistemi informativi",
+        "dell\u2019amministrazione o tramite reti e sistemi infor mativi di terzi per conto"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "locali di cui alla lettera e);",
+        "g.  Dati dell\u2019amministrazione, le informazioni trattate  dall\u2019amministrazione, o da terzi",
+        "per conto dell\u2019amministrazione."
+      ],
+      "before": [
+        "h.  Dati digitali dell\u2019amministrazione, trattati tramit e reti e sistemi informativi",
+        "dell\u2019amministrazione o tramite reti e sistemi infor mativi di terzi per conto"
+      ],
+      "after": [
+        "h.",
+        "Dati digitali dell\u2019amministrazione, trattati tramite reti e sistemi informativi",
+        "dell\u2019amministrazione o tramite reti e sistemi informativi di terzi per conto"
+      ],
+      "context_post": [
+        "dell\u2019amministrazione;",
+        "i.  Servizi dell\u2019amministrazione, servizi erogati verso  terzi o internamente",
+        "all\u2019amministrazione;"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "h.  Dati digitali dell\u2019amministrazione, trattati tramit e reti e sistemi informativi",
+        "dell\u2019amministrazione o tramite reti e sistemi infor mativi di terzi per conto",
+        "dell\u2019amministrazione;"
+      ],
+      "before": [
+        "i.  Servizi dell\u2019amministrazione, servizi erogati verso  terzi o internamente"
+      ],
+      "after": [
+        "i.",
+        "Servizi",
+        "dell\u2019amministrazione,",
+        "servizi",
+        "erogati",
+        "verso",
+        "terzi",
+        "o",
+        "internamente"
+      ],
+      "context_post": [
+        "all\u2019amministrazione;",
+        "j.  Servizi digitali dell\u2019amministrazione, servizi info rmatici erogati tramite reti e sistemi",
+        "informativi dell\u2019amministrazione o tramite reti e s istemi informativi di terzi per conto"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "dell\u2019amministrazione;",
+        "i.  Servizi dell\u2019amministrazione, servizi erogati verso  terzi o internamente",
+        "all\u2019amministrazione;"
+      ],
+      "before": [
+        "j.  Servizi digitali dell\u2019amministrazione, servizi info rmatici erogati tramite reti e sistemi",
+        "informativi dell\u2019amministrazione o tramite reti e s istemi informativi di terzi per conto",
+        "dell\u2019amministrazione, verso terzi, internamente all \u2019amministrazione o a supporto di",
+        "servizi dell\u2019amministrazione, ad esclusione dei ser vizi ICT di base;",
+        "k.  Servizi ICT di base, servizi informatici erogati tr amite reti e sistemi informativi a"
+      ],
+      "after": [
+        "j.",
+        "Servizi digitali dell\u2019amministrazione, servizi informatici erogati tramite reti e sistemi",
+        "informativi dell\u2019amministrazione o tramite reti e sistemi informativi di terzi per conto",
+        "dell\u2019amministrazione, verso terzi, internamente all\u2019amministrazione o a supporto di",
+        "servizi dell\u2019amministrazione, ad esclusione dei servizi ICT di base;",
+        "k.",
+        "Servizi ICT di base, servizi informatici erogati tramite reti e sistemi informativi a"
+      ],
+      "context_post": [
+        "supporto di servizi digitali dell\u2019amministrazione, quali i servizi infrastrutturali ICT, i",
+        "servizi di sicurezza ICT e la connettivit\u00e0;",
+        "l.  Piattaforma digitale, la piattaforma digitale messa  a disposizione dal DTD , entro il 30"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "k.  Servizi ICT di base, servizi informatici erogati tr amite reti e sistemi informativi a",
+        "supporto di servizi digitali dell\u2019amministrazione, quali i servizi infrastrutturali ICT, i",
+        "servizi di sicurezza ICT e la connettivit\u00e0;"
+      ],
+      "before": [
+        "l.  Piattaforma digitale, la piattaforma digitale messa  a disposizione dal DTD , entro il 30",
+        "maggio 2022,  per le attivit\u00e0 inerenti il PNRR."
+      ],
+      "after": [
+        "l.",
+        "Piattaforma digitale, la piattaforma digitale messa a disposizione dal DTD, entro il 30",
+        "maggio 2022, per le attivit\u00e0 inerenti il PNRR."
+      ],
+      "context_post": [
+        "2",
+        "Articolo 2",
+        "(Finalit\u00e0 e oggetto)"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "2",
+        "Articolo 2",
+        "(Finalit\u00e0 e oggetto)"
+      ],
+      "before": [
+        "Il presente  documento definisce, in conformit\u00e0 alle previsioni  di cui all\u2019articolo 4 del",
+        "Regolamento, un modello per la predisposizione e l\u2019 aggiornamento dell\u2019elenco e della"
+      ],
+      "after": [
+        "Il presente documento definisce, in conformit\u00e0 alle previsioni di cui all\u2019articolo 4 del",
+        "Regolamento, un modello per la predisposizione e l\u2019aggiornamento dell\u2019elenco e della"
+      ],
+      "context_post": [
+        "classificazione dei dati e dei servizi digitali di cui all\u2019articolo 3 del Regolamento, nonch\u00e9",
+        "la relativa modalit\u00e0 di trasmissione all\u2019ACN ai fin i della verifica di conformit\u00e0 di cui",
+        "all\u2019articolo 5 del Regolamento ."
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "Il presente  documento definisce, in conformit\u00e0 alle previsioni  di cui all\u2019articolo 4 del",
+        "Regolamento, un modello per la predisposizione e l\u2019 aggiornamento dell\u2019elenco e della",
+        "classificazione dei dati e dei servizi digitali di cui all\u2019articolo 3 del Regolamento, nonch\u00e9"
+      ],
+      "before": [
+        "la relativa modalit\u00e0 di trasmissione all\u2019ACN ai fin i della verifica di conformit\u00e0 di cui",
+        "all\u2019articolo 5 del Regolamento ."
+      ],
+      "after": [
+        "la relativa modalit\u00e0 di trasmissione all\u2019ACN ai fini della verifica di conformit\u00e0 di cui",
+        "all\u2019articolo 5 del Regolamento."
+      ],
+      "context_post": [
+        "Articolo 3",
+        "(Predisposizione e trasmissione dell\u2019elenco e della  classificazione)",
+        "1.  Il modello per la predisposizione dell\u2019elenco e del la classificazione dei dati digitali e"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "la relativa modalit\u00e0 di trasmissione all\u2019ACN ai fin i della verifica di conformit\u00e0 di cui",
+        "all\u2019articolo 5 del Regolamento .",
+        "Articolo 3"
+      ],
+      "before": [
+        "(Predisposizione e trasmissione dell\u2019elenco e della  classificazione)",
+        "1.  Il modello per la predisposizione dell\u2019elenco e del la classificazione dei dati digitali e",
+        "dei servizi digitali della pubblica amministrazione  prevede \u00e8 basato sulla compilazione",
+        "di un questionario elaborato dall\u2019ACN, d\u2019intesa con  il DTD, al fine di agevolare le",
+        "pubbliche amministrazioni nell\u2019analisi guidata e se mplificata dell\u2019impatto",
+        "dell\u2019eventuale compromissione dei propri dati e dei  servizi sotto il profilo della"
+      ],
+      "after": [
+        "(Predisposizione e trasmissione dell\u2019elenco e della classificazione)",
+        "1. Il modello per la predisposizione dell\u2019elenco e della classificazione dei dati digitali e",
+        "dei servizi digitali della pubblica amministrazione prevede \u00e8 basato sulla compilazione",
+        "di un questionario elaborato dall\u2019ACN, d\u2019intesa con il DTD, al fine di agevolare le",
+        "pubbliche",
+        "amministrazioni",
+        "nell\u2019analisi",
+        "guidata",
+        "e",
+        "semplificata",
+        "dell\u2019impatto",
+        "dell\u2019eventuale compromissione dei propri dati e dei servizi sotto il profilo della"
+      ],
+      "context_post": [
+        "confidenzialit\u00e0, integrit\u00e0 e disponibilit\u00e0.",
+        "2.  Il questionario di cui al comma 1 \u00e8 reso disponibil e tramite i canali di comunicazione",
+        "dell\u2019ACN e del DTD e, al pari del presente modello,  nel rispetto di quanto previsto"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "pubbliche amministrazioni nell\u2019analisi guidata e se mplificata dell\u2019impatto",
+        "dell\u2019eventuale compromissione dei propri dati e dei  servizi sotto il profilo della",
+        "confidenzialit\u00e0, integrit\u00e0 e disponibilit\u00e0."
+      ],
+      "before": [
+        "2.  Il questionario di cui al comma 1 \u00e8 reso disponibil e tramite i canali di comunicazione",
+        "dell\u2019ACN e del DTD e, al pari del presente modello,  nel rispetto di quanto previsto",
+        "dall\u2019articolo 4, comma 3, del Regolamento, \u00e8 aggior nato su base periodica almeno una"
+      ],
+      "after": [
+        "2. Il questionario di cui al comma 1 \u00e8 reso disponibile tramite i canali di comunicazione",
+        "dell\u2019ACN e del DTD e, al pari del presente modello, nel rispetto di quanto previsto",
+        "dall\u2019articolo 4, comma 3, del Regolamento, \u00e8 aggiornato su base periodica almeno una"
+      ],
+      "context_post": [
+        "volta ogni due anni.",
+        "3.  L\u2019ACN, d\u2019intesa con il DTD, pu\u00f2 predisporre, per gr uppi di amministrazioni",
+        "omogenee, un elenco predefinito di dati e servizi, con la contestuale classificazione,"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "dell\u2019ACN e del DTD e, al pari del presente modello,  nel rispetto di quanto previsto",
+        "dall\u2019articolo 4, comma 3, del Regolamento, \u00e8 aggior nato su base periodica almeno una",
+        "volta ogni due anni."
+      ],
+      "before": [
+        "3.  L\u2019ACN, d\u2019intesa con il DTD, pu\u00f2 predisporre, per gr uppi di amministrazioni"
+      ],
+      "after": [
+        "3. L\u2019ACN, d\u2019intesa con il DTD, pu\u00f2 predisporre, per gruppi di amministrazioni"
+      ],
+      "context_post": [
+        "omogenee, un elenco predefinito di dati e servizi, con la contestuale classificazione,",
+        "precisando la metodologia adottata.",
+        "4.  Nell\u2019ipotesi prevista dal comma 3, le amministrazio ni che appartengono al gruppo"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "3.  L\u2019ACN, d\u2019intesa con il DTD, pu\u00f2 predisporre, per gr uppi di amministrazioni",
+        "omogenee, un elenco predefinito di dati e servizi, con la contestuale classificazione,",
+        "precisando la metodologia adottata."
+      ],
+      "before": [
+        "4.  Nell\u2019ipotesi prevista dal comma 3, le amministrazio ni che appartengono al gruppo",
+        "omogeneo individuato dall\u2019ACN, d\u2019intesa con il DTD,  prendono visione dell\u2019elenco",
+        "predefinito e della relativa classificazione pubbli cati nella sezione dedicata della",
+        "piattaforma digitale e, tramite le funzionalit\u00e0 off erte dalla stessa piattaforma digitale,"
+      ],
+      "after": [
+        "4. Nell\u2019ipotesi prevista dal comma 3, le amministrazioni che appartengono al gruppo",
+        "omogeneo individuato dall\u2019ACN, d\u2019intesa con il DTD, prendono visione dell\u2019elenco",
+        "predefinito e della relativa classificazione pubblicati nella sezione dedicata della",
+        "piattaforma digitale e, tramite le funzionalit\u00e0 offerte dalla stessa piattaforma digitale,"
+      ],
+      "context_post": [
+        "possono:",
+        "a.   accettare, nei termini previsti dall\u2019articolo 5, c omma 1, del Regolamento, l\u2019elenco",
+        "predefinito e la relativa classificazione. In tal c aso l\u2019elenco e la classificazione di"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "predefinito e della relativa classificazione pubbli cati nella sezione dedicata della",
+        "piattaforma digitale e, tramite le funzionalit\u00e0 off erte dalla stessa piattaforma digitale,",
+        "possono:"
+      ],
+      "before": [
+        "a.   accettare, nei termini previsti dall\u2019articolo 5, c omma 1, del Regolamento, l\u2019elenco",
+        "predefinito e la relativa classificazione. In tal c aso l\u2019elenco e la classificazione di",
+        "cui all\u2019articolo 3 del Regolamento si intendono con validati ai sensi dell\u2019articolo 5,"
+      ],
+      "after": [
+        "a. accettare, nei termini previsti dall\u2019articolo 5, comma 1, del Regolamento, l\u2019elenco",
+        "predefinito e la relativa classificazione. In tal caso l\u2019elenco e la classificazione di",
+        "cui all\u2019articolo 3 del Regolamento si intendono convalidati ai sensi dell\u2019articolo 5,"
+      ],
+      "context_post": [
+        "comma 5, lettera a), dello stesso Regolamento;",
+        "b. aggiornare l\u2019elenco predefinito e la relativa cl assificazione se non trattano tutti i",
+        "dati e i servizi presenti nell\u2019elenco. In tal caso l\u2019elenco \u00e8 aggiornato eliminando i"
+      ]
+    },
+    {
+      "type": "replace",
+      "context_pre": [
+        "predefinito e la relativa classificazione. In tal c aso l\u2019elenco e la classificazione di",
+        "cui all\u2019articolo 3 del Regolamento si intendono con validati ai sensi dell\u2019articolo 5,",
+        "comma 5, lettera a), dello stesso Regolamento;"
+      ],
+      "before": [
+        "b. aggiornare l\u2019elenco predefinito e la relativa cl assificazione se non trattano tutti i"
+      ],
+      "after": [
+        "b. aggiornare l\u2019elenco predefinito e la relativa classificazione se non trattano tutti i"
+      ],
+      "context_post": [
+        "dati e i servizi presenti nell\u2019elenco. In tal caso l\u2019elenco \u00e8 aggiornato eliminando i",
+        "dati e i servizi che non sono trattati. L\u2019aggiornam ento dell\u2019elenco e della",
+        "classificazione \u00e8 trasmesso all\u2019ACN, nei termini pr evisti dall\u2019articolo 5, comma 1,"
+      ]
+    }
+  ],
+  "ai_analysis": {
+    "impact": "medio",
+    "targets": [],
+    "actions": []
+  },
+  "last_modified": "Thu, 02 Apr 2026 17:38:39 GMT"
 }
