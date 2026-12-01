@@ -2,9 +2,13 @@ name: Monitor ACN Atti Generali
 
 on:
   schedule:
-    # Esegui alle 8:00, 16:00 e 17:00 ora italiana (7:00, 15:00 e 16:00 UTC in inverno)
+    # Esegui ogni 5 minuti
     - cron: '*/5 * * * *'
   workflow_dispatch: # Permette esecuzione manuale
+
+concurrency:
+  group: monitor-acn
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -17,16 +21,17 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v4
       with:
-        fetch-depth: 0
+        fetch-depth: 1
       
     - name: Setup Python
       uses: actions/setup-python@v5
       with:
         python-version: '3.12'
+        cache: 'pip'
         
     - name: Install dependencies
       run: |
-        pip install requests PyPDF2 google-generativeai
+        pip install -r requirements.txt
         
     - name: Run monitor script
       env:
@@ -34,10 +39,14 @@ jobs:
         EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
         EMAIL_RECEIVER: ${{ secrets.EMAIL_RECEIVER }}
         GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
         TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
         ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
+        DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
       run: |
         python monitor_acn.py
         
@@ -48,5 +57,6 @@ jobs:
         git add -A
         if ! git diff --staged --quiet; then
           git commit -m "Update page states and history [skip ci]"
+          git pull --rebase origin main
           git push
         fi

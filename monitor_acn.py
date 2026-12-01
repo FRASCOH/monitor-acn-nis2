@@ -1,9 +1,16 @@
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+import urllib3
+import threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import json
 import os
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from email.utils import format_datetime
+from xml.sax.saxutils import escape as xml_escape
 
 def get_now():
     return datetime.now(ZoneInfo("Europe/Rome"))
@@ -15,19 +22,49 @@ import difflib
 import re
 from urllib.parse import urljoin
 import io
+
+try:
+    import fitz  # PyMuPDF
+except ImportError:
+    fitz = None
+
 try:
     import PyPDF2
 except ImportError:
     PyPDF2 = None
 
 try:
-    import google.generativeai as genai
+    from google import genai
+    from google.genai import types
 except ImportError:
     genai = None
+    types = None
+
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
+_thread_local = threading.local()
+
+def get_http_session():
+    """Restituisce una requests.Session thread-local con retry e connection pooling."""
+    session = getattr(_thread_local, "session", None)
+    if session is None:
+        session = requests.Session()
+        retry = Retry(
+            total=3,
+            backoff_factor=0.5,
+            status_forcelist=[429, 500, 502, 503, 504],
+            allowed_methods=["GET", "HEAD"]
+        )
+        adapter = HTTPAdapter(pool_connections=16, pool_maxsize=16, max_retries=retry)
+        session.mount("https://", adapter)
+        session.mount("http://", adapter)
+        _thread_local.session = session
+    return session
 
 # Configurazione e Stato
 os.makedirs("archive", exist_ok=True)
 STATE_FILE = "status.json"
+DASHBOARD_BASE_URL = "https://frascoh.github.io/monitor-acn-nis2/"
 PAGES_TO_MONITOR = [
     {
         "name": "ACN Atti Generali",
@@ -72,17 +109,40 @@ def get_state_paths(page_id):
         "content": f"page_content_{page_id}.txt"
     }
 
-def get_page_content(url):
-    """Scarica il contenuto della pagina"""
+def _request_with_ssl_fallback(url, headers, timeout=30, stream=False):
+    session = get_http_session()
     try:
-        headers = {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
-        }
-        response = requests.get(url, timeout=30, headers=headers)
+        return session.get(url, timeout=timeout, headers=headers, stream=stream, verify=True)
+    except requests.exceptions.SSLError as ssl_err:
+        print(f"⚠️ Errore SSL su {url} ({ssl_err}), ritento senza verifica certificato...")
+        return session.get(url, timeout=timeout, headers=headers, stream=stream, verify=False)
+
+def get_page_content(url, etag=None, last_modified=None, return_meta=False):
+    """Scarica il contenuto della pagina supportando conditional GET (ETag/Last-Modified)."""
+    headers = {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36'
+    }
+    if etag:
+        headers['If-None-Match'] = etag
+    if last_modified:
+        headers['If-Modified-Since'] = last_modified
+
+    try:
+        response = _request_with_ssl_fallback(url, headers=headers, timeout=30)
+        if response.status_code == 304:
+            if return_meta:
+                return None, 304, etag, last_modified
+            return None
         response.raise_for_status()
+        new_etag = response.headers.get('ETag') or etag
+        new_last_mod = response.headers.get('Last-Modified') or last_modified
+        if return_meta:
+            return response.text, response.status_code, new_etag, new_last_mod
         return response.text
     except Exception as e:
         print(f"Errore scaricando {url}: {e}")
+        if return_meta:
+            return None, None, etag, last_modified
         return None
 
 def clean_html(html, extract_parts=False):
@@ -419,57 +479,86 @@ def parse_scadenze(html_content):
     return scadenze
 
 def discover_links(html, base_url, pattern):
-    """Trova link che corrispondono a un pattern"""
+    """Trova link che corrispondono a un pattern in ordine deterministico"""
     links = re.findall(f'href="({pattern})"', html)
-    # Rendi i link assoluti e rimuovi duplicati
-    absolute_links = set()
-    for link in links:
-        absolute_links.add(urljoin(base_url, link))
-    return list(absolute_links)
+    absolute_links = {urljoin(base_url, link) for link in links}
+    return sorted(absolute_links)
 
-def extract_pdf_text(url):
-    """Scarica un PDF ed estrae il testo"""
-    if not PyPDF2:
-        return None, "PyPDF2 non installato"
-    
+def extract_pdf_text(url, etag=None, last_modified=None, return_meta=False):
+    """Scarica un PDF (con conditional GET e PyMuPDF/PyPDF2) ed estrae il testo"""
+    if not fitz and not PyPDF2:
+        err = "Nessuna libreria PDF installata (pymupdf/PyPDF2)"
+        return (None, err, etag, last_modified) if return_meta else (None, err)
+
     try:
         headers = {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
             'Accept': 'application/pdf,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8'
         }
-        response = requests.get(url, timeout=30, headers=headers, stream=True, verify=False) # verify=False per bypassare eventuali problemi SSL
+        if etag:
+            headers['If-None-Match'] = etag
+        if last_modified:
+            headers['If-Modified-Since'] = last_modified
+
+        response = _request_with_ssl_fallback(url, headers=headers, timeout=30, stream=False)
+        if response.status_code == 304:
+            return ("NOT_MODIFIED", None, etag, last_modified) if return_meta else ("NOT_MODIFIED", None)
+
         response.raise_for_status()
-        
+        new_etag = response.headers.get('ETag') or etag
+        new_last_mod = response.headers.get('Last-Modified') or last_modified
+
         # Verifica che il server abbia effettivamente restituito un PDF
         content_type = response.headers.get('Content-Type', '').lower()
         if 'application/pdf' not in content_type:
-            return None, f"Il link non restituisce un PDF (Content-Type: {content_type}). Potrebbe essere una pagina di errore o di login."
-        
-        with io.BytesIO(response.content) as f:
-            # strict=False permette di leggere PDF malformati o senza marker EOF
+            err = f"Il link non restituisce un PDF (Content-Type: {content_type}). Potrebbe essere una pagina di errore o di login."
+            return (None, err, new_etag, new_last_mod) if return_meta else (None, err)
+
+        text = ""
+        if fitz:
             try:
-                reader = PyPDF2.PdfReader(f, strict=False)
-            except Exception as pdf_err:
-                return None, f"Impossibile leggere il file PDF: {str(pdf_err)}"
-                
-            text = ""
-            for page in reader.pages:
-                extracted = page.extract_text()
-                if extracted:
-                    text += extracted + "\n"
-            
-            if not text.strip():
-                return None, "PDF senza testo estraibile (immagine/scansione)"
-                
-            return text.strip(), None
+                with fitz.open(stream=response.content, filetype="pdf") as doc:
+                    parts = []
+                    for page in doc:
+                        extracted = page.get_text("text")
+                        if extracted:
+                            parts.append(extracted)
+                    text = "\n".join(parts)
+            except Exception as fitz_err:
+                if not PyPDF2:
+                    err = f"Impossibile leggere il file PDF: {str(fitz_err)}"
+                    return (None, err, new_etag, new_last_mod) if return_meta else (None, err)
+
+        if not text and PyPDF2:
+            with io.BytesIO(response.content) as f:
+                try:
+                    reader = PyPDF2.PdfReader(f, strict=False)
+                except Exception as pdf_err:
+                    err = f"Impossibile leggere il file PDF: {str(pdf_err)}"
+                    return (None, err, new_etag, new_last_mod) if return_meta else (None, err)
+
+                parts = []
+                for page in reader.pages:
+                    extracted = page.extract_text()
+                    if extracted:
+                        parts.append(extracted)
+                text = "\n".join(parts)
+
+        if not text.strip():
+            err = "PDF senza testo estraibile (immagine/scansione)"
+            return (None, err, new_etag, new_last_mod) if return_meta else (None, err)
+
+        cleaned = text.strip()
+        return (cleaned, None, new_etag, new_last_mod) if return_meta else (cleaned, None)
     except requests.exceptions.HTTPError as e:
-        return None, f"Errore HTTP: {e.response.status_code}"
+        err = f"Errore HTTP: {e.response.status_code}"
+        return (None, err, etag, last_modified) if return_meta else (None, err)
     except Exception as e:
         print(f"Errore estrazione PDF {url}: {e}")
-        return None, str(e)
+        return (None, str(e), etag, last_modified) if return_meta else (None, str(e))
 
 def load_state(paths):
-    """Carica hash, contenuto e dati ultima modifica"""
+    """Carica hash, contenuto, header HTTP e dati ultima modifica"""
     state = {
         "hash": None,
         "content": None,
@@ -478,13 +567,16 @@ def load_state(paths):
         "last_additions": [],
         "last_removals": [],
         "ai_summary": "",
+        "ai_analysis": None,
         "is_minor": False,
-        "diff_blocks": []
+        "diff_blocks": [],
+        "etag": None,
+        "last_modified": None
     }
-    
+
     if os.path.exists(paths["hash"]):
         try:
-            with open(paths["hash"], 'r') as f:
+            with open(paths["hash"], 'r', encoding='utf-8') as f:
                 data = json.load(f)
                 state["hash"] = data.get('hash')
                 state["last_check"] = data.get('last_check')
@@ -492,33 +584,38 @@ def load_state(paths):
                 state["last_additions"] = data.get('last_additions', [])
                 state["last_removals"] = data.get('last_removals', [])
                 state["ai_summary"] = data.get('ai_summary', "")
+                state["ai_analysis"] = data.get('ai_analysis')
                 state["is_minor"] = data.get('is_minor', False)
                 state["diff_blocks"] = data.get('diff_blocks', [])
-        except: pass
-        
+                state["etag"] = data.get('etag')
+                state["last_modified"] = data.get('last_modified')
+        except Exception:
+            pass
+
     if os.path.exists(paths["content"]):
         try:
             with open(paths["content"], 'r', encoding='utf-8') as f:
                 state["content"] = f.read()
-        except: pass
-        
+        except Exception:
+            pass
+
     return state
 
-def append_to_history(page_id, name, url, additions, removals, ai_summary="", is_minor=False, diff_blocks=None):
+def append_to_history(page_id, name, url, additions, removals, ai_summary="", is_minor=False, diff_blocks=None, ai_analysis=None):
     """Aggiunge una nuova voce allo storico delle modifiche mantenendo solo gli ultimi 90 giorni"""
     archive_dir = "archive"
     if not os.path.exists(archive_dir):
         os.makedirs(archive_dir)
-        
+
     history_file = os.path.join(archive_dir, f"history_{page_id}.json")
     history = []
     if os.path.exists(history_file):
         try:
             with open(history_file, 'r', encoding='utf-8') as f:
                 history = json.load(f)
-        except:
+        except Exception:
             pass
-            
+
     now = get_now()
     entry = {
         "timestamp": now.isoformat(),
@@ -529,11 +626,13 @@ def append_to_history(page_id, name, url, additions, removals, ai_summary="", is
     }
     if ai_summary:
         entry["ai_summary"] = ai_summary
+    if ai_analysis:
+        entry["ai_analysis"] = ai_analysis
     if diff_blocks:
         entry["diff_blocks"] = diff_blocks
-    
+
     history.insert(0, entry) # Inserisci in cima (più recente prima)
-    
+
     # Filtra mantenendo solo gli ultimi 90 giorni
     filtered_history = []
     for h in history:
@@ -542,32 +641,72 @@ def append_to_history(page_id, name, url, additions, removals, ai_summary="", is
             days_diff = (now.replace(tzinfo=None) - h_date).days
             if days_diff <= 90:
                 filtered_history.append(h)
-        except:
+        except Exception:
             pass
-            
+
     with open(history_file, 'w', encoding='utf-8') as f:
         json.dump(filtered_history, f, indent=2)
 
-def save_state(paths, content_hash, content, last_change_date=None, additions=None, removals=None, ai_summary=None, is_minor=None, diff_blocks=None):
-    """Salva hash, contenuto e metadati modifica"""
+def save_state(paths, content_hash, content, last_change_date=None, additions=None, removals=None, ai_summary=None, is_minor=None, diff_blocks=None, etag=None, last_modified=None, ai_analysis=None):
+    """Salva hash, contenuto e metadati modifica SOLO se ci sono variazioni reali (anti commit spam)."""
     existing_state = load_state(paths)
-    
+
+    resolved_last_change = last_change_date or existing_state.get('last_change_date')
+    resolved_additions = additions if additions is not None else existing_state.get('last_additions', [])
+    resolved_removals = removals if removals is not None else existing_state.get('last_removals', [])
+    resolved_ai_summary = ai_summary if ai_summary is not None else existing_state.get('ai_summary', "")
+    resolved_ai_analysis = ai_analysis if ai_analysis is not None else existing_state.get('ai_analysis')
+    resolved_is_minor = is_minor if is_minor is not None else existing_state.get('is_minor', False)
+    resolved_diff_blocks = diff_blocks if diff_blocks is not None else existing_state.get('diff_blocks', [])
+    resolved_etag = etag if etag is not None else existing_state.get('etag')
+    resolved_last_mod = last_modified if last_modified is not None else existing_state.get('last_modified')
+
+    files_exist = os.path.exists(paths["hash"]) and os.path.exists(paths["content"])
+    etag_missing = (existing_state.get('etag') is None and bool(resolved_etag))
+    last_mod_missing = (existing_state.get('last_modified') is None and bool(resolved_last_mod))
+    significant_unchanged = (
+        files_exist
+        and existing_state.get('hash') == content_hash
+        and existing_state.get('last_change_date') == resolved_last_change
+        and existing_state.get('last_additions', []) == resolved_additions
+        and existing_state.get('last_removals', []) == resolved_removals
+        and existing_state.get('ai_summary', "") == resolved_ai_summary
+        and existing_state.get('ai_analysis') == resolved_ai_analysis
+        and existing_state.get('is_minor', False) == resolved_is_minor
+        and existing_state.get('diff_blocks', []) == resolved_diff_blocks
+        and not etag_missing
+        and not last_mod_missing
+        and existing_state.get('content') == content
+    )
+
+    if significant_unchanged:
+        return False
+
     state_data = {
         'hash': content_hash,
         'last_check': get_now().isoformat(),
-        'last_change_date': last_change_date or existing_state.get('last_change_date'),
-        'last_additions': additions if additions is not None else existing_state.get('last_additions', []),
-        'last_removals': removals if removals is not None else existing_state.get('last_removals', []),
-        'ai_summary': ai_summary if ai_summary is not None else existing_state.get('ai_summary', ""),
-        'is_minor': is_minor if is_minor is not None else existing_state.get('is_minor', False),
-        'diff_blocks': diff_blocks if diff_blocks is not None else existing_state.get('diff_blocks', [])
+        'last_change_date': resolved_last_change,
+        'last_additions': resolved_additions,
+        'last_removals': resolved_removals,
+        'ai_summary': resolved_ai_summary,
+        'is_minor': resolved_is_minor,
+        'diff_blocks': resolved_diff_blocks
     }
-    
-    with open(paths["hash"], 'w') as f:
+    if resolved_ai_analysis is not None:
+        state_data['ai_analysis'] = resolved_ai_analysis
+    if resolved_etag:
+        state_data['etag'] = resolved_etag
+    if resolved_last_mod:
+        state_data['last_modified'] = resolved_last_mod
+
+    with open(paths["hash"], 'w', encoding='utf-8') as f:
         json.dump(state_data, f, indent=2)
-    
-    with open(paths["content"], 'w', encoding='utf-8') as f:
-        f.write(content)
+
+    if existing_state.get('content') != content or not os.path.exists(paths["content"]):
+        with open(paths["content"], 'w', encoding='utf-8') as f:
+            f.write(content)
+
+    return True
 
 def generate_context_diff(old_content, new_content, context_lines=3):
     """Genera blocchi contestuali di differenza (Prima vs Dopo) con righe adiacenti per capire dove avviene la modifica"""
@@ -993,20 +1132,33 @@ def send_telegram_notification(results_with_changes, ai_summary):
             url = r.get("url", "")
             status = r.get("status", "Modificato")
             is_new = (status == "Nuova risorsa aggiunta")
-            
+
             page_summary = (r.get("ai_summary") or "").strip()
             if not page_summary:
                 page_summary = generate_heuristic_summary(r.get("name", ""), r.get("additions", []), r.get("removals", []))
-                
+
+            analysis = r.get("ai_analysis") or {}
+            impact = (analysis.get("impact") or "").lower()
+            impact_badge = ""
+            if impact == "alto":
+                impact_badge = " [🔴 Impatto Alto]"
+            elif impact == "medio":
+                impact_badge = " [🟠 Impatto Medio]"
+            elif impact == "informativo":
+                impact_badge = " [🔵 Informativo]"
+
+            targets = analysis.get("targets") or []
+            targets_str = f"  🎯 <i>{to_telegram_html(', '.join(targets[:4]))}</i>\n" if targets else ""
+
             link_str = f' (<a href="{url}">Apri</a>)' if url else ""
             icon = "🆕" if is_new else "•"
-            item = f"{icon} <b>{name}</b>{link_str}\n"
-            
+            item = f"{icon} <b>{name}</b>{impact_badge}{link_str}\n"
+
             if page_summary:
-                item += f"  ◦ <i>{to_telegram_html(page_summary)}</i>\n\n"
+                item += f"  ◦ <i>{to_telegram_html(page_summary)}</i>\n{targets_str}\n"
             else:
-                item += f"  <i>Stato: {to_telegram_html(status)}</i>\n\n"
-                
+                item += f"  <i>Stato: {to_telegram_html(status)}</i>\n{targets_str}\n"
+
             details += item
             
         if minor_results:
@@ -1095,42 +1247,169 @@ def send_onesignal_notification(results_with_changes, ai_summary):
     except Exception as e:
         print(f"❌ Errore durante l'invio della notifica OneSignal: {e}")
 
-def call_gemini_with_fallback(prompt, system_instruction=None, max_output_tokens=150, temperature=0.1):
+def send_webhook_notifications(results_with_changes, ai_summary):
+    """Invia notifiche opzionali a Slack, Microsoft Teams e Discord per novità sostanziali."""
+    major_results = [r for r in results_with_changes if not r.get("is_minor")]
+    if not major_results:
+        return
+
+    slack_url = os.environ.get("SLACK_WEBHOOK_URL")
+    teams_url = os.environ.get("TEAMS_WEBHOOK_URL")
+    discord_url = os.environ.get("DISCORD_WEBHOOK_URL")
+
+    if not any([slack_url, teams_url, discord_url]):
+        return
+
+    clean_global = re.sub(r'<[^>]+>', '', (ai_summary or "")).strip()
+    now_str = get_now().strftime('%d/%m/%Y %H:%M')
+
+    def format_item_line(r):
+        name = r.get("name", "Risorsa")
+        url = r.get("url", DASHBOARD_BASE_URL)
+        summary = (r.get("ai_summary") or r.get("summary") or "").strip()
+        analysis = r.get("ai_analysis") or {}
+        impact = (analysis.get("impact") or "").upper()
+        prefix = f"[{impact}] " if impact else ""
+        return f"• {prefix}{name}: {summary} ({url})"
+
+    lines = [format_item_line(r) for r in major_results[:8]]
+    if len(major_results) > 8:
+        lines.append(f"...e altre {len(major_results) - 8} risorse su {DASHBOARD_BASE_URL}")
+    details_text = "\n".join(lines)
+
+    if slack_url:
+        try:
+            slack_blocks = [
+                {
+                    "type": "header",
+                    "text": {"type": "plain_text", "text": f"🔔 Monitor ACN NIS2 — {len(major_results)} novità ({now_str})"}
+                }
+            ]
+            if clean_global:
+                slack_blocks.append({
+                    "type": "section",
+                    "text": {"type": "mrkdwn", "text": f"*Sintesi:* {clean_global}"}
+                })
+            slack_blocks.append({
+                "type": "section",
+                "text": {"type": "mrkdwn", "text": details_text}
+            })
+            slack_blocks.append({
+                "type": "actions",
+                "elements": [
+                    {"type": "button", "text": {"type": "plain_text", "text": "Apri Dashboard"}, "url": DASHBOARD_BASE_URL}
+                ]
+            })
+            resp = requests.post(slack_url, json={"text": f"Monitor ACN NIS2: {len(major_results)} novità", "blocks": slack_blocks}, timeout=15)
+            resp.raise_for_status()
+            print("✅ Notifica Slack inviata!")
+        except Exception as e:
+            print(f"❌ Errore notifica Slack: {e}")
+
+    if teams_url:
+        try:
+            facts = [
+                {"title": r.get("name", "Risorsa"), "value": (r.get("ai_summary") or r.get("summary") or "Aggiornamento")}
+                for r in major_results[:6]
+            ]
+            adaptive_payload = {
+                "type": "message",
+                "attachments": [
+                    {
+                        "contentType": "application/vnd.microsoft.card.adaptive",
+                        "content": {
+                            "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+                            "type": "AdaptiveCard",
+                            "version": "1.4",
+                            "body": [
+                                {"type": "TextBlock", "text": f"🔔 Monitor ACN NIS2 — {len(major_results)} novità", "weight": "Bolder", "size": "Medium"},
+                                {"type": "TextBlock", "text": clean_global or f"Rilevate modifiche sostanziali il {now_str}", "wrap": True},
+                                {"type": "FactSet", "facts": facts}
+                            ],
+                            "actions": [
+                                {"type": "Action.OpenUrl", "title": "Apri Dashboard NIS2", "url": DASHBOARD_BASE_URL}
+                            ]
+                        }
+                    }
+                ]
+            }
+            resp = requests.post(teams_url, json=adaptive_payload, timeout=15)
+            resp.raise_for_status()
+            print("✅ Notifica Microsoft Teams inviata!")
+        except Exception as e:
+            print(f"❌ Errore notifica Teams: {e}")
+
+    if discord_url:
+        try:
+            fields = [
+                {
+                    "name": r.get("name", "Risorsa")[:256],
+                    "value": ((r.get("ai_summary") or r.get("summary") or "Aggiornamento")[:900] + f"\n[Apri fonte]({r.get('url', DASHBOARD_BASE_URL)})"),
+                    "inline": False
+                }
+                for r in major_results[:6]
+            ]
+            discord_payload = {
+                "embeds": [
+                    {
+                        "title": f"🔔 Monitor ACN NIS2 — {len(major_results)} novità",
+                        "url": DASHBOARD_BASE_URL,
+                        "description": clean_global[:2000] if clean_global else f"Aggiornamento del {now_str}",
+                        "color": 6514417,
+                        "fields": fields,
+                        "footer": {"text": f"Monitor ACN NIS2 • {now_str}"}
+                    }
+                ]
+            }
+            resp = requests.post(discord_url, json=discord_payload, timeout=15)
+            resp.raise_for_status()
+            print("✅ Notifica Discord inviata!")
+        except Exception as e:
+            print(f"❌ Errore notifica Discord: {e}")
+
+def call_gemini_with_fallback(prompt, system_instruction=None, max_output_tokens=200, temperature=0.1, response_mime_type=None):
     """
-    Esegue una chiamata all'API Gemini provando prioritariamente 'gemini-2.0-flash',
-    con fallback su 'gemini-1.5-flash' e infine 'gemini-1.5-pro'.
+    Esegue una chiamata all'API Gemini tramite il nuovo SDK google-genai
+    provando GEMINI_MODEL (se configurato), poi 'gemini-flash-latest' e 'gemini-flash-lite-latest'.
     """
     api_key = os.environ.get("GEMINI_API_KEY")
-    if not genai or not api_key:
+    if not genai or not types or not api_key:
         return None
-        
+
     try:
-        genai.configure(api_key=api_key)
+        client = genai.Client(api_key=api_key)
     except Exception as e:
-        print(f"Errore configurazione Gemini API: {e}")
+        print(f"Errore configurazione client Gemini API: {e}")
         return None
-        
-    candidate_models = ["gemini-2.0-flash", "gemini-1.5-flash", "gemini-1.5-pro"]
-    generation_config = {
+
+    candidate_models = []
+    env_model = (os.environ.get("GEMINI_MODEL") or "").strip()
+    if env_model:
+        candidate_models.append(env_model)
+    for m in ["gemini-flash-latest", "gemini-flash-lite-latest"]:
+        if m not in candidate_models:
+            candidate_models.append(m)
+
+    config_kwargs = {
         "temperature": temperature,
         "top_p": 0.95,
-        "max_output_tokens": max_output_tokens
+        "max_output_tokens": max_output_tokens,
     }
-    
+    if system_instruction:
+        config_kwargs["system_instruction"] = system_instruction
+    if response_mime_type:
+        config_kwargs["response_mime_type"] = response_mime_type
+
+    config = types.GenerateContentConfig(**config_kwargs)
+
     for model_name in candidate_models:
         try:
-            model_kwargs = {"generation_config": generation_config}
-            if system_instruction:
-                try:
-                    model = genai.GenerativeModel(model_name, system_instruction=system_instruction, **model_kwargs)
-                except TypeError:
-                    # Se la versione dell'SDK installata non supporta system_instruction
-                    model = genai.GenerativeModel(model_name, **model_kwargs)
-            else:
-                model = genai.GenerativeModel(model_name, **model_kwargs)
-                
-            response = model.generate_content(prompt)
-            if response and response.text:
+            response = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=config
+            )
+            if response and getattr(response, "text", None):
                 text = response.text.strip()
                 if text:
                     print(f"Risposta AI generata con successo ({model_name})")
@@ -1138,7 +1417,7 @@ def call_gemini_with_fallback(prompt, system_instruction=None, max_output_tokens
         except Exception as e:
             print(f"Tentativo AI con modello {model_name} non riuscito ({e}), valuto fallback...")
             continue
-            
+
     return None
 
 def compute_word_diff(before_lines, after_lines):
@@ -1310,6 +1589,76 @@ Frase riassuntiva:"""
             
     return fallback
 
+def get_page_ai_analysis(name, additions, removals, diff_blocks=None, url=None, is_minor=False):
+    """
+    Restituisce (summary, ai_analysis) con struttura operativa (impact, targets, actions).
+    Per modifiche minori genera solo il summary standard con impact='informativo'.
+    """
+    if is_minor:
+        summary = get_page_ai_summary(name, additions, removals, diff_blocks=diff_blocks, url=url)
+        return summary, {"impact": "informativo", "targets": [], "actions": []}
+
+    fallback_summary = sanitize_summary(name, generate_heuristic_summary(name, additions, removals))
+    diff_context_str = format_context_diff_for_prompt(diff_blocks, additions, removals)
+    if not diff_context_str:
+        return fallback_summary, {"impact": "informativo", "targets": [], "actions": []}
+
+    res_type = detect_resource_type(name, url or "")
+    system_instruction = (
+        "Sei un analista senior di compliance NIS2 e cybersecurity per il portale ACN. "
+        "Produci esclusivamente JSON valido basato sulle modifiche testuali fornite, senza mai inventare atti o scadenze assenti dal diff."
+    )
+
+    prompt = f"""Analizza il diff rilevato sul portale ACN e restituisci SOLO un oggetto JSON valido con questa struttura esatta:
+{{
+  "summary": "Una sola frase in italiano (max 25 parole) aderente al diff, senza virgolette.",
+  "impact": "alto" | "medio" | "informativo",
+  "targets": ["Soggetti Essenziali", "Soggetti Importanti", "PA", "Tutti i soggetti NIS"],
+  "actions": ["1-3 azioni operative brevi e concrete se applicabili, altrimenti lista vuota"]
+}}
+
+Risorsa: "{name}" (categoria: {res_type.upper()})
+{f'URL: {url}' if url else ''}
+
+DIFF RILEVATO:
+{diff_context_str}
+
+REGOLE TASSATIVE:
+1. Descrivi SOLO ciò che appare nelle righe aggiunte (+) o rimosse (-).
+2. Se la risorsa è una FAQ, NON parlare mai di nuovi decreti o determine pubblicati, ma di chiarimenti FAQ.
+3. "impact" = "alto" solo per nuovi obblighi/scadenze/determine/decreti o modifiche operative rilevanti; "medio" per chiarimenti FAQ/procedure importanti; "informativo" per aggiornamenti testuali minori.
+4. "targets" deve contenere 1-3 destinatari pertinenti deducibili dal testo (oppure ["Tutti i soggetti NIS"] se generale, o [] se solo tecnico).
+5. "actions" max 3 stringhe brevi (max 15 parole ciascuna).
+"""
+
+    raw_json = call_gemini_with_fallback(
+        prompt,
+        system_instruction=system_instruction,
+        max_output_tokens=300,
+        temperature=0.0,
+        response_mime_type="application/json"
+    )
+    if raw_json:
+        try:
+            cleaned = re.sub(r'^```(?:json)?\s*|\s*```$', '', raw_json.strip(), flags=re.IGNORECASE)
+            parsed = json.loads(cleaned)
+            if isinstance(parsed, dict):
+                summary = sanitize_summary(name, str(parsed.get("summary") or "").strip())
+                if not summary:
+                    summary = fallback_summary
+                impact = str(parsed.get("impact") or "medio").lower().strip()
+                if impact not in ("alto", "medio", "informativo"):
+                    impact = "medio"
+                targets = [str(t).strip() for t in (parsed.get("targets") or []) if str(t).strip()][:4]
+                actions = [str(a).strip() for a in (parsed.get("actions") or []) if str(a).strip()][:3]
+                return summary, {"impact": impact, "targets": targets, "actions": actions}
+        except Exception as e:
+            print(f"Parsing JSON AI fallito per {name} ({e}), uso fallback testuale...")
+
+    summary = get_page_ai_summary(name, additions, removals, diff_blocks=diff_blocks, url=url)
+    default_impact = "alto" if res_type in ("atti", "scadenze") else "medio"
+    return summary, {"impact": default_impact, "targets": [], "actions": []}
+
 def get_ai_summary(results_with_changes):
     """Genera un riassunto concettuale complessivo delle novità della sessione distinguendo major e minor"""
     if not results_with_changes:
@@ -1413,6 +1762,8 @@ def generate_summary_report(results_with_changes, ai_summary=None):
             groups[key] = {
                 "additions": res["additions"],
                 "removals": res["removals"],
+                "ai_summary": res.get("ai_summary") or res.get("summary") or "",
+                "ai_analysis": res.get("ai_analysis") or {},
                 "pages": []
             }
         groups[key]["pages"].append({"name": res["name"], "url": res["url"]})
@@ -1424,6 +1775,22 @@ def generate_summary_report(results_with_changes, ai_summary=None):
         for p in group["pages"]:
             html += f'• <a href="{p["url"]}">{p["name"]}</a><br>'
         html += '</div>'
+
+        analysis = group.get("ai_analysis") or {}
+        if group.get("ai_summary"):
+            impact = (analysis.get("impact") or "").upper()
+            targets = analysis.get("targets") or []
+            actions = analysis.get("actions") or []
+            meta_bits = []
+            if impact:
+                meta_bits.append(f"<strong>Impatto:</strong> {xml_escape(impact)}")
+            if targets:
+                meta_bits.append(f"<strong>Destinatari:</strong> {xml_escape(', '.join(targets))}")
+            meta_line = f"<div style='font-size: 0.9em; color: #4338ca; margin-top: 6px;'>{' | '.join(meta_bits)}</div>" if meta_bits else ""
+            actions_html = ""
+            if actions:
+                actions_html = "<ul style='margin: 6px 0 0 18px;'>" + "".join(f"<li>{xml_escape(a)}</li>" for a in actions) + "</ul>"
+            html += f'<div class="ai-summary" style="padding: 12px 16px; margin: 12px 0;"><strong>💡 Sintesi:</strong> {xml_escape(group["ai_summary"])}{meta_line}{actions_html}</div>'
         
         if group["additions"]:
             html += '<h4>✅ Aggiunte o Modifiche:</h4>'
@@ -1461,21 +1828,145 @@ def generate_summary_report(results_with_changes, ai_summary=None):
 
     html += """
         <hr style="margin: 40px 0; border: none; border-top: 1px solid #eee;">
-        <p class="timestamp">Sistema di monitoraggio automatico ACN & NIS2</p>
+        <p class="timestamp">Sistema di monitoraggio automatico ACN &amp; NIS2</p>
     </body>
     </html>
     """
     return html
 
-def monitor_page(page_config):
+def generate_rss_feed(all_results, output_path="feed.xml", max_items=50):
+    """Genera un feed RSS 2.0 statico con gli ultimi aggiornamenti normativi sostanziali."""
+    page_meta = {r.get("id"): r for r in (all_results or []) if r.get("id")}
+    items = []
+
+    archive_dir = "archive"
+    if os.path.exists(archive_dir):
+        for fname in sorted(os.listdir(archive_dir)):
+            if not (fname.startswith("history_") and fname.endswith(".json")):
+                continue
+            page_id = fname[len("history_"):-len(".json")]
+            fpath = os.path.join(archive_dir, fname)
+            try:
+                with open(fpath, "r", encoding="utf-8") as f:
+                    history = json.load(f)
+            except Exception:
+                continue
+            if not isinstance(history, list):
+                continue
+
+            meta = page_meta.get(page_id, {})
+            page_name = meta.get("name") or page_id.replace("_", " ").title()
+            for entry in history:
+                if entry.get("is_minor"):
+                    continue
+                ts = entry.get("timestamp")
+                if not ts:
+                    continue
+                try:
+                    dt = datetime.fromisoformat(ts)
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=ZoneInfo("Europe/Rome"))
+                except Exception:
+                    continue
+
+                summary = (entry.get("ai_summary") or "").strip()
+                if not summary:
+                    summary = generate_heuristic_summary(
+                        page_name,
+                        entry.get("additions", []),
+                        entry.get("removals", [])
+                    )
+                analysis = entry.get("ai_analysis") or {}
+                items.append({
+                    "page_id": page_id,
+                    "name": page_name,
+                    "source_url": meta.get("url", ""),
+                    "dt": dt,
+                    "timestamp": ts,
+                    "summary": summary,
+                    "impact": analysis.get("impact", ""),
+                    "targets": analysis.get("targets") or [],
+                    "actions": analysis.get("actions") or [],
+                    "add_count": len(entry.get("additions") or []),
+                    "rem_count": len(entry.get("removals") or [])
+                })
+
+    items.sort(key=lambda x: x["dt"], reverse=True)
+    items = items[:max_items]
+
+    last_build = format_datetime(items[0]["dt"]) if items else format_datetime(get_now())
+
+    xml_parts = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+        '  <channel>',
+        '    <title>Monitor ACN NIS2 — Aggiornamenti Normativi</title>',
+        f'    <link>{xml_escape(DASHBOARD_BASE_URL)}</link>',
+        f'    <atom:link href="{xml_escape(DASHBOARD_BASE_URL)}feed.xml" rel="self" type="application/rss+xml" />',
+        '    <description>Monitoraggio in tempo reale delle variazioni normative ACN e Direttiva NIS2 in Italia.</description>',
+        '    <language>it-IT</language>',
+        f'    <lastBuildDate>{xml_escape(last_build)}</lastBuildDate>'
+    ]
+
+    for item in items:
+        card_link = f"{DASHBOARD_BASE_URL}#card-{item['page_id']}"
+        impact_prefix = f"[{item['impact'].upper()}] " if item["impact"] else ""
+        title_str = f"{impact_prefix}{item['name']}"
+        guid_str = f"{item['page_id']}-{item['timestamp']}"
+        pub_date = format_datetime(item["dt"])
+
+        desc_lines = [item["summary"]]
+        if item["targets"]:
+            desc_lines.append(f"Destinatari: {', '.join(item['targets'])}")
+        if item["actions"]:
+            desc_lines.append("Azioni consigliate: " + "; ".join(item["actions"]))
+        desc_lines.append(f"Variazioni rilevate: +{item['add_count']} aggiunte / -{item['rem_count']} rimozioni.")
+        if item["source_url"]:
+            desc_lines.append(f"Fonte ufficiale ACN: {item['source_url']}")
+        desc_text = "\n".join(desc_lines)
+
+        xml_parts.extend([
+            '    <item>',
+            f'      <title>{xml_escape(title_str)}</title>',
+            f'      <link>{xml_escape(card_link)}</link>',
+            f'      <guid isPermaLink="false">{xml_escape(guid_str)}</guid>',
+            f'      <pubDate>{xml_escape(pub_date)}</pubDate>',
+            f'      <description>{xml_escape(desc_text)}</description>',
+            '    </item>'
+        ])
+
+    xml_parts.extend([
+        '  </channel>',
+        '</rss>',
+        ''
+    ])
+    rss_content = "\n".join(xml_parts)
+
+    # Evita scritture inutili se i contenuti degli item non sono cambiati
+    if os.path.exists(output_path):
+        try:
+            with open(output_path, "r", encoding="utf-8") as f:
+                existing = f.read()
+            strip_build = lambda s: re.sub(r'<lastBuildDate>.*?</lastBuildDate>', '', s)
+            if strip_build(existing) == strip_build(rss_content):
+                return False
+        except Exception:
+            pass
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(rss_content)
+    print(f"✅ {output_path} aggiornato ({len(items)} eventi)")
+    return True
+
+def monitor_page(page_config, always_fetch_html=False):
     name = page_config["name"]
     url = page_config["url"]
     page_id = page_config["id"]
     is_pdf = url.lower().endswith('.pdf')
-    
+
     print(f"\n--- Monitoraggio: {name} ---")
     print(f"URL: {url}")
-    
+
     # Risultato per la dashboard
     result = {
         "id": page_id,
@@ -1490,12 +1981,36 @@ def monitor_page(page_config):
         "removals": [],
         "atti_list": [] # Elenco documenti se è la pagina Atti Generali
     }
-    
+
+    paths = get_state_paths(page_id)
+    old_state = load_state(paths)
+    old_hash = old_state["hash"]
+    old_text = old_state["content"]
+
+    needs_full_html = (
+        always_fetch_html
+        or page_config.get("discover_subpages")
+        or "atti-generali" in url
+        or "nis/la-normativa" in url
+    )
+    can_use_conditional = bool(old_text) and (is_pdf or not needs_full_html)
+    cond_etag = old_state.get("etag") if can_use_conditional else None
+    cond_last_mod = old_state.get("last_modified") if can_use_conditional else None
+    new_etag = cond_etag
+    new_last_mod = cond_last_mod
+    raw_content = None
+    header_text = None
+    footer_text = None
+
     if is_pdf:
-        current_text, error_msg = extract_pdf_text(url)
-        raw_content = current_text # Per coerenza
-        header_text = None
-        footer_text = None
+        current_text, error_msg, new_etag, new_last_mod = extract_pdf_text(
+            url, etag=cond_etag, last_modified=cond_last_mod, return_meta=True
+        )
+        if current_text == "NOT_MODIFIED" and old_text:
+            print(f"⚡ 304 Not Modified (PDF invariato in cache HTTP): {name}")
+            current_text = old_text
+            error_msg = None
+        raw_content = current_text
         if error_msg:
             # Se è un falso PDF (pagina HTML), nascondilo dalla dashboard ignorandolo
             if "non restituisce un PDF" in error_msg:
@@ -1503,47 +2018,45 @@ def monitor_page(page_config):
             result["status"] = f"Errore: {error_msg}"
             result["summary"] = error_msg
     else:
-        raw_content = get_page_content(url)
-        if raw_content:
+        raw_content, status_code, new_etag, new_last_mod = get_page_content(
+            url, etag=cond_etag, last_modified=cond_last_mod, return_meta=True
+        )
+        if status_code == 304 and old_text:
+            print(f"⚡ 304 Not Modified (HTML invariato in cache HTTP): {name}")
+            current_text = old_text
+        elif raw_content:
             current_text, header_text, footer_text = clean_html(raw_content, extract_parts=True)
         else:
             current_text = None
-            header_text = None
-            footer_text = None
             result["status"] = "Errore download/lettura"
 
     if not current_text:
         return [], result, None, None
 
     # Se è la pagina Atti Generali, estraiamo la lista documenti
-    if "atti-generali" in url:
+    if raw_content and "atti-generali" in url:
         result["atti_list"] = extract_document_list(raw_content)
         print(f"📊 Estratti {len(result['atti_list'])} documenti dalla lista atti")
 
     # Se è la pagina NIS La Normativa, estraiamo le scadenze e la timeline NIS2, oltre agli atti/determine specifici NIS2
-    if "nis/la-normativa" in url:
+    if raw_content and "nis/la-normativa" in url:
         result["scadenze"] = parse_scadenze(raw_content)
         result["nis_atti"] = extract_nis_documents_from_html(raw_content, url)
         print(f"📅 Estratte {len(result['scadenze'])} scadenze NIS2 e {len(result['nis_atti'])} determine/provvedimenti NIS2")
 
     # Scoperta sub-pagine e PDF (solo per pagine HTML)
     discovered_urls = []
-    if not is_pdf:
+    if not is_pdf and raw_content:
         if page_config.get("discover_subpages") and page_config.get("subpage_pattern"):
             discovered_urls = discover_links(raw_content, url, page_config["subpage_pattern"])
-        
+
         # Trova anche i PDF nella pagina
         pdf_links = re.findall(r'href="([^"]+\.pdf)"', raw_content, re.IGNORECASE)
         for pdf in pdf_links:
             discovered_urls.append(urljoin(url, pdf))
 
     current_hash = hashlib.sha256(current_text.encode('utf-8')).hexdigest()
-    
-    paths = get_state_paths(page_id)
-    old_state = load_state(paths)
-    old_hash = old_state["hash"]
-    old_text = old_state["content"]
-    
+
     # Logica dei 15 giorni
     change_date_str = old_state.get("last_change_date")
     is_within_15_days = False
@@ -1561,20 +2074,25 @@ def monitor_page(page_config):
             diff_blocks = generate_context_diff(old_text, current_text)
             classification = classify_change(name, additions, removals)
             is_minor = classification["is_minor"]
-            
+
             # Salva la versione precedente per il confronto completo Prima/Dopo
             try:
                 with open(f"page_prev_content_{page_id}.txt", "w", encoding="utf-8") as f:
                     f.write(old_text)
             except Exception as e:
                 print(f"Errore salvataggio testo precedente {page_id}: {e}")
-            
-            ai_summary = get_page_ai_summary(name, additions, removals, diff_blocks=diff_blocks, url=url)
-            
+
+            ai_summary, ai_analysis = get_page_ai_analysis(
+                name, additions, removals, diff_blocks=diff_blocks, url=url, is_minor=is_minor
+            )
+
             # Salva nello storico permanente
-            append_to_history(page_id, name, url, additions, removals, ai_summary, is_minor=is_minor, diff_blocks=diff_blocks)
+            append_to_history(
+                page_id, name, url, additions, removals, ai_summary,
+                is_minor=is_minor, diff_blocks=diff_blocks, ai_analysis=ai_analysis
+            )
             result["has_history"] = True
-            
+
             now_str = get_now().isoformat()
             result["has_changes"] = True
             result["is_minor"] = is_minor
@@ -1584,10 +2102,14 @@ def monitor_page(page_config):
             result["removals"] = removals
             result["diff_blocks"] = diff_blocks
             result["ai_summary"] = ai_summary
+            result["ai_analysis"] = ai_analysis
             result["last_change_date"] = get_now().strftime('%d/%m/%Y %H:%M')
-            
-            # Non inviamo più l'email qui, salviamo solo lo stato
-            save_state(paths, current_hash, current_text, now_str, additions, removals, ai_summary, is_minor=is_minor, diff_blocks=diff_blocks)
+
+            save_state(
+                paths, current_hash, current_text, now_str, additions, removals, ai_summary,
+                is_minor=is_minor, diff_blocks=diff_blocks, etag=new_etag, last_modified=new_last_mod,
+                ai_analysis=ai_analysis
+            )
         else:
             print(f"✅ Nessuna modifica per {name}")
             if is_within_15_days:
@@ -1595,40 +2117,50 @@ def monitor_page(page_config):
                 result["additions"] = old_state.get("last_additions", [])
                 result["removals"] = old_state.get("last_removals", [])
                 result["diff_blocks"] = old_state.get("diff_blocks", [])
-                
+
                 classification = classify_change(name, result["additions"], result["removals"])
                 is_minor = classification["is_minor"]
                 result["is_minor"] = is_minor
                 result["status"] = "Modificato (Minore - Recente)" if is_minor else "Modificato (Recente)"
-                
+
                 ai_sum = (old_state.get("ai_summary") or "").strip()
-                # Se è una modifica minore ma il vecchio summary conteneva un testo normativo generico incoerente (residuo di vecchie versioni)
                 is_stale_generic = any(s in ai_sum.lower() for s in ["aggiornate le risposte", "chiarimenti nella sezione faq", "aggiornati i chiarimenti", "risposte e i chiarimenti"])
                 if not ai_sum or (is_minor and is_stale_generic):
                     if result["additions"] or result["removals"]:
                         ai_sum = generate_heuristic_summary(name, result["additions"], result["removals"])
                 result["ai_summary"] = ai_sum
+                if old_state.get("ai_analysis") is not None:
+                    result["ai_analysis"] = old_state.get("ai_analysis")
                 result["summary"] = ai_sum or f"+{len(result['additions'])} aggiunte, -{len(result['removals'])} rimozioni"
-                save_state(paths, current_hash, current_text, additions=result["additions"], removals=result["removals"], ai_summary=ai_sum, is_minor=is_minor, diff_blocks=result["diff_blocks"])
+                save_state(
+                    paths, current_hash, current_text,
+                    additions=result["additions"], removals=result["removals"],
+                    ai_summary=ai_sum, is_minor=is_minor, diff_blocks=result["diff_blocks"],
+                    etag=new_etag, last_modified=new_last_mod
+                )
             else:
                 result["status"] = "Nessuna modifica"
                 result["has_changes"] = False
                 result["is_minor"] = False
-                save_state(paths, current_hash, current_text)
+                save_state(paths, current_hash, current_text, etag=new_etag, last_modified=new_last_mod)
     else:
         print(f"📝 Prima esecuzione per {name} - salvataggio stato")
         now_iso = get_now().isoformat()
         now_fmt = get_now().strftime('%d/%m/%Y %H:%M')
         init_summary = generate_heuristic_summary(name, ["[NUOVA RISORSA]"], [])
-        save_state(paths, current_hash, current_text, last_change_date=now_iso, ai_summary=init_summary, is_minor=False, diff_blocks=[])
+        save_state(
+            paths, current_hash, current_text, last_change_date=now_iso,
+            ai_summary=init_summary, is_minor=False, diff_blocks=[],
+            etag=new_etag, last_modified=new_last_mod
+        )
         result["status"] = "Nuova risorsa aggiunta"
         result["last_change_date"] = now_fmt
         result["ai_summary"] = init_summary
         result["summary"] = init_summary
         result["is_minor"] = False
         result["diff_blocks"] = []
-    
-    return list(set(discovered_urls)), result, header_text, footer_text
+
+    return sorted(set(discovered_urls)), result, header_text, footer_text
 
 def check_text_component(name, page_id, current_text, source_url):
     """Funzione helper per monitorare stringhe di testo generiche come Header e Footer"""
@@ -1677,8 +2209,13 @@ def check_text_component(name, page_id, current_text, source_url):
             except Exception as e:
                 print(f"Errore salvataggio testo precedente component {page_id}: {e}")
                 
-            ai_summary = get_page_ai_summary(name, additions, removals, diff_blocks=diff_blocks, url=source_url)
-            append_to_history(page_id, name, source_url, additions, removals, ai_summary, is_minor=is_minor, diff_blocks=diff_blocks)
+            ai_summary, ai_analysis = get_page_ai_analysis(
+                name, additions, removals, diff_blocks=diff_blocks, url=source_url, is_minor=is_minor
+            )
+            append_to_history(
+                page_id, name, source_url, additions, removals, ai_summary,
+                is_minor=is_minor, diff_blocks=diff_blocks, ai_analysis=ai_analysis
+            )
             result["has_history"] = True
             result["has_changes"] = True
             result["is_minor"] = is_minor
@@ -1688,8 +2225,12 @@ def check_text_component(name, page_id, current_text, source_url):
             result["removals"] = removals
             result["diff_blocks"] = diff_blocks
             result["ai_summary"] = ai_summary
+            result["ai_analysis"] = ai_analysis
             result["last_change_date"] = get_now().strftime('%d/%m/%Y %H:%M')
-            save_state(paths, current_hash, current_text, get_now().isoformat(), additions, removals, ai_summary, is_minor=is_minor, diff_blocks=diff_blocks)
+            save_state(
+                paths, current_hash, current_text, get_now().isoformat(), additions, removals,
+                ai_summary, is_minor=is_minor, diff_blocks=diff_blocks, ai_analysis=ai_analysis
+            )
         else:
             if is_within_15_days:
                 result["has_changes"] = True
@@ -1706,6 +2247,8 @@ def check_text_component(name, page_id, current_text, source_url):
                     if result["additions"] or result["removals"]:
                         ai_sum = generate_heuristic_summary(name, result["additions"], result["removals"])
                 result["ai_summary"] = ai_sum
+                if old_state.get("ai_analysis") is not None:
+                    result["ai_analysis"] = old_state.get("ai_analysis")
                 result["summary"] = ai_sum or f"+{len(result['additions'])} aggiunte, -{len(result['removals'])} rimozioni"
                 save_state(paths, current_hash, current_text, additions=result["additions"], removals=result["removals"], ai_summary=ai_sum, is_minor=is_minor, diff_blocks=result["diff_blocks"])
             else:
@@ -1726,66 +2269,106 @@ def check_text_component(name, page_id, current_text, source_url):
     
     return result
 
+def _build_discovered_page_config(d_url):
+    is_pdf = d_url.lower().endswith('.pdf')
+    url_slug = d_url.strip('/').split('/')[-1]
+    if is_pdf:
+        return {
+            "name": f"📄 PDF: {url_slug}",
+            "url": d_url,
+            "id": f"pdf_{hashlib.md5(d_url.encode()).hexdigest()[:10]}"
+        }
+    prefix = "NIS" if "/portale/nis/" in d_url else "FAQ NIS"
+    return {
+        "name": f"{prefix}: {url_slug.replace('-', ' ').title()}",
+        "url": d_url,
+        "id": f"{prefix.lower().replace(' ', '_')}_{url_slug.replace('-', '_')}"
+    }
+
+def _strip_volatile_fields(status_payload):
+    """Rimuove i timestamp di solo polling (last_update, last_check) per evitare commit inutili."""
+    if not isinstance(status_payload, dict):
+        return None
+    cleaned_pages = []
+    for p in status_payload.get("pages", []):
+        p_copy = dict(p)
+        p_copy.pop("last_check", None)
+        cleaned_pages.append(p_copy)
+    cleaned_pages.sort(key=lambda r: r.get("id", ""))
+    return {
+        "global_summary": status_payload.get("global_summary", ""),
+        "scadenze": status_payload.get("scadenze", []),
+        "pages": cleaned_pages
+    }
+
 def main():
     print(f"=== Inizio sessione monitoraggio: {get_now()} ===")
-    
+
     processed_urls = set()
-    queue = PAGES_TO_MONITOR.copy()
+    pending_pages = [dict(p) for p in PAGES_TO_MONITOR]
     all_results = []
-    
     global_components_checked = False
-    
-    while queue:
-        page = queue.pop(0)
-        url = page["url"]
-        
-        if url in processed_urls:
-            continue
-        
-        discovered, res, h_text, f_text = monitor_page(page)
-        if res is not None:
-            all_results.append(res)
-            
-        if h_text and f_text and not global_components_checked:
-            print("\n--- Monitoraggio Componenti Globali ---")
-            res_h = check_text_component("Header Globale ACN", "global_header", h_text, url)
-            res_f = check_text_component("Footer Globale ACN", "global_footer", f_text, url)
-            if res_h: all_results.append(res_h)
-            if res_f: all_results.append(res_f)
-            global_components_checked = True
-            
-        processed_urls.add(url)
-        
-        # Aggiungi sub-pagine o PDF scoperti alla coda
-        for d_url in discovered:
-            if d_url not in processed_urls:
-                is_pdf = d_url.lower().endswith('.pdf')
-                url_slug = d_url.strip('/').split('/')[-1]
-                
-                if is_pdf:
-                    queue.append({
-                        "name": f"📄 PDF: {url_slug}",
-                        "url": d_url,
-                        "id": f"pdf_{hashlib.md5(d_url.encode()).hexdigest()[:10]}"
-                    })
-                else:
-                    prefix = "NIS" if "/portale/nis/" in d_url else "FAQ NIS"
-                    queue.append({
-                        "name": f"{prefix}: {url_slug.replace('-', ' ').title()}",
-                        "url": d_url,
-                        "id": f"{prefix.lower().replace(' ', '_')}_{url_slug.replace('-', '_')}"
-                    })
-    
+    is_root_wave = True
+
+    while pending_pages:
+        wave = []
+        for p in pending_pages:
+            if p["url"] not in processed_urls:
+                processed_urls.add(p["url"])
+                wave.append(p)
+        if not wave:
+            break
+
+        wave_outputs = [None] * len(wave)
+        with ThreadPoolExecutor(max_workers=4) as executor:
+            future_to_idx = {
+                executor.submit(monitor_page, page, is_root_wave and idx == 0): idx
+                for idx, page in enumerate(wave)
+            }
+            for future in as_completed(future_to_idx):
+                idx = future_to_idx[future]
+                try:
+                    wave_outputs[idx] = future.result()
+                except Exception as e:
+                    print(f"❌ Errore durante monitoraggio {wave[idx].get('url')}: {e}")
+                    wave_outputs[idx] = ([], None, None, None)
+
+        next_urls = []
+        for idx, output in enumerate(wave_outputs):
+            if not output:
+                continue
+            discovered, res, h_text, f_text = output
+            if res is not None:
+                all_results.append(res)
+
+            if h_text and f_text and not global_components_checked:
+                print("\n--- Monitoraggio Componenti Globali ---")
+                res_h = check_text_component("Header Globale ACN", "global_header", h_text, wave[idx]["url"])
+                res_f = check_text_component("Footer Globale ACN", "global_footer", f_text, wave[idx]["url"])
+                if res_h: all_results.append(res_h)
+                if res_f: all_results.append(res_f)
+                global_components_checked = True
+
+            for d_url in discovered:
+                if d_url not in processed_urls:
+                    next_urls.append(d_url)
+
+        is_root_wave = False
+        pending_pages = [_build_discovered_page_config(u) for u in sorted(set(next_urls))]
+
+    # Ordine deterministico delle risorse
+    all_results.sort(key=lambda r: r.get("id", ""))
+
     # Gestione notifiche consolidate (notifica solo modifiche fresche, non quelle già notificate nei 15 giorni precedenti)
     results_with_changes = [r for r in all_results if r.get("has_changes") and not r.get("status") == "Nessuna modifica" and "Recente" not in r.get("status")]
-    
+
     # Includiamo anche i "Nuova risorsa aggiunta" se vogliamo notificarli
     new_resources = [r for r in all_results if r.get("status") == "Nuova risorsa aggiunta"]
-    
+
     ai_summary = None
     if results_with_changes or new_resources:
         print(f"\n📧 Preparazione invio notifiche per {len(results_with_changes)} modifiche...")
-        
+
         # Per le nuove risorse, creiamo dei fake "additions" per il report
         for nr in new_resources:
             nr["has_changes"] = True
@@ -1794,30 +2377,34 @@ def main():
             results_with_changes.append(nr)
 
         subject = f"🔔 Monitor ACN: {len(results_with_changes)} modifiche rilevate - {get_now().strftime('%d/%m/%Y %H:%M')}"
-        
+
         # Ottieni il riassunto AI una sola volta
         ai_summary = get_ai_summary(results_with_changes)
-        
+
         # Invia Email
         html_report = generate_summary_report(results_with_changes, ai_summary)
         send_email(html_report, subject)
-        
+
         # Invia Telegram
         send_telegram_notification(results_with_changes, ai_summary)
 
         # Invia Notifiche Push iOS (OneSignal)
         send_onesignal_notification(results_with_changes, ai_summary)
+
+        # Invia Webhook opzionali (Slack / Microsoft Teams / Discord)
+        send_webhook_notifications(results_with_changes, ai_summary)
     else:
         print("\n✅ Nessuna nuova modifica rilevante da notificare.")
 
-    # Recupera eventuale global_summary precedente se non generato in questa sessione
+    # Recupera eventuale global_summary e status precedente
+    old_status = None
     existing_global_summary = ""
     if os.path.exists("status.json"):
         try:
             with open("status.json", "r", encoding="utf-8") as f:
                 old_status = json.load(f)
                 existing_global_summary = old_status.get("global_summary", "")
-        except:
+        except Exception:
             pass
 
     current_global_summary = ai_summary if (results_with_changes or new_resources) and ai_summary else existing_global_summary
@@ -1840,24 +2427,32 @@ def main():
                 if u and u not in existing_urls:
                     new_nis_atti.append(atto)
                     existing_urls.add(u)
-        
+
         if new_nis_atti:
             print(f"🔗 Integrati {len(new_nis_atti)} atti NIS2 (es. Determina 314287/2026) in Documentazione Generale")
             atti_page["atti_list"] = new_nis_atti + atti_page["atti_list"]
 
-    # Salva risultati per la dashboard
-    try:
-        with open("status.json", "w", encoding="utf-8") as f:
-            json.dump({
-                "last_update": get_now().strftime('%d/%m/%Y %H:%M'),
-                "global_summary": current_global_summary,
-                "scadenze": all_scadenze,
-                "pages": all_results
-            }, f, indent=2)
-        print("\n✅ status.json aggiornato correttamente")
-    except Exception as e:
-        print(f"\n❌ Errore salvataggio status.json: {e}")
-    
+    new_status_payload = {
+        "last_update": get_now().strftime('%d/%m/%Y %H:%M'),
+        "global_summary": current_global_summary,
+        "scadenze": all_scadenze,
+        "pages": all_results
+    }
+
+    # Salva status.json SOLO se ci sono variazioni semantiche reali (evita commit spam)
+    if old_status is not None and _strip_volatile_fields(old_status) == _strip_volatile_fields(new_status_payload):
+        print("\n⚡ Nessuna variazione semantica in status.json: salto scrittura file.")
+    else:
+        try:
+            with open("status.json", "w", encoding="utf-8") as f:
+                json.dump(new_status_payload, f, indent=2)
+            print("\n✅ status.json aggiornato correttamente")
+        except Exception as e:
+            print(f"\n❌ Errore salvataggio status.json: {e}")
+
+    # Aggiorna feed RSS statico (scrive solo se cambia contenuto)
+    generate_rss_feed(all_results)
+
     print(f"\n=== Fine sessione: {get_now()} ===")
 
 if __name__ == "__main__":
