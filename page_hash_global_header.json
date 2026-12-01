@@ -1,48 +1,51 @@
 {
-  "hash": "3a08932377f4a3fcc2041e6d5a3c6add3e1b924b9ec33168edd3547f427e8d6f",
-  "last_check": "2026-11-30T13:19:48.639073+01:00",
-  "last_change_date": "2026-11-30T13:19:48.638959+01:00",
+  "hash": "ef19de9b55b79ffd708a145e44eaed0800c0883d76d760f6a75d8337df621236",
+  "last_check": "2026-12-01T03:35:50.309484+01:00",
+  "last_change_date": "2026-12-01T03:35:50.309404+01:00",
   "last_additions": [
-    "[HEADER] redirect glossario csirt"
-  ],
-  "last_removals": [
+    "[HEADER] Glossario",
     "[HEADER] Glossario"
   ],
-  "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"redirect glossario csirt\".",
+  "last_removals": [
+    "[HEADER] redirect glossario csirt"
+  ],
+  "ai_summary": "Aggiornati i contenuti informativi della sezione Header Globale ACN (aggiunto: 'Glossario').",
   "is_minor": true,
   "diff_blocks": [
     {
-      "type": "delete",
-      "context_pre": [
-        "[HEADER] Il Team dell'Agenzia per la risposta agli incidenti cyber",
-        "[HEADER] Scopri CSIRT Italia",
-        "[HEADER] Chi siamo"
-      ],
-      "before": [
-        "[HEADER] Glossario"
-      ],
-      "after": [],
-      "context_post": [
-        "[HEADER] Alert e Bollettini",
-        "[HEADER] Pubblicazioni",
-        "[HEADER] La settimana cibernetica"
-      ]
-    },
-    {
-      "type": "insert",
+      "type": "replace",
       "context_pre": [
         "[HEADER] Divulgazione coordinata delle vulnerabilit\u00e0",
         "[HEADER] Feed Pubblico MISP",
         "[HEADER] Domande frequenti"
       ],
-      "before": [],
-      "after": [
+      "before": [
         "[HEADER] redirect glossario csirt"
+      ],
+      "after": [
+        "[HEADER] Glossario"
       ],
       "context_post": [
         "[HEADER] NCC Italia",
         "[HEADER] NCC Italia",
         "[HEADER] L\u2019Agenzia \u00e8 Centro nazionale di coordinamento per l\u2019Italia (NCC) ai sensi del D.L. 14 giugno 2021, n. 82 e del Regolamento (UE) 2021/887."
+      ]
+    },
+    {
+      "type": "insert",
+      "context_pre": [
+        "[HEADER] Certificazione e vigilanza",
+        "[HEADER] NCCA",
+        "[HEADER] OCSI"
+      ],
+      "before": [],
+      "after": [
+        "[HEADER] Glossario"
+      ],
+      "context_post": [
+        "[HEADER] E-Academy",
+        "[HEADER] Lavora con noi",
+        "[HEADER] Segnala un incidente informatico"
       ]
     }
   ]

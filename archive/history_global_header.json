@@ -1,5 +1,56 @@
 [
   {
+    "timestamp": "2026-12-01T03:35:50.309075+01:00",
+    "date_formatted": "01/12/2026 03:35",
+    "additions": [
+      "[HEADER] Glossario",
+      "[HEADER] Glossario"
+    ],
+    "removals": [
+      "[HEADER] redirect glossario csirt"
+    ],
+    "is_minor": true,
+    "ai_summary": "Aggiornati i contenuti informativi della sezione Header Globale ACN (aggiunto: 'Glossario').",
+    "diff_blocks": [
+      {
+        "type": "replace",
+        "context_pre": [
+          "[HEADER] Divulgazione coordinata delle vulnerabilit\u00e0",
+          "[HEADER] Feed Pubblico MISP",
+          "[HEADER] Domande frequenti"
+        ],
+        "before": [
+          "[HEADER] redirect glossario csirt"
+        ],
+        "after": [
+          "[HEADER] Glossario"
+        ],
+        "context_post": [
+          "[HEADER] NCC Italia",
+          "[HEADER] NCC Italia",
+          "[HEADER] L\u2019Agenzia \u00e8 Centro nazionale di coordinamento per l\u2019Italia (NCC) ai sensi del D.L. 14 giugno 2021, n. 82 e del Regolamento (UE) 2021/887."
+        ]
+      },
+      {
+        "type": "insert",
+        "context_pre": [
+          "[HEADER] Certificazione e vigilanza",
+          "[HEADER] NCCA",
+          "[HEADER] OCSI"
+        ],
+        "before": [],
+        "after": [
+          "[HEADER] Glossario"
+        ],
+        "context_post": [
+          "[HEADER] E-Academy",
+          "[HEADER] Lavora con noi",
+          "[HEADER] Segnala un incidente informatico"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-30T13:19:48.638569+01:00",
     "date_formatted": "30/11/2026 13:19",
     "additions": [

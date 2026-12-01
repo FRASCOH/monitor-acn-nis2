@@ -67,7 +67,7 @@
 [HEADER] Divulgazione coordinata delle vulnerabilità
 [HEADER] Feed Pubblico MISP
 [HEADER] Domande frequenti
-[HEADER] redirect glossario csirt
+[HEADER] Glossario
 [HEADER] NCC Italia
 [HEADER] NCC Italia
 [HEADER] L’Agenzia è Centro nazionale di coordinamento per l’Italia (NCC) ai sensi del D.L. 14 giugno 2021, n. 82 e del Regolamento (UE) 2021/887.
@@ -86,6 +86,7 @@
 [HEADER] Certificazione e vigilanza
 [HEADER] NCCA
 [HEADER] OCSI
+[HEADER] Glossario
 [HEADER] E-Academy
 [HEADER] Lavora con noi
 [HEADER] Segnala un incidente informatico
