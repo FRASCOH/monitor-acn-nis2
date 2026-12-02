@@ -1,5 +1,5 @@
 {
-  "last_update": "01/12/2026 20:51",
+  "last_update": "02/12/2026 16:48",
   "global_summary": "\u2022 \ud83d\udcc4 PDF: ISTAT_lista_AAPP_30settembre2025_def_2.pdf: Aggiornati i contenuti con novit\u00e0 relative a: \"e comunitario (Regolamento UE n. 549/2013 sul Sistema Europeo dei Conti Nazionali e Regionali nell'Unione\".\n\u2022 \ud83d\udcc4 PDF: RegolamentoCloud.pdf: Pubblicato nuovo decreto: \"decreto-legge n. 179 del 2012, i siti che ospitano reti e sistemi informativi atti alla\".\n\u2022 \ud83d\udcc4 PDF: ISTAT_lista_AAPP_30settembre2024.pdf: Aggiornati i contenuti con novit\u00e0 relative a: \"L\u2019elenco \u00e8 compilato sulla base delle norme classificatorie e definitorie proprie del sistema statistico na...\".\n\u2022 \ud83d\udcc4 PDF: 1642754054-all1det307acn.pdf: Aggiornati i contenuti con novit\u00e0 relative a: \"\u201cAGGIORNAMENTO DEGLI ULTERIORI LIVELLI MINIMI DI SICUREZZA, CAPACIT\u00c0\".\n\u2022 \ud83d\udcc4 PDF: 1642694063-det_306_all1_20220118_modello.pdf: Aggiornati i contenuti con novit\u00e0 relative a: \"DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIONE\".",
   "scadenze": [
     {
@@ -360,7 +360,7 @@
       "id": "atti_generali",
       "name": "ACN Atti Generali",
       "url": "https://www.acn.gov.it/portale/atti-generali",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
@@ -1414,7 +1414,7 @@
       "id": "avvisi",
       "name": "Avvisi ACN",
       "url": "https://www.acn.gov.it/portale/avvisi",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
@@ -1497,7 +1497,7 @@
       "id": "faq_nis_aggiornamento_delle_informazioni",
       "name": "FAQ NIS: Aggiornamento Delle Informazioni",
       "url": "https://www.acn.gov.it/portale/faq/nis/aggiornamento-delle-informazioni",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1511,7 +1511,7 @@
       "id": "faq_nis_ambito",
       "name": "FAQ NIS: Ambito",
       "url": "https://www.acn.gov.it/portale/faq/nis/ambito",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1525,7 +1525,7 @@
       "id": "faq_nis_categorizzazione",
       "name": "FAQ NIS: Categorizzazione",
       "url": "https://www.acn.gov.it/portale/faq/nis/categorizzazione",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1539,7 +1539,7 @@
       "id": "faq_nis_misure_di_sicurezza_e_notifica_di_incidenti",
       "name": "FAQ NIS: Misure Di Sicurezza E Notifica Di Incidenti",
       "url": "https://www.acn.gov.it/portale/faq/nis/misure-di-sicurezza-e-notifica-di-incidenti",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1553,7 +1553,7 @@
       "id": "faq_nis_monitoraggio_vigilanza_esecuzione",
       "name": "FAQ NIS: Monitoraggio Vigilanza Esecuzione",
       "url": "https://www.acn.gov.it/portale/faq/nis/monitoraggio-vigilanza-esecuzione",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1567,7 +1567,7 @@
       "id": "faq_nis_parent",
       "name": "FAQ NIS (Parent)",
       "url": "https://www.acn.gov.it/portale/faq/nis",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1581,7 +1581,7 @@
       "id": "faq_nis_profili_generali",
       "name": "FAQ NIS: Profili Generali",
       "url": "https://www.acn.gov.it/portale/faq/nis/profili-generali",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1595,7 +1595,7 @@
       "id": "faq_nis_registrazione",
       "name": "FAQ NIS: Registrazione",
       "url": "https://www.acn.gov.it/portale/faq/nis/registrazione",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1609,7 +1609,7 @@
       "id": "faq_nis_ruoli_e_procedure",
       "name": "FAQ NIS: Ruoli E Procedure",
       "url": "https://www.acn.gov.it/portale/faq/nis/ruoli-e-procedure",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1623,7 +1623,7 @@
       "id": "faq_nis_settori_sottosettori_e_tipologie_di_soggetto",
       "name": "FAQ NIS: Settori Sottosettori E Tipologie Di Soggetto",
       "url": "https://www.acn.gov.it/portale/faq/nis/settori-sottosettori-e-tipologie-di-soggetto",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1637,7 +1637,7 @@
       "id": "global_footer",
       "name": "Footer Globale ACN",
       "url": "https://www.acn.gov.it/portale/atti-generali",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": false,
@@ -1652,7 +1652,7 @@
       "id": "global_header",
       "name": "Header Globale ACN",
       "url": "https://www.acn.gov.it/portale/atti-generali",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Modificato (Minore - Recente)",
       "has_changes": true,
       "has_history": true,
@@ -1711,7 +1711,7 @@
       "id": "linee_guida",
       "name": "Linee Guida ACN",
       "url": "https://www.acn.gov.it/portale/linee-guida",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1725,7 +1725,7 @@
       "id": "nis_aggiornamento_informazioni",
       "name": "NIS: Aggiornamento Informazioni",
       "url": "https://www.acn.gov.it/portale/nis/aggiornamento-informazioni",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1739,7 +1739,7 @@
       "id": "nis_ambito",
       "name": "NIS: Ambito",
       "url": "https://www.acn.gov.it/portale/nis/ambito",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1753,7 +1753,7 @@
       "id": "nis_faq",
       "name": "NIS: Faq",
       "url": "https://www.acn.gov.it/portale/nis/faq",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1767,7 +1767,7 @@
       "id": "nis_home",
       "name": "NIS Home",
       "url": "https://www.acn.gov.it/portale/nis",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
@@ -1831,7 +1831,7 @@
       "id": "nis_la_normativa",
       "name": "NIS: La Normativa",
       "url": "https://www.acn.gov.it/portale/nis/la-normativa",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2313,7 +2313,7 @@
       "id": "nis_modalita_specifiche_base",
       "name": "NIS: Modalita Specifiche Base",
       "url": "https://www.acn.gov.it/portale/nis/modalita-specifiche-base",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2327,7 +2327,7 @@
       "id": "nis_notizie_ed_eventi",
       "name": "NIS: Notizie Ed Eventi",
       "url": "https://www.acn.gov.it/portale/nis/notizie-ed-eventi",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
@@ -2409,7 +2409,7 @@
       "id": "nis_obblighi",
       "name": "NIS: Obblighi",
       "url": "https://www.acn.gov.it/portale/nis/obblighi",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2423,7 +2423,7 @@
       "id": "nis_registrazione",
       "name": "NIS: Registrazione",
       "url": "https://www.acn.gov.it/portale/nis/registrazione",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2437,8 +2437,8 @@
       "id": "pdf_39f9f139a9",
       "name": "\ud83d\udcc4 PDF: ISTAT_lista_AAPP_30settembre2025_def_2.pdf",
       "url": "https://www.istat.it/wp-content/uploads/2022/10/ISTAT_lista_AAPP_30settembre2025_def_2.pdf",
-      "last_check": "01/12/2026 20:51",
-      "status": "Modificato",
+      "last_check": "02/12/2026 16:48",
+      "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
       "summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"e comunitario (Regolamento UE n. 549/2013 sul Sistema Europeo dei Conti Nazionali e Regionali nell'Unione\".",
@@ -3061,7 +3061,7 @@
         "Istituto nazionale di previdenza dei giornalisti italiani G. Amendola  \u2013 INPGI"
       ],
       "atti_list": [],
-      "is_minor": false,
+      "last_change_date": "01/12/2026 20:51",
       "diff_blocks": [
         {
           "type": "replace",
@@ -3480,20 +3480,20 @@
           ]
         }
       ],
+      "is_minor": false,
       "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"e comunitario (Regolamento UE n. 549/2013 sul Sistema Europeo dei Conti Nazionali e Regionali nell'Unione\".",
       "ai_analysis": {
         "impact": "medio",
         "targets": [],
         "actions": []
-      },
-      "last_change_date": "01/12/2026 20:51"
+      }
     },
     {
       "id": "pdf_403942e3c6",
       "name": "\ud83d\udcc4 PDF: RegolamentoCloud.pdf",
       "url": "https://www.acn.gov.it/portale/documents/20119/111690/RegolamentoCloud.pdf",
-      "last_check": "01/12/2026 20:51",
-      "status": "Modificato",
+      "last_check": "02/12/2026 16:48",
+      "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
       "summary": "Pubblicato nuovo decreto: \"decreto-legge n. 179 del 2012, i siti che ospitano reti e sistemi informativi atti alla\".",
@@ -8004,7 +8004,7 @@
         "accesso privilegiato all'infrastruttura o ai d ati dell'amministrazione. L'amministrazione pu\u00f2 richiedere"
       ],
       "atti_list": [],
-      "is_minor": false,
+      "last_change_date": "01/12/2026 20:51",
       "diff_blocks": [
         {
           "type": "replace",
@@ -8468,20 +8468,20 @@
           ]
         }
       ],
+      "is_minor": false,
       "ai_summary": "Pubblicato nuovo decreto: \"decreto-legge n. 179 del 2012, i siti che ospitano reti e sistemi informativi atti alla\".",
       "ai_analysis": {
         "impact": "medio",
         "targets": [],
         "actions": []
-      },
-      "last_change_date": "01/12/2026 20:51"
+      }
     },
     {
       "id": "pdf_80b8113e88",
       "name": "\ud83d\udcc4 PDF: ISTAT_lista_AAPP_30settembre2024.pdf",
       "url": "https://www.istat.it/wp-content/uploads/2022/10/ISTAT_lista_AAPP_30settembre2024.pdf",
-      "last_check": "01/12/2026 20:51",
-      "status": "Modificato",
+      "last_check": "02/12/2026 16:48",
+      "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
       "summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"L\u2019elenco \u00e8 compilato sulla base delle norme classificatorie e definitorie proprie del sistema statistico na...\".",
@@ -9050,7 +9050,7 @@
         "Istituto nazionale per l\u2019assi curazione contro gli infortuni sul lavoro \u2013 INAIL"
       ],
       "atti_list": [],
-      "is_minor": false,
+      "last_change_date": "01/12/2026 20:51",
       "diff_blocks": [
         {
           "type": "replace",
@@ -9451,20 +9451,20 @@
           ]
         }
       ],
+      "is_minor": false,
       "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"L\u2019elenco \u00e8 compilato sulla base delle norme classificatorie e definitorie proprie del sistema statistico na...\".",
       "ai_analysis": {
         "impact": "medio",
         "targets": [],
         "actions": []
-      },
-      "last_change_date": "01/12/2026 20:51"
+      }
     },
     {
       "id": "pdf_9a28ca48f3",
       "name": "\ud83d\udcc4 PDF: 1642754054-all1det307acn.pdf",
       "url": "https://assets.innovazione.gov.it/1642754054-all1det307acn.pdf",
-      "last_check": "01/12/2026 20:51",
-      "status": "Modificato",
+      "last_check": "02/12/2026 16:48",
+      "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
       "summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"\u201cAGGIORNAMENTO DEGLI ULTERIORI LIVELLI MINIMI DI SICUREZZA, CAPACIT\u00c0\".",
@@ -13140,7 +13140,7 @@
         "$#$!2 5$-%56':#,6&9&:%;&'$#!:\"#!%66#-6&!8%!:'$9',1&64!%88'!-6%$<%,<!&?@!((2).2!5$6+0(66&!#0,+0$+,-17/0/8(9(0,&'-6,(9!=\"#-6&'$#!<#88%!:'$6&$5&64!'7#,%6&+% !7#,!8-&$9,%-6,5665,%!<&(&6%8#!'((#66'!<&!45%8&9&:%0!2 8%!:#,6&9&:%;&'$#!&?@8&B?!())).,().2!A!?&-6#1%!<&!(#-6&'$#!7#,!8%!-&:5,#;;%!<#88#!&$9',1%;&'$&!7#,!8-&$9,%-6,5665,%!<&(&6%8#!'((#66'!<&!45%8&9&:%/!!/<! +$,-./.'.! 0$1! #&! ,-&#.2.3&4.(5$! .521&/'1-''-1&! 6.!#.7$##(!'!#$,'%!!/&!9&$&!<#88%!45%8&9&:%;&'$#!<&!8&+#88'!>&2!=!,&:\"&#-6'!&8!,&-7#66'!<#&!,#45&-&6&!7#,!&8!8&+#88'!<&!45%8&9&:%;&'$#!>&(/!/<;!-.7$##.!:.5.:.!6$##$!.521&/'1-''-1$!6.%.'&#.!!/&!9&$&!<#88%!45%8&9&:%;&'$#!<&!8&+#88'!>&2!=!,&:\"&#-6'*!&$'86,#*!&8!,&-7#66'!<#&!8&+#88&!1&$&1&!<&!:5&!%88-/88#(%6'!/(!<#88-/66'!7#,!8#!&$9,%-6,5665,#!7#,!8%!75..8&:%!%11&$&-6,%;&'$#!:\"#!7'--'$'!6,%66%,#!<%6&!#!-#,+&;&!:8%--&9&:%6&!45%8&!/'1&'$%.3.*!%&!-#$-&!<#88-%,6&:'8'!2!<#8!3#('8%1#$6'/!/<\"!)$1'.2.3&4.(5.!/&!9&$&!<#88%!45%8&9&:%;&'$#!<&!8&+#88'!>&2!-'$'!,&:\"&#-6#,!( 5$%!:#,6&9&:%;&'$#!&?@!((2).2!>5-&$#--!?'$6&$5&6D2C%$%(#1#$6!?D-6#1!=\"#-6&'$#!<#88%!:'$6&$5&64!'7#,%6&+% !7#,!8-&$9,%-6,5665,%!<&(&6%8#!'((#66'!<&!45%8&9&:%/!!0<! +$,-./.'.! 0$1! #&! ,-&#.2.3&4.(5$! .521&/'1-''-1&! 6.!#.7$##(!(!#$,(%!!/&!9&$&!<#88%!45%8&9&:%;&'$#!<&!8&+#88'!>&!!=!,&:\"&#-6'!&8!,&-7#66'!<#&!,#45&-&6&!7#,!&8!8&+#88'!<&!45%8&9&:%;&'$#!>&2*!#!<#&!,#45&-&6&!<#9&$&6&!$#88%!-#;&'$#!+/./!0<;!*#'$1.(1.!1$,-./.'.!!+/./(!3#45&-&6&!&$!6#1%!<&!+#,&9&:%!#!:'$6,'88'!<#8!7#,-'$%8#!\"#<:\"1$$>&2(&%*#&\"(9/,+)'(&+0(*(0,+&\"/&)-&(*6()$*+,-&6#0#&+0)\"$6(&0(+&%*#)(66+&%+&8(6,+#0(&%(\"&%(*6#0/\"(&((6>&6)*((0+08)&%(%*#3+6+#0+08*&./!&8!-'((#66'!,#$<#!<&-7'$&.&8#!%88-/11&$&-6,%;&'$#!8%!1#6'<'8'(&%!56&8&;;%6%!7#,!8%!+#,&9&:%!<#8!7#,-'$%8#! =3(,,+08& %*#)(66& 9(,'#%#\"#8- ! :'$! %::#--'! 7,&+&8#(&%6'! %881&$9,%-6,5665,%! '! %&!<%6&!<#88-/11&$&-6,%;&'$#/!!!(/!&8!-'((#66'!,#$<#!<&-7'$&.&8#!%88-/11&$&-6,%;&'$#!8-#8#$:'!<#&!<&7#$<#$6&!:'$!%::#--'!7,&+&8#(&%6'!%881&$9,%-6,5665,%!'!%&!<%6&!<#88-/11&$&-6,%;&'$#/!'-/11&$&-6,%;&'$#!75H!,&:\"&#<#,#!5$&8%6#,%81#$6#!8%! ,&1';&'$#! <&! 5$'! '! 7&I! <&7#$<#$6&! <%8! :&6%6'! #8#$:'! #! &8! -'((#66'! 7,'++#<#! $#8! -#$-'!6#17#-6&+%1#$6#/!!"
       ],
       "atti_list": [],
-      "is_minor": false,
+      "last_change_date": "01/12/2026 20:51",
       "diff_blocks": [
         {
           "type": "replace",
@@ -16819,20 +16819,20 @@
           "context_post": []
         }
       ],
+      "is_minor": false,
       "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"\u201cAGGIORNAMENTO DEGLI ULTERIORI LIVELLI MINIMI DI SICUREZZA, CAPACIT\u00c0\".",
       "ai_analysis": {
         "impact": "medio",
         "targets": [],
         "actions": []
-      },
-      "last_change_date": "01/12/2026 20:51"
+      }
     },
     {
       "id": "pdf_cb7f4eec7e",
       "name": "\ud83d\udcc4 PDF: 1642694063-det_306_all1_20220118_modello.pdf",
       "url": "https://assets.innovazione.gov.it/1642694063-det_306_all1_20220118_modello.pdf",
-      "last_check": "01/12/2026 20:51",
-      "status": "Modificato",
+      "last_check": "02/12/2026 16:48",
+      "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
       "summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIONE\".",
@@ -17032,7 +17032,7 @@
         "in funzione della piattaforma digitale comunicata t ramite i canali di comunicazione"
       ],
       "atti_list": [],
-      "is_minor": false,
+      "last_change_date": "01/12/2026 20:51",
       "diff_blocks": [
         {
           "type": "replace",
@@ -17498,19 +17498,19 @@
           ]
         }
       ],
+      "is_minor": false,
       "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"DEI DATI E DEI SERVIZI DELLA PUBBLICA AMMINISTRAZIONE\".",
       "ai_analysis": {
         "impact": "medio",
         "targets": [],
         "actions": []
-      },
-      "last_change_date": "01/12/2026 20:51"
+      }
     },
     {
       "id": "pnrr",
       "name": "PNRR Cybersecurity",
       "url": "https://www.acn.gov.it/portale/pnrr",
-      "last_check": "01/12/2026 20:51",
+      "last_check": "02/12/2026 16:48",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
