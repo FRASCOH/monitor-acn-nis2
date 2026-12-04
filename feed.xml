@@ -6,7 +6,16 @@
     <atom:link href="https://frascoh.github.io/monitor-acn-nis2/feed.xml" rel="self" type="application/rss+xml" />
     <description>Monitoraggio in tempo reale delle variazioni normative ACN e Direttiva NIS2 in Italia.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:51:34 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:01:18 +0100</lastBuildDate>
+    <item>
+      <title>[MEDIO] Avvisi ACN</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-avvisi</link>
+      <guid isPermaLink="false">avvisi-2026-12-04T19:01:18.904131+01:00</guid>
+      <pubDate>Fri, 04 Dec 2026 19:01:18 +0100</pubDate>
+      <description>Aggiornati i contenuti con novità relative a: "Seconda Call per il Cybershield Acceleration Program di Nana Bianca".
+Variazioni rilevate: +8 aggiunte / -9 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/avvisi</description>
+    </item>
     <item>
       <title>[MEDIO] 📄 PDF: ISTAT_lista_AAPP_30settembre2025_def_2.pdf</title>
       <link>https://frascoh.github.io/monitor-acn-nis2/#card-pdf_39f9f139a9</link>

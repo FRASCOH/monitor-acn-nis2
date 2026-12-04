@@ -1,5 +1,88 @@
 [
   {
+    "timestamp": "2026-12-04T19:01:18.904131+01:00",
+    "date_formatted": "04/12/2026 19:01",
+    "additions": [
+      "Avviso",
+      "In corso",
+      "Seconda Call per il Cybershield Acceleration Program di Nana Bianca",
+      "Data apertura",
+      "01/08/26 ore 09:00",
+      "Data chiusura",
+      "20/12/26 ore 23:59",
+      "Cyber Innovation Network"
+    ],
+    "removals": [
+      "Avviso",
+      "8/2024",
+      "Scaduto",
+      "Interventi di potenziamento della resilienza cyber - PA",
+      "Data apertura",
+      "26/02/24 ore 18:00",
+      "Data chiusura",
+      "12/04/24 ore 18:00",
+      "PNRR"
+    ],
+    "is_minor": false,
+    "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"Seconda Call per il Cybershield Acceleration Program di Nana Bianca\".",
+    "ai_analysis": {
+      "impact": "medio",
+      "targets": [],
+      "actions": []
+    },
+    "diff_blocks": [
+      {
+        "type": "insert",
+        "context_pre": [
+          "13/11/26 ore 15:00",
+          "Data chiusura",
+          "04/12/26 ore 23:59"
+        ],
+        "before": [],
+        "after": [
+          "Avviso",
+          "In corso",
+          "Seconda Call per il Cybershield Acceleration Program di Nana Bianca",
+          "Data apertura",
+          "01/08/26 ore 09:00",
+          "Data chiusura",
+          "20/12/26 ore 23:59",
+          "Cyber Innovation Network"
+        ],
+        "context_post": [
+          "Avviso",
+          "Scaduto",
+          "Attivazione dei tirocini curriculari presso l'Agenzia per la cybersicurezza nazionale"
+        ]
+      },
+      {
+        "type": "delete",
+        "context_pre": [
+          "Data chiusura",
+          "19/07/24 ore 23:59",
+          "Cyber Innovation Network"
+        ],
+        "before": [
+          "Avviso",
+          "8/2024",
+          "Scaduto",
+          "Interventi di potenziamento della resilienza cyber - PA",
+          "Data apertura",
+          "26/02/24 ore 18:00",
+          "Data chiusura",
+          "12/04/24 ore 18:00",
+          "PNRR"
+        ],
+        "after": [],
+        "context_post": [
+          "Prima pagina",
+          "Pagina precedente",
+          "Pagina"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-16T18:44:26.909906+01:00",
     "date_formatted": "16/11/2026 18:44",
     "additions": [
