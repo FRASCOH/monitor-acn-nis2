@@ -14,12 +14,20 @@ Filtra per tipologia:
 Tutte le tipologie
 Cyber Innovation Network
 PNRR
-Ricerca
 Formazione
+Ricerca
 Consapevolezza
 Strategia Nazionale
 Ricerca avanzata
 Cerca
+Avviso
+In corso
+Bando per il finanziamento di 135 borse di studio per studenti iscritti a percorsi formativi in cybersicurezza presso Istituti tecnologici superiori (ITS Academy) per il biennio 2025-2027
+Data apertura
+07/12/26 ore 12:30
+Data chiusura
+31/01/27 ore 13:00
+Formazione
 Avviso
 In corso
 Avviso per l’accesso alle risorse di calcolo di Megaride – Classe C (attività di sviluppo e training)
@@ -165,14 +173,6 @@ Data apertura
 02/05/24 ore 09:00
 Data chiusura
 14/06/24 ore 23:59
-Cyber Innovation Network
-Avviso
-Scaduto
-Call per il Cybershield Program di Nana Bianca
-Data apertura
-28/03/24 ore 09:00
-Data chiusura
-19/07/24 ore 23:59
 Cyber Innovation Network
 Prima pagina
 Pagina precedente

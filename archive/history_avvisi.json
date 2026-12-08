@@ -1,5 +1,122 @@
 [
   {
+    "timestamp": "2026-12-08T02:45:55.913724+01:00",
+    "date_formatted": "08/12/2026 02:45",
+    "additions": [
+      "Formazione",
+      "Avviso",
+      "In corso",
+      "Bando per il finanziamento di 135 borse di studio per studenti iscritti a percorsi formativi in cybersicurezza presso Istituti tecnologici superiori (ITS Academy) per il biennio 2025-2027",
+      "Data apertura",
+      "07/12/26 ore 12:30",
+      "Data chiusura",
+      "31/01/27 ore 13:00",
+      "Formazione"
+    ],
+    "removals": [
+      "Formazione",
+      "Avviso",
+      "Scaduto",
+      "Call per il Cybershield Program di Nana Bianca",
+      "Data apertura",
+      "28/03/24 ore 09:00",
+      "Data chiusura",
+      "19/07/24 ore 23:59",
+      "Cyber Innovation Network"
+    ],
+    "is_minor": false,
+    "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"Bando per il finanziamento di 135 borse di studio per studenti iscritti a percorsi formativi in cybersicure...\".",
+    "ai_analysis": {
+      "impact": "medio",
+      "targets": [],
+      "actions": []
+    },
+    "diff_blocks": [
+      {
+        "type": "insert",
+        "context_pre": [
+          "Tutte le tipologie",
+          "Cyber Innovation Network",
+          "PNRR"
+        ],
+        "before": [],
+        "after": [
+          "Formazione"
+        ],
+        "context_post": [
+          "Ricerca",
+          "Formazione",
+          "Consapevolezza"
+        ]
+      },
+      {
+        "type": "delete",
+        "context_pre": [
+          "Cyber Innovation Network",
+          "PNRR",
+          "Ricerca"
+        ],
+        "before": [
+          "Formazione"
+        ],
+        "after": [],
+        "context_post": [
+          "Consapevolezza",
+          "Strategia Nazionale",
+          "Ricerca avanzata"
+        ]
+      },
+      {
+        "type": "insert",
+        "context_pre": [
+          "Strategia Nazionale",
+          "Ricerca avanzata",
+          "Cerca"
+        ],
+        "before": [],
+        "after": [
+          "Avviso",
+          "In corso",
+          "Bando per il finanziamento di 135 borse di studio per studenti iscritti a percorsi formativi in cybersicurezza presso Istituti tecnologici superiori (ITS Academy) per il biennio 2025-2027",
+          "Data apertura",
+          "07/12/26 ore 12:30",
+          "Data chiusura",
+          "31/01/27 ore 13:00",
+          "Formazione"
+        ],
+        "context_post": [
+          "Avviso",
+          "In corso",
+          "Avviso per l\u2019accesso alle risorse di calcolo di Megaride \u2013 Classe C (attivit\u00e0 di sviluppo e training)"
+        ]
+      },
+      {
+        "type": "delete",
+        "context_pre": [
+          "Data chiusura",
+          "14/06/24 ore 23:59",
+          "Cyber Innovation Network"
+        ],
+        "before": [
+          "Avviso",
+          "Scaduto",
+          "Call per il Cybershield Program di Nana Bianca",
+          "Data apertura",
+          "28/03/24 ore 09:00",
+          "Data chiusura",
+          "19/07/24 ore 23:59",
+          "Cyber Innovation Network"
+        ],
+        "after": [],
+        "context_post": [
+          "Prima pagina",
+          "Pagina precedente",
+          "Pagina"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-04T19:01:18.904131+01:00",
     "date_formatted": "04/12/2026 19:01",
     "additions": [
