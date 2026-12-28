@@ -1,6 +1,6 @@
 {
-  "last_update": "27/12/2026 00:07",
-  "global_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"Bando per il finanziamento di 135 borse di studio per studenti iscritti a percorsi formativi in cybersicure...\".",
+  "last_update": "28/12/2026 18:12",
+  "global_summary": "\u2022 ACN Atti Generali: Aggiornati i contenuti con novit\u00e0 relative a: \"Direttiva in materia di inconferibilit\u00e0 e incompatibilit\u00e0\".\n\u2022 FAQ NIS: Misure Di Sicurezza E Notifica Di Incidenti: Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti: chiarimenti su procedura di convalida PEC (link 7 giorni).\n\u2022 NIS: La Normativa: Rimossi riferimenti o contenuti archiviati: \"Determinazione ACN 112335/2026\".",
   "scadenze": [
     {
       "id": "timeline_1",
@@ -217,10 +217,10 @@
       "phase": "Provvedimenti Attuativi D.Lgs. 138/2024",
       "period": "Entro 30 giorni dalla data di entrata in vigore del D.Lgs NIS2",
       "deadline_text": "Entro 30 giorni dalla data di entrata in vigore del D.Lgs NIS2",
-      "title": "Determinazione ACN 112335/2026 - Composizione del Tavolo per l\u2019attuazione della disciplina NIS Deter",
-      "description": "Determinazione ACN 112335/2026 - Composizione del Tavolo per l\u2019attuazione della disciplina NIS Determinazione ACN 276206 del 16 luglio 2025 - Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS",
+      "title": "Determinazione ACN 276206 del 16 luglio 2025 - Organizzazione e per il funzionamento del Tavolo per ",
+      "description": "Determinazione ACN 276206 del 16 luglio 2025 - Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS",
       "legal_act": "Determinazione ACN , sentito il Tavolo per l'attuazione della disciplina NIS",
-      "url": "https://www.acn.gov.it/portale/documents/d/guest/2026_112335_detacn_comptavolo_signed"
+      "url": "https://www.acn.gov.it/portale/documents/d/guest/2025_276206_determinazioneacn_tavolonis_funzionamento-v4-clean-v1_signed"
     },
     {
       "id": "table_21",
@@ -360,22 +360,19 @@
       "id": "atti_generali",
       "name": "ACN Atti Generali",
       "url": "https://www.acn.gov.it/portale/atti-generali",
-      "last_check": "27/12/2026 00:07",
-      "status": "Nessuna modifica",
-      "has_changes": false,
+      "last_check": "28/12/2026 18:12",
+      "status": "Modificato",
+      "has_changes": true,
       "has_history": true,
-      "summary": "",
-      "additions": [],
-      "removals": [],
+      "summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"Direttiva in materia di inconferibilit\u00e0 e incompatibilit\u00e0\".",
+      "additions": [
+        "Direttiva in materia di inconferibilit\u00e0 e incompatibilit\u00e0",
+        "28 Dicembre 2026"
+      ],
+      "removals": [
+        "20 Novembre 2026"
+      ],
       "atti_list": [
-        {
-          "name": "Determinazione ACN 112335/2026 - Composizione del Tavolo per l\u2019attuazione della disciplina NIS",
-          "url": "https://www.acn.gov.it/portale/documents/d/guest/2026_112335_detacn_comptavolo_signed",
-          "type": "Determina",
-          "date": "2026",
-          "year": "2026",
-          "month": ""
-        },
         {
           "name": "Determinazione ACN 276206 del 16 luglio 2025 - Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS",
           "url": "https://www.acn.gov.it/portale/documents/d/guest/2025_276206_determinazioneacn_tavolonis_funzionamento-v4-clean-v1_signed",
@@ -1113,6 +1110,14 @@
           "month": "10"
         },
         {
+          "name": "Direttiva in materia di inconferibilit\u00e0 e incompatibilit\u00e0",
+          "url": "https://www.acn.gov.it/portale/documents/d/guest/2026_359158_direttiva-inconferibilita-incompatibilita",
+          "type": "Direttiva",
+          "date": "27/10/2026",
+          "year": "2026",
+          "month": "10"
+        },
+        {
           "name": "Determinazione del Direttore generale dell\u2019ACN n. 38564 del 26 novembre 2024",
           "url": "https://www.acn.gov.it/portale/documents/d/guest/detacn_nis_ulterioridisposizionitavolo_2024_38564_signed",
           "type": "Determina",
@@ -1385,13 +1390,56 @@
           "month": "02"
         }
       ],
-      "is_minor": false
+      "is_minor": false,
+      "diff_blocks": [
+        {
+          "type": "insert",
+          "context_pre": [
+            "Provvedimento del Direttore generale di nomina del Collegio dei revisori dei conti n. 286177 del 16 settembre 2026",
+            "Determina del Direttore generale dell\u2019ACN n. 320412 del 27 ottobre 2026",
+            "\u201cRimodulazione degli assetti organizzativi dell\u2019ACN\u201c"
+          ],
+          "before": [],
+          "after": [
+            "Direttiva in materia di inconferibilit\u00e0 e incompatibilit\u00e0"
+          ],
+          "context_post": [
+            "Principali provvedimenti attuativi D.Lgs. 138/2024",
+            "Determinazione del Direttore generale dell\u2019ACN n. 38564 del 26 novembre 2024",
+            "- \u201c di cui all\u2019articolo 12, comma 6 e articolo 40, comma 5, lettera c), recante ulteriori disposizioni per l\u2019organizzazione e per il funzionamento del Tavolo per l\u2019attuazione della disciplina NIS"
+          ]
+        },
+        {
+          "type": "replace",
+          "context_pre": [
+            "Obiettivi strategici 2025",
+            "Obiettivi strategici 2026",
+            "Data Ultimo Aggiornamento"
+          ],
+          "before": [
+            "20 Novembre 2026"
+          ],
+          "after": [
+            "28 Dicembre 2026"
+          ],
+          "context_post": [
+            "Nascosta"
+          ]
+        }
+      ],
+      "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"Direttiva in materia di inconferibilit\u00e0 e incompatibilit\u00e0\".",
+      "ai_analysis": {
+        "impact": "alto",
+        "targets": [],
+        "actions": []
+      },
+      "last_change_date": "28/12/2026 18:12"
     },
     {
       "id": "avvisi",
       "name": "Avvisi ACN",
       "url": "https://www.acn.gov.it/portale/avvisi",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1405,7 +1453,7 @@
       "id": "faq_nis_aggiornamento_delle_informazioni",
       "name": "FAQ NIS: Aggiornamento Delle Informazioni",
       "url": "https://www.acn.gov.it/portale/faq/nis/aggiornamento-delle-informazioni",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1419,7 +1467,7 @@
       "id": "faq_nis_ambito",
       "name": "FAQ NIS: Ambito",
       "url": "https://www.acn.gov.it/portale/faq/nis/ambito",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1433,7 +1481,7 @@
       "id": "faq_nis_categorizzazione",
       "name": "FAQ NIS: Categorizzazione",
       "url": "https://www.acn.gov.it/portale/faq/nis/categorizzazione",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1447,21 +1495,83 @@
       "id": "faq_nis_misure_di_sicurezza_e_notifica_di_incidenti",
       "name": "FAQ NIS: Misure Di Sicurezza E Notifica Di Incidenti",
       "url": "https://www.acn.gov.it/portale/faq/nis/misure-di-sicurezza-e-notifica-di-incidenti",
-      "last_check": "27/12/2026 00:07",
-      "status": "Nessuna modifica",
-      "has_changes": false,
+      "last_check": "28/12/2026 18:12",
+      "status": "Modificato",
+      "has_changes": true,
       "has_history": true,
-      "summary": "",
-      "additions": [],
+      "summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti: chiarimenti su procedura di convalida PEC (link 7 giorni).",
+      "additions": [
+        "Si segnala che l\u2019Agenzia ha pubblicato le",
+        "Linee guida NIS - Specifiche di base - Guida alla lettura",
+        "con le quali sono fornite indicazioni per agevolare la comprensione e l\u2019interpretazione delle specifiche di base degli allegati tecnici.",
+        "Si segnala che l\u2019Agenzia ha pubblicato:",
+        "le",
+        "Linee guida NIS - Specifiche di base - Guida alla lettura",
+        "con le quali sono fornite indicazioni per agevolare la comprensione e l\u2019interpretazione delle specifiche di base degli allegati tecnici.",
+        "le",
+        "Linee guida NIS - Specifiche di base - Per la definizione del processo di gestione degli incidenti di sicurezza informatica",
+        ", con le quali viene suggerito un modello per il processo di gestione degli incidenti e descritta la relazione tra le fasi del processo e le misure di sicurezza di base;"
+      ],
       "removals": [],
       "atti_list": [],
-      "is_minor": false
+      "is_minor": false,
+      "diff_blocks": [
+        {
+          "type": "insert",
+          "context_pre": [
+            "mentre i soggetti essenziali sono tenuti ad adottare le misure di sicurezza riportate nell\u2019",
+            "allegato 2",
+            "della medesima determina."
+          ],
+          "before": [],
+          "after": [
+            "Si segnala che l\u2019Agenzia ha pubblicato le",
+            "Linee guida NIS - Specifiche di base - Guida alla lettura",
+            "con le quali sono fornite indicazioni per agevolare la comprensione e l\u2019interpretazione delle specifiche di base degli allegati tecnici."
+          ],
+          "context_post": [
+            "MSB.3 Qual \u00e8 il termine per l\u2019adozione delle misure di sicurezza di base?",
+            "Il termine per l\u2019adozione delle misure di sicurezza di base si configura differentemente a seconda che il soggetto sia stato inserito nell\u2019elenco dei soggetti NIS per la prima volta nel corso dell\u2019anno solare 2025 o dell\u2019anno solare 2026. In dettaglio:",
+            "per i soggetti inseriti nell\u2019elenco dei soggetti NIS nel corso dell\u2019anno solare 2025, il termine \u00e8 fissato in diciotto mesi dalla ricezione da parte del soggetto della comunicazione di inserimento nell\u2019elenco;"
+          ]
+        },
+        {
+          "type": "insert",
+          "context_pre": [
+            ", per i soggetti importanti, e nell\u2019",
+            "allegato 4",
+            ", per i soggetti essenziali."
+          ],
+          "before": [],
+          "after": [
+            "Si segnala che l\u2019Agenzia ha pubblicato:",
+            "le",
+            "Linee guida NIS - Specifiche di base - Guida alla lettura",
+            "con le quali sono fornite indicazioni per agevolare la comprensione e l\u2019interpretazione delle specifiche di base degli allegati tecnici.",
+            "le",
+            "Linee guida NIS - Specifiche di base - Per la definizione del processo di gestione degli incidenti di sicurezza informatica",
+            ", con le quali viene suggerito un modello per il processo di gestione degli incidenti e descritta la relazione tra le fasi del processo e le misure di sicurezza di base;"
+          ],
+          "context_post": [
+            "Infine, rimane sempre ferma la possibilit\u00e0 per i soggetti NIS di notificare, su base volontaria, incidenti non significativi, quasi-incidenti e minacce informatiche.",
+            "ISB.G.2 La causa degli incidenti \u00e8 rilevante per determinare se si tratta di un incidente significativo da notificare allo CSIRT Italia?",
+            "La causa dell\u2019incidente non \u00e8 rilevante per determinare se si tratta di un incidente significativo o meno."
+          ]
+        }
+      ],
+      "ai_summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti: chiarimenti su procedura di convalida PEC (link 7 giorni).",
+      "ai_analysis": {
+        "impact": "medio",
+        "targets": [],
+        "actions": []
+      },
+      "last_change_date": "28/12/2026 18:12"
     },
     {
       "id": "faq_nis_monitoraggio_vigilanza_esecuzione",
       "name": "FAQ NIS: Monitoraggio Vigilanza Esecuzione",
       "url": "https://www.acn.gov.it/portale/faq/nis/monitoraggio-vigilanza-esecuzione",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1475,7 +1585,7 @@
       "id": "faq_nis_parent",
       "name": "FAQ NIS (Parent)",
       "url": "https://www.acn.gov.it/portale/faq/nis",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1489,7 +1599,7 @@
       "id": "faq_nis_profili_generali",
       "name": "FAQ NIS: Profili Generali",
       "url": "https://www.acn.gov.it/portale/faq/nis/profili-generali",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1503,7 +1613,7 @@
       "id": "faq_nis_registrazione",
       "name": "FAQ NIS: Registrazione",
       "url": "https://www.acn.gov.it/portale/faq/nis/registrazione",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1517,7 +1627,7 @@
       "id": "faq_nis_ruoli_e_procedure",
       "name": "FAQ NIS: Ruoli E Procedure",
       "url": "https://www.acn.gov.it/portale/faq/nis/ruoli-e-procedure",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1531,7 +1641,7 @@
       "id": "faq_nis_settori_sottosettori_e_tipologie_di_soggetto",
       "name": "FAQ NIS: Settori Sottosettori E Tipologie Di Soggetto",
       "url": "https://www.acn.gov.it/portale/faq/nis/settori-sottosettori-e-tipologie-di-soggetto",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1545,7 +1655,7 @@
       "id": "global_footer",
       "name": "Footer Globale ACN",
       "url": "https://www.acn.gov.it/portale/atti-generali",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": false,
@@ -1560,7 +1670,7 @@
       "id": "global_header",
       "name": "Header Globale ACN",
       "url": "https://www.acn.gov.it/portale/atti-generali",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1575,7 +1685,7 @@
       "id": "linee_guida",
       "name": "Linee Guida ACN",
       "url": "https://www.acn.gov.it/portale/linee-guida",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1589,7 +1699,7 @@
       "id": "nis_aggiornamento_informazioni",
       "name": "NIS: Aggiornamento Informazioni",
       "url": "https://www.acn.gov.it/portale/nis/aggiornamento-informazioni",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1603,7 +1713,7 @@
       "id": "nis_ambito",
       "name": "NIS: Ambito",
       "url": "https://www.acn.gov.it/portale/nis/ambito",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1617,7 +1727,7 @@
       "id": "nis_faq",
       "name": "NIS: Faq",
       "url": "https://www.acn.gov.it/portale/nis/faq",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1631,7 +1741,7 @@
       "id": "nis_home",
       "name": "NIS Home",
       "url": "https://www.acn.gov.it/portale/nis",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1645,13 +1755,16 @@
       "id": "nis_la_normativa",
       "name": "NIS: La Normativa",
       "url": "https://www.acn.gov.it/portale/nis/la-normativa",
-      "last_check": "27/12/2026 00:07",
-      "status": "Nessuna modifica",
-      "has_changes": false,
+      "last_check": "28/12/2026 18:12",
+      "status": "Modificato",
+      "has_changes": true,
       "has_history": true,
-      "summary": "",
+      "summary": "Rimossi riferimenti o contenuti archiviati: \"Determinazione ACN 112335/2026\".",
       "additions": [],
-      "removals": [],
+      "removals": [
+        "Determinazione ACN 112335/2026",
+        "- Composizione del Tavolo per l\u2019attuazione della disciplina NIS"
+      ],
       "atti_list": [],
       "scadenze": [
         {
@@ -1869,10 +1982,10 @@
           "phase": "Provvedimenti Attuativi D.Lgs. 138/2024",
           "period": "Entro 30 giorni dalla data di entrata in vigore del D.Lgs NIS2",
           "deadline_text": "Entro 30 giorni dalla data di entrata in vigore del D.Lgs NIS2",
-          "title": "Determinazione ACN 112335/2026 - Composizione del Tavolo per l\u2019attuazione della disciplina NIS Deter",
-          "description": "Determinazione ACN 112335/2026 - Composizione del Tavolo per l\u2019attuazione della disciplina NIS Determinazione ACN 276206 del 16 luglio 2025 - Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS",
+          "title": "Determinazione ACN 276206 del 16 luglio 2025 - Organizzazione e per il funzionamento del Tavolo per ",
+          "description": "Determinazione ACN 276206 del 16 luglio 2025 - Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS",
           "legal_act": "Determinazione ACN , sentito il Tavolo per l'attuazione della disciplina NIS",
-          "url": "https://www.acn.gov.it/portale/documents/d/guest/2026_112335_detacn_comptavolo_signed"
+          "url": "https://www.acn.gov.it/portale/documents/d/guest/2025_276206_determinazioneacn_tavolonis_funzionamento-v4-clean-v1_signed"
         },
         {
           "id": "table_21",
@@ -2009,14 +2122,6 @@
       ],
       "nis_atti": [
         {
-          "name": "Determinazione ACN 112335/2026 - Composizione del Tavolo per l\u2019attuazione della disciplina NIS",
-          "url": "https://www.acn.gov.it/portale/documents/d/guest/2026_112335_detacn_comptavolo_signed",
-          "type": "Determina",
-          "date": "2026",
-          "year": "2026",
-          "month": ""
-        },
-        {
           "name": "Determinazione ACN 276206 del 16 luglio 2025 - Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS",
           "url": "https://www.acn.gov.it/portale/documents/d/guest/2025_276206_determinazioneacn_tavolonis_funzionamento-v4-clean-v1_signed",
           "type": "Determina",
@@ -2121,13 +2226,40 @@
           "month": ""
         }
       ],
-      "is_minor": false
+      "is_minor": false,
+      "diff_blocks": [
+        {
+          "type": "delete",
+          "context_pre": [
+            "Determinazione ACN",
+            ", sentito il",
+            "Tavolo per l'attuazione della disciplina NIS"
+          ],
+          "before": [
+            "Determinazione ACN 112335/2026",
+            "- Composizione del Tavolo per l\u2019attuazione della disciplina NIS"
+          ],
+          "after": [],
+          "context_post": [
+            "Determinazione ACN 276206 del 16 luglio 2025",
+            "- Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS",
+            "Determinazione ACN"
+          ]
+        }
+      ],
+      "ai_summary": "Rimossi riferimenti o contenuti archiviati: \"Determinazione ACN 112335/2026\".",
+      "ai_analysis": {
+        "impact": "medio",
+        "targets": [],
+        "actions": []
+      },
+      "last_change_date": "28/12/2026 18:12"
     },
     {
       "id": "nis_modalita_specifiche_base",
       "name": "NIS: Modalita Specifiche Base",
       "url": "https://www.acn.gov.it/portale/nis/modalita-specifiche-base",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2141,7 +2273,7 @@
       "id": "nis_notizie_ed_eventi",
       "name": "NIS: Notizie Ed Eventi",
       "url": "https://www.acn.gov.it/portale/nis/notizie-ed-eventi",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2155,7 +2287,7 @@
       "id": "nis_obblighi",
       "name": "NIS: Obblighi",
       "url": "https://www.acn.gov.it/portale/nis/obblighi",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2169,7 +2301,7 @@
       "id": "nis_registrazione",
       "name": "NIS: Registrazione",
       "url": "https://www.acn.gov.it/portale/nis/registrazione",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2183,7 +2315,7 @@
       "id": "pdf_39f9f139a9",
       "name": "\ud83d\udcc4 PDF: ISTAT_lista_AAPP_30settembre2025_def_2.pdf",
       "url": "https://www.istat.it/wp-content/uploads/2022/10/ISTAT_lista_AAPP_30settembre2025_def_2.pdf",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2197,7 +2329,7 @@
       "id": "pdf_403942e3c6",
       "name": "\ud83d\udcc4 PDF: RegolamentoCloud.pdf",
       "url": "https://www.acn.gov.it/portale/documents/20119/111690/RegolamentoCloud.pdf",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2211,7 +2343,7 @@
       "id": "pdf_80b8113e88",
       "name": "\ud83d\udcc4 PDF: ISTAT_lista_AAPP_30settembre2024.pdf",
       "url": "https://www.istat.it/wp-content/uploads/2022/10/ISTAT_lista_AAPP_30settembre2024.pdf",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2225,7 +2357,7 @@
       "id": "pdf_9a28ca48f3",
       "name": "\ud83d\udcc4 PDF: 1642754054-all1det307acn.pdf",
       "url": "https://assets.innovazione.gov.it/1642754054-all1det307acn.pdf",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2239,7 +2371,7 @@
       "id": "pdf_cb7f4eec7e",
       "name": "\ud83d\udcc4 PDF: 1642694063-det_306_all1_20220118_modello.pdf",
       "url": "https://assets.innovazione.gov.it/1642694063-det_306_all1_20220118_modello.pdf",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2253,7 +2385,7 @@
       "id": "pnrr",
       "name": "PNRR Cybersecurity",
       "url": "https://www.acn.gov.it/portale/pnrr",
-      "last_check": "27/12/2026 00:07",
+      "last_check": "28/12/2026 18:12",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,

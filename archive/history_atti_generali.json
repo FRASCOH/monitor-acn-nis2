@@ -1,5 +1,59 @@
 [
   {
+    "timestamp": "2026-12-28T18:12:43.338759+01:00",
+    "date_formatted": "28/12/2026 18:12",
+    "additions": [
+      "Direttiva in materia di inconferibilit\u00e0 e incompatibilit\u00e0",
+      "28 Dicembre 2026"
+    ],
+    "removals": [
+      "20 Novembre 2026"
+    ],
+    "is_minor": false,
+    "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"Direttiva in materia di inconferibilit\u00e0 e incompatibilit\u00e0\".",
+    "ai_analysis": {
+      "impact": "alto",
+      "targets": [],
+      "actions": []
+    },
+    "diff_blocks": [
+      {
+        "type": "insert",
+        "context_pre": [
+          "Provvedimento del Direttore generale di nomina del Collegio dei revisori dei conti n. 286177 del 16 settembre 2026",
+          "Determina del Direttore generale dell\u2019ACN n. 320412 del 27 ottobre 2026",
+          "\u201cRimodulazione degli assetti organizzativi dell\u2019ACN\u201c"
+        ],
+        "before": [],
+        "after": [
+          "Direttiva in materia di inconferibilit\u00e0 e incompatibilit\u00e0"
+        ],
+        "context_post": [
+          "Principali provvedimenti attuativi D.Lgs. 138/2024",
+          "Determinazione del Direttore generale dell\u2019ACN n. 38564 del 26 novembre 2024",
+          "- \u201c di cui all\u2019articolo 12, comma 6 e articolo 40, comma 5, lettera c), recante ulteriori disposizioni per l\u2019organizzazione e per il funzionamento del Tavolo per l\u2019attuazione della disciplina NIS"
+        ]
+      },
+      {
+        "type": "replace",
+        "context_pre": [
+          "Obiettivi strategici 2025",
+          "Obiettivi strategici 2026",
+          "Data Ultimo Aggiornamento"
+        ],
+        "before": [
+          "20 Novembre 2026"
+        ],
+        "after": [
+          "28 Dicembre 2026"
+        ],
+        "context_post": [
+          "Nascosta"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-27T20:55:20.278077+01:00",
     "date_formatted": "27/11/2026 20:55",
     "additions": [
@@ -280,33 +334,5 @@
         ]
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-28T16:33:34.783538+02:00",
-    "date_formatted": "28/09/2026 16:33",
-    "additions": [
-      "Ti trovi in"
-    ],
-    "removals": [],
-    "ai_summary": "Aggiornamento di navigazione: aggiunta voce 'Ti trovi in' nel percorso breadcrumb.",
-    "is_minor": true
-  },
-  {
-    "timestamp": "2026-09-23T19:05:56.692502+02:00",
-    "date_formatted": "23/09/2026 19:05",
-    "additions": [
-      "Decreto del Direttore generale dell'ACN n. 165925 del 18 aprile 2025",
-      "\u201cIstituzione del Servizio crittografia e riorganizzazione dei Servizi Certificazione e vigilanza e Amministrazione e bilancio\u201c",
-      "Determina del Direttore generale dell\u2019ACN n. 245287 del 27 luglio 2026",
-      "\u201cRiorganizzazione delle Articolazioni a diretto supporto del Direttore generale\u201c",
-      "Determina del Direttore generale dell\u2019ACN n. 261381 del 09 settembre 2026",
-      "\u201cRiorganizzazione del Servizio risorse umane, strumentali e amministrazione generale\u201c",
-      "23 Settembre 2026"
-    ],
-    "removals": [
-      "22 Maggio 2026"
-    ],
-    "ai_summary": "Pubblicato nuovo decreto: \"Decreto del Direttore generale dell'ACN n. 165925 del 18 aprile 2025\".",
-    "is_minor": false
   }
 ]

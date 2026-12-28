@@ -1,5 +1,73 @@
 [
   {
+    "timestamp": "2026-12-28T18:12:46.177519+01:00",
+    "date_formatted": "28/12/2026 18:12",
+    "additions": [
+      "Si segnala che l\u2019Agenzia ha pubblicato le",
+      "Linee guida NIS - Specifiche di base - Guida alla lettura",
+      "con le quali sono fornite indicazioni per agevolare la comprensione e l\u2019interpretazione delle specifiche di base degli allegati tecnici.",
+      "Si segnala che l\u2019Agenzia ha pubblicato:",
+      "le",
+      "Linee guida NIS - Specifiche di base - Guida alla lettura",
+      "con le quali sono fornite indicazioni per agevolare la comprensione e l\u2019interpretazione delle specifiche di base degli allegati tecnici.",
+      "le",
+      "Linee guida NIS - Specifiche di base - Per la definizione del processo di gestione degli incidenti di sicurezza informatica",
+      ", con le quali viene suggerito un modello per il processo di gestione degli incidenti e descritta la relazione tra le fasi del processo e le misure di sicurezza di base;"
+    ],
+    "removals": [],
+    "is_minor": false,
+    "ai_summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti: chiarimenti su procedura di convalida PEC (link 7 giorni).",
+    "ai_analysis": {
+      "impact": "medio",
+      "targets": [],
+      "actions": []
+    },
+    "diff_blocks": [
+      {
+        "type": "insert",
+        "context_pre": [
+          "mentre i soggetti essenziali sono tenuti ad adottare le misure di sicurezza riportate nell\u2019",
+          "allegato 2",
+          "della medesima determina."
+        ],
+        "before": [],
+        "after": [
+          "Si segnala che l\u2019Agenzia ha pubblicato le",
+          "Linee guida NIS - Specifiche di base - Guida alla lettura",
+          "con le quali sono fornite indicazioni per agevolare la comprensione e l\u2019interpretazione delle specifiche di base degli allegati tecnici."
+        ],
+        "context_post": [
+          "MSB.3 Qual \u00e8 il termine per l\u2019adozione delle misure di sicurezza di base?",
+          "Il termine per l\u2019adozione delle misure di sicurezza di base si configura differentemente a seconda che il soggetto sia stato inserito nell\u2019elenco dei soggetti NIS per la prima volta nel corso dell\u2019anno solare 2025 o dell\u2019anno solare 2026. In dettaglio:",
+          "per i soggetti inseriti nell\u2019elenco dei soggetti NIS nel corso dell\u2019anno solare 2025, il termine \u00e8 fissato in diciotto mesi dalla ricezione da parte del soggetto della comunicazione di inserimento nell\u2019elenco;"
+        ]
+      },
+      {
+        "type": "insert",
+        "context_pre": [
+          ", per i soggetti importanti, e nell\u2019",
+          "allegato 4",
+          ", per i soggetti essenziali."
+        ],
+        "before": [],
+        "after": [
+          "Si segnala che l\u2019Agenzia ha pubblicato:",
+          "le",
+          "Linee guida NIS - Specifiche di base - Guida alla lettura",
+          "con le quali sono fornite indicazioni per agevolare la comprensione e l\u2019interpretazione delle specifiche di base degli allegati tecnici.",
+          "le",
+          "Linee guida NIS - Specifiche di base - Per la definizione del processo di gestione degli incidenti di sicurezza informatica",
+          ", con le quali viene suggerito un modello per il processo di gestione degli incidenti e descritta la relazione tra le fasi del processo e le misure di sicurezza di base;"
+        ],
+        "context_post": [
+          "Infine, rimane sempre ferma la possibilit\u00e0 per i soggetti NIS di notificare, su base volontaria, incidenti non significativi, quasi-incidenti e minacce informatiche.",
+          "ISB.G.2 La causa degli incidenti \u00e8 rilevante per determinare se si tratta di un incidente significativo da notificare allo CSIRT Italia?",
+          "La causa dell\u2019incidente non \u00e8 rilevante per determinare se si tratta di un incidente significativo o meno."
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-12T00:38:37.518811+01:00",
     "date_formatted": "12/11/2026 00:38",
     "additions": [
@@ -43,15 +111,5 @@
         ]
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-28T16:33:59.922306+02:00",
-    "date_formatted": "28/09/2026 16:33",
-    "additions": [
-      "Ti trovi in"
-    ],
-    "removals": [],
-    "ai_summary": "Aggiornamento di navigazione: aggiunta voce 'Ti trovi in' nel percorso breadcrumb.",
-    "is_minor": true
   }
 ]

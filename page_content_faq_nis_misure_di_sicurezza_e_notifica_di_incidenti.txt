@@ -66,6 +66,9 @@ Determinazione ACN 379907 del 19 dicembre 2025
 mentre i soggetti essenziali sono tenuti ad adottare le misure di sicurezza riportate nell’
 allegato 2
 della medesima determina.
+Si segnala che l’Agenzia ha pubblicato le
+Linee guida NIS - Specifiche di base - Guida alla lettura
+con le quali sono fornite indicazioni per agevolare la comprensione e l’interpretazione delle specifiche di base degli allegati tecnici.
 MSB.3 Qual è il termine per l’adozione delle misure di sicurezza di base?
 Il termine per l’adozione delle misure di sicurezza di base si configura differentemente a seconda che il soggetto sia stato inserito nell’elenco dei soggetti NIS per la prima volta nel corso dell’anno solare 2025 o dell’anno solare 2026. In dettaglio:
 per i soggetti inseriti nell’elenco dei soggetti NIS nel corso dell’anno solare 2025, il termine è fissato in diciotto mesi dalla ricezione da parte del soggetto della comunicazione di inserimento nell’elenco;
@@ -147,6 +150,13 @@ allegato 3
 , per i soggetti importanti, e nell’
 allegato 4
 , per i soggetti essenziali.
+Si segnala che l’Agenzia ha pubblicato:
+le
+Linee guida NIS - Specifiche di base - Guida alla lettura
+con le quali sono fornite indicazioni per agevolare la comprensione e l’interpretazione delle specifiche di base degli allegati tecnici.
+le
+Linee guida NIS - Specifiche di base - Per la definizione del processo di gestione degli incidenti di sicurezza informatica
+, con le quali viene suggerito un modello per il processo di gestione degli incidenti e descritta la relazione tra le fasi del processo e le misure di sicurezza di base;
 Infine, rimane sempre ferma la possibilità per i soggetti NIS di notificare, su base volontaria, incidenti non significativi, quasi-incidenti e minacce informatiche.
 ISB.G.2 La causa degli incidenti è rilevante per determinare se si tratta di un incidente significativo da notificare allo CSIRT Italia?
 La causa dell’incidente non è rilevante per determinare se si tratta di un incidente significativo o meno.

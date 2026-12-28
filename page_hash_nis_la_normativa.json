@@ -1,34 +1,37 @@
 {
-  "hash": "e8616483c4e740b9632ef47b0b0abc4eac771d55e9cbfdbe2a2f6852f4c4039e",
-  "last_check": "2026-12-01T03:36:37.595108+01:00",
-  "last_change_date": "2026-11-12T00:39:00.082148+01:00",
-  "last_additions": [
-    "Il nuovo impianto amplia le funzioni del CSIRT Italia e introduce previsioni in materia di gestione delle crisi informatiche, con la definizione del relativo piano e l'istituzionalizzazione della EU Cyber Crises Liaison Organisation Network (EU-CyCLONe) per la gestione coordinata transfrontaliera a livello operativo delle crisi di cybersicurezza su vasta scala."
-  ],
+  "hash": "57b87060727339662e01b91408f355e1efe350592132c89a41c6ee8d41b631d6",
+  "last_check": "2026-12-28T18:12:46.527445+01:00",
+  "last_change_date": "2026-12-28T18:12:46.527315+01:00",
+  "last_additions": [],
   "last_removals": [
-    "Il nuovo impianto amplia le funzioni del CSIRT Italia e introduce previsioni i materia di gestione delle crisi informatiche, con la definizione del relativo piano e l'istituzionalizzazione della EU Cyber Crises Liaison Organisation Network (EU-CyCLONe) per la gestione coordinata transfrontaliera a livello operativo delle crisi di cybersicurezza su vasta scala."
+    "Determinazione ACN 112335/2026",
+    "- Composizione del Tavolo per l\u2019attuazione della disciplina NIS"
   ],
-  "ai_summary": "Aggiornati i contenuti con novit\u00e0 relative a: \"Il nuovo impianto amplia le funzioni del CSIRT Italia e introduce previsioni in materia di gestione delle c...\".",
+  "ai_summary": "Rimossi riferimenti o contenuti archiviati: \"Determinazione ACN 112335/2026\".",
   "is_minor": false,
   "diff_blocks": [
     {
-      "type": "replace",
+      "type": "delete",
       "context_pre": [
-        "Condivisione",
-        "Viene assicurata una pi\u00f9 ampia condivisione a livello europeo, con l\u2019estensione dei compiti del Gruppo di Cooperazione NIS e l\u2019introduzione della revisione tra pari e della mutua assistenza tra Autorit\u00e0 nazionali competenti degli Stati membri.",
-        "Risposta agli incidenti e gestione delle crisi"
+        "Determinazione ACN",
+        ", sentito il",
+        "Tavolo per l'attuazione della disciplina NIS"
       ],
       "before": [
-        "Il nuovo impianto amplia le funzioni del CSIRT Italia e introduce previsioni i materia di gestione delle crisi informatiche, con la definizione del relativo piano e l'istituzionalizzazione della EU Cyber Crises Liaison Organisation Network (EU-CyCLONe) per la gestione coordinata transfrontaliera a livello operativo delle crisi di cybersicurezza su vasta scala."
+        "Determinazione ACN 112335/2026",
+        "- Composizione del Tavolo per l\u2019attuazione della disciplina NIS"
       ],
-      "after": [
-        "Il nuovo impianto amplia le funzioni del CSIRT Italia e introduce previsioni in materia di gestione delle crisi informatiche, con la definizione del relativo piano e l'istituzionalizzazione della EU Cyber Crises Liaison Organisation Network (EU-CyCLONe) per la gestione coordinata transfrontaliera a livello operativo delle crisi di cybersicurezza su vasta scala."
-      ],
+      "after": [],
       "context_post": [
-        "Il nuovo assetto normativo NIS prevede:",
-        "Ambito",
-        "L\u2019indicazione dell'ambito di applicazione e dei  soggetti a cui si applica il decreto (articoli 3 e 6)."
+        "Determinazione ACN 276206 del 16 luglio 2025",
+        "- Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS",
+        "Determinazione ACN"
       ]
     }
-  ]
+  ],
+  "ai_analysis": {
+    "impact": "medio",
+    "targets": [],
+    "actions": []
+  }
 }

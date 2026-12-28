@@ -1,5 +1,41 @@
 [
   {
+    "timestamp": "2026-12-28T18:12:46.526928+01:00",
+    "date_formatted": "28/12/2026 18:12",
+    "additions": [],
+    "removals": [
+      "Determinazione ACN 112335/2026",
+      "- Composizione del Tavolo per l\u2019attuazione della disciplina NIS"
+    ],
+    "is_minor": false,
+    "ai_summary": "Rimossi riferimenti o contenuti archiviati: \"Determinazione ACN 112335/2026\".",
+    "ai_analysis": {
+      "impact": "medio",
+      "targets": [],
+      "actions": []
+    },
+    "diff_blocks": [
+      {
+        "type": "delete",
+        "context_pre": [
+          "Determinazione ACN",
+          ", sentito il",
+          "Tavolo per l'attuazione della disciplina NIS"
+        ],
+        "before": [
+          "Determinazione ACN 112335/2026",
+          "- Composizione del Tavolo per l\u2019attuazione della disciplina NIS"
+        ],
+        "after": [],
+        "context_post": [
+          "Determinazione ACN 276206 del 16 luglio 2025",
+          "- Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS",
+          "Determinazione ACN"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-12T00:39:00.081568+01:00",
     "date_formatted": "12/11/2026 00:39",
     "additions": [
