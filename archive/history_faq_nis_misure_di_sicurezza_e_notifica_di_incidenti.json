@@ -1,5 +1,49 @@
 [
   {
+    "timestamp": "2026-12-29T17:29:17.358631+01:00",
+    "date_formatted": "29/12/2026 17:29",
+    "additions": [
+      "MSB.21. \u00c8 possibile predisporre documentazione comune a pi\u00f9 soggetti NIS appartenenti al medesimo gruppo di imprese?",
+      "Il decreto NIS si applica alle singole persone giuridiche e non ai gruppi di imprese (vds. FAQ AMB.GI.1). Pertanto, l'approvazione dei documenti di cui all'articolo 23, comma 1, lett. a) del decreto NIS - riportati anche nell\u2019appendice C della guida alla lettura delle specifiche di base resta in capo unicamente ed esclusivamente agli organi di amministrazione e direttivi di ciascun soggetto NIS (vds. FAQ ODA.8 e ODA.10).",
+      "Ne consegue che, ad esempio, una policy di gruppo, ancorch\u00e9 unica nel contenuto, deve essere approvata con distinto atto dagli organi di amministrazione e direttivi di ciascun soggetto NIS cui si applica.",
+      "MSB.22. In quale lingua devono essere redatti i documenti richiesti dalla disciplina NIS?",
+      "Il decreto NIS non specifica la lingua in cui devono essere redatti i documenti richiesti dalla disciplina NIS anche al fine di documentare l\u2019attuazione delle misure di sicurezza (vds. FAQ MSB.11). Trattandosi di una norma nazionale \u00e8 evidente che i soggetti NIS debbano essere in condizione di produrre i predetti documenti in lingua italiana. Resta ferma tuttavia la possibilit\u00e0 che tali documenti siano redatti e conservati dal soggetto NIS anche in una lingua diversa dall'italiano, purch\u00e9 si tratti di una delle lingue ufficiali dell'Unione europea e purch\u00e9 i loro contenuti siano comprensibili a chi \u00e8 chiamato ad approvarli e ad applicarli all\u2019interno del soggetto NIS.",
+      "Nell\u2019esercizio delle attivit\u00e0 di monitoraggio, analisi e supporto nonch\u00e9 di vigilanza di cui agli articoli 35 e 36 del decreto NIS, \u00e8 fatta salva la possibilit\u00e0 per l'Agenzia di richiedere la traduzione dei predetti documenti con valore legale."
+    ],
+    "removals": [],
+    "is_minor": false,
+    "ai_summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.21, GI.1, ODA.8]: chiarimenti su procedura di convalida PEC (link 7 giorni).",
+    "ai_analysis": {
+      "impact": "medio",
+      "targets": [],
+      "actions": []
+    },
+    "diff_blocks": [
+      {
+        "type": "insert",
+        "context_pre": [
+          "La misura PR.AT-01 richiede di definire, attuare, aggiornare e documentare un piano di formazione che comprenda almeno la pianificazione delle attivit\u00e0 previste e l'indicazione dei contenuti, nonch\u00e9 le eventuali modalit\u00e0 di verifica dell'acquisizione dei contenuti.",
+          "Tale piano deve prevedere, inoltre, ai sensi della misura PR.AT-02, una formazione dedicata al personale con ruoli specializzati. Si evidenzia che tale piano - incluso tra i documenti elencati nell\u2019Appendice C della Guida alla lettura delle specifiche di base - deve essere sottoposto all'approvazione degli organi di amministrazione e direttivi entro il termine per l'adozione delle misure di sicurezza di base (vds. FAQ MSB.3).",
+          "Per l'attuazione delle predette misure non \u00e8 richiesta la completa erogazione della formazione a tutto il personale entro il predetto termine, essendo sufficiente la pianificazione delle attivit\u00e0 formative, purch\u00e9 essa sia concreta e indichi puntualmente le attivit\u00e0 formative previste, i relativi destinatari, i contenuti e preveda tempistiche certe di erogazione."
+        ],
+        "before": [],
+        "after": [
+          "MSB.21. \u00c8 possibile predisporre documentazione comune a pi\u00f9 soggetti NIS appartenenti al medesimo gruppo di imprese?",
+          "Il decreto NIS si applica alle singole persone giuridiche e non ai gruppi di imprese (vds. FAQ AMB.GI.1). Pertanto, l'approvazione dei documenti di cui all'articolo 23, comma 1, lett. a) del decreto NIS - riportati anche nell\u2019appendice C della guida alla lettura delle specifiche di base resta in capo unicamente ed esclusivamente agli organi di amministrazione e direttivi di ciascun soggetto NIS (vds. FAQ ODA.8 e ODA.10).",
+          "Ne consegue che, ad esempio, una policy di gruppo, ancorch\u00e9 unica nel contenuto, deve essere approvata con distinto atto dagli organi di amministrazione e direttivi di ciascun soggetto NIS cui si applica.",
+          "MSB.22. In quale lingua devono essere redatti i documenti richiesti dalla disciplina NIS?",
+          "Il decreto NIS non specifica la lingua in cui devono essere redatti i documenti richiesti dalla disciplina NIS anche al fine di documentare l\u2019attuazione delle misure di sicurezza (vds. FAQ MSB.11). Trattandosi di una norma nazionale \u00e8 evidente che i soggetti NIS debbano essere in condizione di produrre i predetti documenti in lingua italiana. Resta ferma tuttavia la possibilit\u00e0 che tali documenti siano redatti e conservati dal soggetto NIS anche in una lingua diversa dall'italiano, purch\u00e9 si tratti di una delle lingue ufficiali dell'Unione europea e purch\u00e9 i loro contenuti siano comprensibili a chi \u00e8 chiamato ad approvarli e ad applicarli all\u2019interno del soggetto NIS.",
+          "Nell\u2019esercizio delle attivit\u00e0 di monitoraggio, analisi e supporto nonch\u00e9 di vigilanza di cui agli articoli 35 e 36 del decreto NIS, \u00e8 fatta salva la possibilit\u00e0 per l'Agenzia di richiedere la traduzione dei predetti documenti con valore legale."
+        ],
+        "context_post": [
+          "Incidenti significativi di base",
+          "ISB.G.1 Quali incidenti devono essere notificati allo CSIRT Italia?",
+          "Ai sensi del decreto NIS, i soggetti NIS sono tenuti a notificare allo CSIRT Italia gli incidenti che sono considerati significativi. Al fine di semplificare tale valutazione e fornire dei parametri oggettivi, l\u2019Autorit\u00e0 nazionale competente NIS ha definito quattro fattispecie (tre per tutti i soggetti e una ulteriore per i soli soggetti essenziali) che, ove si verifichino, sono considerate incidenti significativi."
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-29T09:08:36.074527+01:00",
     "date_formatted": "29/12/2026 09:08",
     "additions": [

@@ -1,30 +1,34 @@
 {
-  "hash": "e4e7d17da80c75d56e8bfe13be62a51259faf26e4925d8e09a6bcce2c36c6a9c",
-  "last_check": "2026-12-29T09:08:36.075024+01:00",
-  "last_change_date": "2026-12-29T09:08:36.074844+01:00",
+  "hash": "a2eabc92572a3107d0f75049debc2ab7992bc2340a22be1598e9c1529a79a06c",
+  "last_check": "2026-12-29T17:29:17.360355+01:00",
+  "last_change_date": "2026-12-29T17:29:17.360128+01:00",
   "last_additions": [
-    "MSB.20. Cosa si intende per attuazione del piano di formazione di cui alla misura PR.AT-01?",
-    "La misura PR.AT-01 richiede di definire, attuare, aggiornare e documentare un piano di formazione che comprenda almeno la pianificazione delle attivit\u00e0 previste e l'indicazione dei contenuti, nonch\u00e9 le eventuali modalit\u00e0 di verifica dell'acquisizione dei contenuti.",
-    "Tale piano deve prevedere, inoltre, ai sensi della misura PR.AT-02, una formazione dedicata al personale con ruoli specializzati. Si evidenzia che tale piano - incluso tra i documenti elencati nell\u2019Appendice C della Guida alla lettura delle specifiche di base - deve essere sottoposto all'approvazione degli organi di amministrazione e direttivi entro il termine per l'adozione delle misure di sicurezza di base (vds. FAQ MSB.3).",
-    "Per l'attuazione delle predette misure non \u00e8 richiesta la completa erogazione della formazione a tutto il personale entro il predetto termine, essendo sufficiente la pianificazione delle attivit\u00e0 formative, purch\u00e9 essa sia concreta e indichi puntualmente le attivit\u00e0 formative previste, i relativi destinatari, i contenuti e preveda tempistiche certe di erogazione."
+    "MSB.21. \u00c8 possibile predisporre documentazione comune a pi\u00f9 soggetti NIS appartenenti al medesimo gruppo di imprese?",
+    "Il decreto NIS si applica alle singole persone giuridiche e non ai gruppi di imprese (vds. FAQ AMB.GI.1). Pertanto, l'approvazione dei documenti di cui all'articolo 23, comma 1, lett. a) del decreto NIS - riportati anche nell\u2019appendice C della guida alla lettura delle specifiche di base resta in capo unicamente ed esclusivamente agli organi di amministrazione e direttivi di ciascun soggetto NIS (vds. FAQ ODA.8 e ODA.10).",
+    "Ne consegue che, ad esempio, una policy di gruppo, ancorch\u00e9 unica nel contenuto, deve essere approvata con distinto atto dagli organi di amministrazione e direttivi di ciascun soggetto NIS cui si applica.",
+    "MSB.22. In quale lingua devono essere redatti i documenti richiesti dalla disciplina NIS?",
+    "Il decreto NIS non specifica la lingua in cui devono essere redatti i documenti richiesti dalla disciplina NIS anche al fine di documentare l\u2019attuazione delle misure di sicurezza (vds. FAQ MSB.11). Trattandosi di una norma nazionale \u00e8 evidente che i soggetti NIS debbano essere in condizione di produrre i predetti documenti in lingua italiana. Resta ferma tuttavia la possibilit\u00e0 che tali documenti siano redatti e conservati dal soggetto NIS anche in una lingua diversa dall'italiano, purch\u00e9 si tratti di una delle lingue ufficiali dell'Unione europea e purch\u00e9 i loro contenuti siano comprensibili a chi \u00e8 chiamato ad approvarli e ad applicarli all\u2019interno del soggetto NIS.",
+    "Nell\u2019esercizio delle attivit\u00e0 di monitoraggio, analisi e supporto nonch\u00e9 di vigilanza di cui agli articoli 35 e 36 del decreto NIS, \u00e8 fatta salva la possibilit\u00e0 per l'Agenzia di richiedere la traduzione dei predetti documenti con valore legale."
   ],
   "last_removals": [],
-  "ai_summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.20, MSB.3]: chiarimenti su credenziali di accesso (SPID, CIE, CNS, eIDAS), procedura di convalida PEC (link 7 giorni).",
+  "ai_summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.21, GI.1, ODA.8]: chiarimenti su procedura di convalida PEC (link 7 giorni).",
   "is_minor": false,
   "diff_blocks": [
     {
       "type": "insert",
       "context_pre": [
-        "Nei casi in cui l\u2019operatore economico aggiudicatario sia costituito in forma di RTI, le misure di sicurezza dovranno essere soddisfatte dai soli componenti che erogano (anche parzialmente) la prestazione contrattuale che ha impatti sulla sicurezza informatica (vds MSB.8). Ci\u00f2 tenuto conto dei diversi ruoli e delle possibili ripartizioni delle attivit\u00e0 nell\u2019ambito del RTI medesimo, nonch\u00e9 dei principi di accountability, adeguatezza e proporzionalit\u00e0 nella gestione del rischio di cui alla normativa NIS2 e in coerenza con un approccio risk-based.",
-        "MSB.19 Con riferimento ai contratti misti, nei quali coesistano prestazioni di diversa natura \u2014 ad esempio componenti ICT e componenti non ICT \u2014 come devono essere applicati i requisiti delle misure di sicurezza?",
-        "Come indicato nella FAQ MSB.17, l\u2019applicazione dei requisiti di sicurezza deve essere modulata tenendo conto della loro proporzionalit\u00e0, pertinenza e adeguatezza rispetto alle specifiche prestazioni affidate, evitando l\u2019imposizione generalizzata di obblighi non coerenti con la natura dell\u2019affidamento o con il rischio di cybersicurezza concretamente rilevabile."
-      ],
-      "before": [],
-      "after": [
-        "MSB.20. Cosa si intende per attuazione del piano di formazione di cui alla misura PR.AT-01?",
         "La misura PR.AT-01 richiede di definire, attuare, aggiornare e documentare un piano di formazione che comprenda almeno la pianificazione delle attivit\u00e0 previste e l'indicazione dei contenuti, nonch\u00e9 le eventuali modalit\u00e0 di verifica dell'acquisizione dei contenuti.",
         "Tale piano deve prevedere, inoltre, ai sensi della misura PR.AT-02, una formazione dedicata al personale con ruoli specializzati. Si evidenzia che tale piano - incluso tra i documenti elencati nell\u2019Appendice C della Guida alla lettura delle specifiche di base - deve essere sottoposto all'approvazione degli organi di amministrazione e direttivi entro il termine per l'adozione delle misure di sicurezza di base (vds. FAQ MSB.3).",
         "Per l'attuazione delle predette misure non \u00e8 richiesta la completa erogazione della formazione a tutto il personale entro il predetto termine, essendo sufficiente la pianificazione delle attivit\u00e0 formative, purch\u00e9 essa sia concreta e indichi puntualmente le attivit\u00e0 formative previste, i relativi destinatari, i contenuti e preveda tempistiche certe di erogazione."
+      ],
+      "before": [],
+      "after": [
+        "MSB.21. \u00c8 possibile predisporre documentazione comune a pi\u00f9 soggetti NIS appartenenti al medesimo gruppo di imprese?",
+        "Il decreto NIS si applica alle singole persone giuridiche e non ai gruppi di imprese (vds. FAQ AMB.GI.1). Pertanto, l'approvazione dei documenti di cui all'articolo 23, comma 1, lett. a) del decreto NIS - riportati anche nell\u2019appendice C della guida alla lettura delle specifiche di base resta in capo unicamente ed esclusivamente agli organi di amministrazione e direttivi di ciascun soggetto NIS (vds. FAQ ODA.8 e ODA.10).",
+        "Ne consegue che, ad esempio, una policy di gruppo, ancorch\u00e9 unica nel contenuto, deve essere approvata con distinto atto dagli organi di amministrazione e direttivi di ciascun soggetto NIS cui si applica.",
+        "MSB.22. In quale lingua devono essere redatti i documenti richiesti dalla disciplina NIS?",
+        "Il decreto NIS non specifica la lingua in cui devono essere redatti i documenti richiesti dalla disciplina NIS anche al fine di documentare l\u2019attuazione delle misure di sicurezza (vds. FAQ MSB.11). Trattandosi di una norma nazionale \u00e8 evidente che i soggetti NIS debbano essere in condizione di produrre i predetti documenti in lingua italiana. Resta ferma tuttavia la possibilit\u00e0 che tali documenti siano redatti e conservati dal soggetto NIS anche in una lingua diversa dall'italiano, purch\u00e9 si tratti di una delle lingue ufficiali dell'Unione europea e purch\u00e9 i loro contenuti siano comprensibili a chi \u00e8 chiamato ad approvarli e ad applicarli all\u2019interno del soggetto NIS.",
+        "Nell\u2019esercizio delle attivit\u00e0 di monitoraggio, analisi e supporto nonch\u00e9 di vigilanza di cui agli articoli 35 e 36 del decreto NIS, \u00e8 fatta salva la possibilit\u00e0 per l'Agenzia di richiedere la traduzione dei predetti documenti con valore legale."
       ],
       "context_post": [
         "Incidenti significativi di base",

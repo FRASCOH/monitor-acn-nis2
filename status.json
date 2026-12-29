@@ -1,6 +1,6 @@
 {
-  "last_update": "29/12/2026 09:08",
-  "global_summary": "\u2022 FAQ NIS: Ambito: Aggiornate le FAQ Ambito [GEN.6, REG.1, REG.2]: chiarimenti su procedura di convalida PEC (link 7 giorni).\n\u2022 FAQ NIS: Misure Di Sicurezza E Notifica Di Incidenti: Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.20, MSB.3]: chiarimenti su credenziali di accesso (SPID, CIE, CNS, eIDAS), procedura di convalida PEC (link 7 giorni).\n\u2022 FAQ NIS: Registrazione: Aggiornate le FAQ Registrazione [GE.1, GEN.6, GEN.7] con chiarimenti su: \"Si evidenzia infine che alle organizzazioni registrate e gi\u00e0 presenti nell\u2019elenco dei sogg\".\n\u2022 FAQ NIS: Settori Sottosettori E Tipologie Di Soggetto: Aggiornate le FAQ Settori Sottosettori E Tipologie Di Soggetto [GE.9] con chiarimenti su: \"Resta ferma, in ogni caso, la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta\".",
+  "last_update": "29/12/2026 17:29",
+  "global_summary": "\u2022 FAQ NIS: Ambito: Aggiornate le FAQ Ambito [GE.9]: chiarimenti su procedura di convalida PEC (link 7 giorni).\n\u2022 FAQ NIS: Misure Di Sicurezza E Notifica Di Incidenti: Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.21, GI.1, ODA.8]: chiarimenti su procedura di convalida PEC (link 7 giorni).",
   "scadenze": [
     {
       "id": "timeline_1",
@@ -360,7 +360,7 @@
       "id": "atti_generali",
       "name": "ACN Atti Generali",
       "url": "https://www.acn.gov.it/portale/atti-generali",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
@@ -1439,7 +1439,7 @@
       "id": "avvisi",
       "name": "Avvisi ACN",
       "url": "https://www.acn.gov.it/portale/avvisi",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1453,7 +1453,7 @@
       "id": "faq_nis_aggiornamento_delle_informazioni",
       "name": "FAQ NIS: Aggiornamento Delle Informazioni",
       "url": "https://www.acn.gov.it/portale/faq/nis/aggiornamento-delle-informazioni",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1467,124 +1467,141 @@
       "id": "faq_nis_ambito",
       "name": "FAQ NIS: Ambito",
       "url": "https://www.acn.gov.it/portale/faq/nis/ambito",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Modificato",
       "has_changes": true,
       "has_history": true,
-      "summary": "Aggiornate le FAQ Ambito [GEN.6, REG.1, REG.2]: chiarimenti su procedura di convalida PEC (link 7 giorni).",
+      "summary": "Aggiornate le FAQ Ambito [GE.9]: chiarimenti su procedura di convalida PEC (link 7 giorni).",
       "additions": [
-        "Tali soggetti, alla conclusione della procedura di identificazione di cui all\u2019articolo 3, comma 13, riceveranno una specifica notifica da parte dell\u2019Autorit\u00e0 nazionale competente NIS e di conseguenza dovranno registrarsi sulla piattaforma di ACN (articolo 7, comma 1) (v. FAQ GEN.6, REG.1, REG.2 e AMB.GE.9).",
-        "Resta ferma, in ogni caso, la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuazione ai sensi dell\u2019articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)",
-        "Resta ferma, in ogni caso, la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuazione ai sensi dell\u2019articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)",
-        "AMB.GE.9 In cosa consiste l\u2019individuazione dell\u2019Autorit\u00e0 ai sensi dell\u2019articolo 3, commi 8, 9 e 13, del decreto NIS?",
-        "Ai sensi del combinato disposto dell\u2019articolo 3, commi 8, 9 e 13, nonch\u00e9 dell\u2019articolo 40, comma 4, lettera b), del decreto NIS, l\u2019Autorit\u00e0 nazionale competente NIS pu\u00f2 individuare quali soggetti importanti o essenziali organizzazioni che non ricadono automaticamente nell\u2019ambito di applicazione del decreto NIS.",
-        "L\u2019individuazione ai sensi dell\u2019articolo 3, comma 13, del decreto NIS (c.d. individuazione dell\u2019Autorit\u00e0) avviene su proposta delle Autorit\u00e0 di settore NIS interessate (vds. FAQ GEN.5), sentito il Tavolo per l\u2019attuazione della disciplina NIS.",
-        "Tale potere dell\u2019Autorit\u00e0 nazionale competente NIS, residuale e discrezionale, consente di attrarre nell\u2019ambito di applicazione del decreto NIS le organizzazioni ritenute critiche che altrimenti ne sarebbero escluse per difetto del requisito dimensionale (vds. FAQ AMB.DI.1); o per la non riconducibilit\u00e0 delle loro attivit\u00e0 e servizi alle tipologie di soggetto di cui agli allegati I, II, III e IV del decreto NIS. In tali casi l\u2019individuazione presuppone che ricorra almeno uno dei criteri di cui all\u2019articolo 3, comma 9 del decreto NIS (vds. FAQ AMB.GE.1).",
-        "Con specifico riferimento alle tipologie di soggetto di cui all\u2019allegato IV del decreto NIS, si rappresenta che l\u2019individuazione dell\u2019Autorit\u00e0 costituisce l\u2019unico meccanismo per essere inseriti nell\u2019elenco dei soggetti NIS ai sensi dell\u2019articolo 3, comma 8 del decreto NIS (vds. FAQ A4.1 e A4.2).",
-        "Si precisa, inoltre, che l\u2019individuazione dell\u2019Autorit\u00e0 pu\u00f2 riguardare anche organizzazioni che hanno ricevuto dall\u2019Autorit\u00e0 nazionale competente NIS la comunicazione di non riconducibilit\u00e0 all\u2019ambito di applicazione del decreto NIS o di espunzione dall\u2019elenco dei soggetti NIS. Pertanto, una pregressa valutazione di fuori ambito non preclude la possibilit\u00e0 che una medesima organizzazione venga successivamente inserita dall\u2019Autorit\u00e0 nazionale competente NIS nell\u2019ambito di applicazione NIS, ai sensi dell\u2019articolo 3, commi 8, 9 e 13 del decreto NIS.",
-        "All\u2019esito della procedura di cui all\u2019art. 3, comma 13 del decreto NIS, i soggetti cos\u00ec identificati riceveranno una specifica notifica da parte dell\u2019Autorit\u00e0 nazionale competente NIS, a seguito della quale sar\u00e0 necessario registrarsi sulla piattaforma digitale di ACN e adempiere a tutti gli obblighi previsti dal decreto NIS (vds. FAQ GEN.6). In particolare, in fase di registrazione, tramite la piattaforma digitale, viene chiesto all\u2019organizzazione, individuata ai sensi dell\u2019art. 3, comma 13, di confermare la ricezione della notifica di individuazione da parte dell\u2019Autorit\u00e0 nazionale competente NIS e indicare se ne condivide il contenuto. Qualora l\u2019organizzazione non condivida l\u2019individuazione, \u00e8 possibile formulare osservazioni in merito. In tal caso, l\u2019Autorit\u00e0 di settore NIS interessata procede ad una nuova valutazione rispetto a tale individuazione.",
-        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare quali soggetti importanti o essenziali anche piccole e micro imprese che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 3, comma 9). In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS) (vds. FAQ AMB.GE.9)."
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare quali soggetti importanti o essenziali anche piccole e micro-imprese che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 3 comma 9). In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS) (vds FAQ AMB.GE.9).",
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare ulteriori organizzazioni che operano nei settori di cui agli allegati I, II, III e IV, del decreto NIS (ex. art. 3 comma 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS) (vds FAQ AMB.GE.9).",
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare ulteriori soggetti (pubblici o privati) che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. art.3 comma 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS).",
+        "Con riferimento all\u2019allegato IV del decreto NIS, si evidenzia che le organizzazioni che svolgono esclusivamente attivit\u00e0 riconducibili alle tipologie di soggetto ivi elencate sono tenute ad adempiere agli obblighi previsti dal decreto NIS, a partire dalla registrazione, dalla data di ricezione della notifica di individuazione da parte dell\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate (ex. articolo 3, commi 8 e 13, del decreto NIS) (vds FAQ AMB.GE.9).",
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare organizzazioni europee stabilite sul territorio nazionale che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. art. 3 comma 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex articolo 3, comma 13, del decreto NIS) (vds FAQ AMB.GE.9).",
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare organizzazioni estere stabilite sul territorio nazionale che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. art. 3 comma 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS) (vds FAQ AMB.GE.9)."
       ],
       "removals": [
-        "Tali soggetti, alla conclusione della procedura di identificazione di cui all\u2019articolo 3, comma 13, riceveranno una specifica notifica da parte dell\u2019Autorit\u00e0 nazionale competente NIS e di conseguenza dovranno registrarsi sulla piattaforma di ACN (articolo 7, comma 1) (v. FAQ GEN.6, REG.1 e REG.2).",
-        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare quali soggetti importanti o essenziali anche piccole e micro imprese che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 3, comma 9). In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS)."
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare quali soggetti importanti o essenziali anche piccole e micro-imprese che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9). In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS).",
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare ulteriori organizzazioni che operano nei settori di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS).",
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare ulteriori soggetti (pubblici o privati) che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS).",
+        "Con riferimento all\u2019allegato IV del decreto NIS, si evidenzia che le organizzazioni che svolgono esclusivamente attivit\u00e0 riconducibili alle tipologie di soggetto ivi elencate sono tenute ad adempiere agli obblighi previsti dal decreto NIS, a partire dalla registrazione, dalla data di ricezione della notifica di individuazione da parte dell\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate (ex. articolo 3, commi 8 e 13, del decreto NIS).",
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare organizzazioni europee stabilite sul territorio nazionale che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex articolo 3, comma 13, del decreto NIS).",
+        "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare organizzazioni estere stabilite sul territorio nazionale che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS)."
       ],
       "atti_list": [],
+      "last_change_date": "29/12/2026 17:29",
       "is_minor": false,
       "diff_blocks": [
         {
           "type": "replace",
           "context_pre": [
-            "una perturbazione del servizio fornito dal soggetto potrebbe comportare un rischio sistemico significativo, in particolare per i settori nei quali tale perturbazione potrebbe avere un impatto transfrontaliero;",
-            "il soggetto \u00e8 critico in ragione della sua particolare importanza a livello nazionale o regionale per quel particolare settore o tipo di servizio o per altri settori indipendenti nel territorio dello Stato;",
-            "il soggetto \u00e8 considerato critico ai sensi del decreto legislativo n. 138/2024 quale elemento sistemico della catena di approvvigionamento, anche digitale, di uno o pi\u00f9 soggetti considerati essenziali o importanti."
+            "Inoltre, il decreto NIS si applica alle pubbliche amministrazioni, indipendentemente dalla dimensione dell\u2019ente (in termini di dipendenti e bilancio) elencate nel bilancio consolidato dello Stato (",
+            "elenco ISTAT",
+            ") nelle 15 categorie indicate nell\u2019allegato III del decreto NIS."
           ],
           "before": [
-            "Tali soggetti, alla conclusione della procedura di identificazione di cui all\u2019articolo 3, comma 13, riceveranno una specifica notifica da parte dell\u2019Autorit\u00e0 nazionale competente NIS e di conseguenza dovranno registrarsi sulla piattaforma di ACN (articolo 7, comma 1) (v. FAQ GEN.6, REG.1 e REG.2)."
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare quali soggetti importanti o essenziali anche piccole e micro-imprese che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9). In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS)."
           ],
           "after": [
-            "Tali soggetti, alla conclusione della procedura di identificazione di cui all\u2019articolo 3, comma 13, riceveranno una specifica notifica da parte dell\u2019Autorit\u00e0 nazionale competente NIS e di conseguenza dovranno registrarsi sulla piattaforma di ACN (articolo 7, comma 1) (v. FAQ GEN.6, REG.1, REG.2 e AMB.GE.9)."
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare quali soggetti importanti o essenziali anche piccole e micro-imprese che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 3 comma 9). In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS) (vds FAQ AMB.GE.9)."
           ],
           "context_post": [
-            "AMB.GE.2 Che differenza c\u2019\u00e8 fra soggetti essenziali e importanti?",
-            "A seconda del livello di criticit\u00e0 intrinseca dei settori e delle tipologie di soggetti in relazione al rischio informatico, ai sensi dell\u2019articolo 6 del",
-            "d.lgs. n. 138/2024"
-          ]
-        },
-        {
-          "type": "insert",
-          "context_pre": [
-            "In linea generale, non \u00e8 previsto un meccanismo di propagazione diretta dell\u2019ambito di applicazione del decreto NIS dai soggetti NIS alla loro catena di approvvigionamento.",
-            "Tuttavia, i soggetti NIS, al fine di gestire il rischio informatico che deriva dalla propria catena di approvvigionamento, digitale o meno, dovranno imporre obblighi contrattuali ai propri fornitori.",
-            "Pertanto, le organizzazioni che fanno parte della catena di approvvigionamento di un soggetto NIS dovranno adempiere a degli obblighi contrattuali che derivano dall\u2019applicazione del decreto NIS, ma non sono automaticamente soggetti NIS e non sono pertanto tenuti a rispettare le previsioni di cui al decreto NIS n\u00e9 sono soggetti alle attivit\u00e0 di supervisione dell\u2019Autorit\u00e0 nazionale competente NIS."
-          ],
-          "before": [],
-          "after": [
-            "Resta ferma, in ogni caso, la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuazione ai sensi dell\u2019articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)"
-          ],
-          "context_post": [
-            "AMB.GE.7 Le imprese collegate/associate ad un soggetto NIS rientrano nell\u2019ambito di applicazione della disciplina NIS (articolo 3, comma 10, del decreto NIS)?",
-            "L\u2019articolo 3, comma 10, attrae nell\u2019ambito di applicazione del decreto NIS, indipendentemente dalle loro dimensioni, le organizzazioni (persone giuridiche) che fanno parte di un gruppo di imprese (collegate, associate, etc.) e che esercitano un determinato controllo (lettera a)) o offrono, anche in forma residuale, determinati servizi (lettere b), c) e d)) a soggetti NIS facenti parte del medesimo gruppo.",
-            "In fase di registrazione, tali organizzazioni dovranno dichiarare nei confronti di quali soggetti NIS del gruppo soddisfano i criteri di cui all\u2019articolo 3, comma 10, e nella sezione dedicata all\u2019indicazione delle tipologie di soggetto \u00e8 possibile indicare che l\u2019organizzazione \u00e8 soggetto NIS unicamente in forza dell\u2019articolo 3, comma 10."
-          ]
-        },
-        {
-          "type": "insert",
-          "context_pre": [
-            "AMB.GE.8 Le associazioni datoriali, territoriali o di settore rientrano nell\u2019ambito di applicazione della disciplina NIS?",
-            "Le associazioni datoriali, territoriali o di settore non rientrano automaticamente nell\u2019ambito di applicazione del decreto NIS. Tuttavia, \u00e8 necessario valutare se i servizi offerti alle imprese associate sono riconducibili, o meno, a quelli che caratterizzano le tipologie di soggetto di cui agli allegati I e II.",
-            "In particolare, un\u2019associazione potrebbe rientrare nell\u2019ambito di applicazione qualora eroghi servizi riconducibili ad alcune tipologie di soggetti del settore delle infrastrutture digitali (e.g., fornitore di servizi cloud), servizi gestiti TIC (e.g., fornitore di servizi gestiti) o servizi digitali (e.g., registrar), soddisfacendo i relativi criteri dimensionali di cui all\u2019articolo 3 del decreto NIS. Pertanto, anche per le associazioni, \u00e8 utile svolgere il processo di autovalutazione di cui alla FAQ REG.1 e consultare le FAQ settoriali, considerando che anche un\u2019organizzazione che opera senza scopo di lucro pu\u00f2 rientrare nell\u2019ambito di applicazione."
-          ],
-          "before": [],
-          "after": [
-            "Resta ferma, in ogni caso, la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuazione ai sensi dell\u2019articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)",
-            "AMB.GE.9 In cosa consiste l\u2019individuazione dell\u2019Autorit\u00e0 ai sensi dell\u2019articolo 3, commi 8, 9 e 13, del decreto NIS?",
-            "Ai sensi del combinato disposto dell\u2019articolo 3, commi 8, 9 e 13, nonch\u00e9 dell\u2019articolo 40, comma 4, lettera b), del decreto NIS, l\u2019Autorit\u00e0 nazionale competente NIS pu\u00f2 individuare quali soggetti importanti o essenziali organizzazioni che non ricadono automaticamente nell\u2019ambito di applicazione del decreto NIS.",
-            "L\u2019individuazione ai sensi dell\u2019articolo 3, comma 13, del decreto NIS (c.d. individuazione dell\u2019Autorit\u00e0) avviene su proposta delle Autorit\u00e0 di settore NIS interessate (vds. FAQ GEN.5), sentito il Tavolo per l\u2019attuazione della disciplina NIS.",
-            "Tale potere dell\u2019Autorit\u00e0 nazionale competente NIS, residuale e discrezionale, consente di attrarre nell\u2019ambito di applicazione del decreto NIS le organizzazioni ritenute critiche che altrimenti ne sarebbero escluse per difetto del requisito dimensionale (vds. FAQ AMB.DI.1); o per la non riconducibilit\u00e0 delle loro attivit\u00e0 e servizi alle tipologie di soggetto di cui agli allegati I, II, III e IV del decreto NIS. In tali casi l\u2019individuazione presuppone che ricorra almeno uno dei criteri di cui all\u2019articolo 3, comma 9 del decreto NIS (vds. FAQ AMB.GE.1).",
-            "Con specifico riferimento alle tipologie di soggetto di cui all\u2019allegato IV del decreto NIS, si rappresenta che l\u2019individuazione dell\u2019Autorit\u00e0 costituisce l\u2019unico meccanismo per essere inseriti nell\u2019elenco dei soggetti NIS ai sensi dell\u2019articolo 3, comma 8 del decreto NIS (vds. FAQ A4.1 e A4.2).",
-            "Si precisa, inoltre, che l\u2019individuazione dell\u2019Autorit\u00e0 pu\u00f2 riguardare anche organizzazioni che hanno ricevuto dall\u2019Autorit\u00e0 nazionale competente NIS la comunicazione di non riconducibilit\u00e0 all\u2019ambito di applicazione del decreto NIS o di espunzione dall\u2019elenco dei soggetti NIS. Pertanto, una pregressa valutazione di fuori ambito non preclude la possibilit\u00e0 che una medesima organizzazione venga successivamente inserita dall\u2019Autorit\u00e0 nazionale competente NIS nell\u2019ambito di applicazione NIS, ai sensi dell\u2019articolo 3, commi 8, 9 e 13 del decreto NIS.",
-            "All\u2019esito della procedura di cui all\u2019art. 3, comma 13 del decreto NIS, i soggetti cos\u00ec identificati riceveranno una specifica notifica da parte dell\u2019Autorit\u00e0 nazionale competente NIS, a seguito della quale sar\u00e0 necessario registrarsi sulla piattaforma digitale di ACN e adempiere a tutti gli obblighi previsti dal decreto NIS (vds. FAQ GEN.6). In particolare, in fase di registrazione, tramite la piattaforma digitale, viene chiesto all\u2019organizzazione, individuata ai sensi dell\u2019art. 3, comma 13, di confermare la ricezione della notifica di individuazione da parte dell\u2019Autorit\u00e0 nazionale competente NIS e indicare se ne condivide il contenuto. Qualora l\u2019organizzazione non condivida l\u2019individuazione, \u00e8 possibile formulare osservazioni in merito. In tal caso, l\u2019Autorit\u00e0 di settore NIS interessata procede ad una nuova valutazione rispetto a tale individuazione."
-          ],
-          "context_post": [
-            "Dimensione delle organizzazioni",
-            "AMB.DI.1 Come faccio a sapere se sono una grande, media o piccola impresa?",
-            "Per la definizione di media impresa occorre far riferimento ai requisiti dimensionali indicati nell\u2019articolo 2, paragrafo 1, dell'allegato alla"
+            "AMB.DI.3 Quali medie e grandi imprese rientrano nell\u2019ambito di applicazione della disciplina NIS?",
+            "Tutte le organizzazioni che superano i massimali per le piccole imprese, ai sensi della",
+            "Raccomandazione 2003/361/CE"
           ]
         },
         {
           "type": "replace",
           "context_pre": [
-            "(ovvero sono riconducibili alle categorie delle medie e grandi imprese) che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV rientrano nell\u2019ambito di applicazione del decreto legislativo 134/2024 (cd. decreto NIS).",
-            "Per i gruppi di imprese, si evidenzia l\u2019applicazione dell\u2019articolo 6, paragrafo 2, dell\u2019allegato alla citata Raccomandazione.",
-            "Con riferimento all\u2019allegato IV del decreto NIS, si evidenzia che le organizzazioni (ivi incluse medie e grandi imprese) che svolgono esclusivamente attivit\u00e0 riconducibili alle tipologie di soggetto ivi elencate sono tenute ad adempiere agli obblighi previsti dal decreto NIS, a partire dalla registrazione, dalla data di ricezione della notifica di individuazione da parte dell\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate (ex. articolo 3, commi 8 e 13, del decreto NIS)."
+            "i Comuni che non siano capoluoghi di Regione e con 100.000 abitanti o meno;",
+            "le Unioni di comuni;",
+            "le scuole."
           ],
           "before": [
-            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare quali soggetti importanti o essenziali anche piccole e micro imprese che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 3, comma 9). In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS)."
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare ulteriori organizzazioni che operano nei settori di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS)."
           ],
           "after": [
-            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare quali soggetti importanti o essenziali anche piccole e micro imprese che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 3, comma 9). In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS) (vds. FAQ AMB.GE.9)."
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare ulteriori organizzazioni che operano nei settori di cui agli allegati I, II, III e IV, del decreto NIS (ex. art. 3 comma 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS) (vds FAQ AMB.GE.9)."
           ],
           "context_post": [
-            "Gruppi di imprese",
-            "AMB.GI.1 Le attivit\u00e0 e i servizi infragruppo (tra organizzazioni dello stesso gruppo di imprese, dello stesso consorzio, etc.) rientrano nell\u2019ambito di applicazione della disciplina NIS?",
-            "Tenuto conto che la direttiva e il decreto NIS si applicano alle singole persone giuridiche (legal entities) e non a gruppi di imprese o consorzi (o ad altre aggregazioni di persone giuridiche), ai fini delle valutazioni circa l\u2019ambito di applicazione non sono distinte le attivit\u00e0 e i servizi svolti a favore di organizzazioni dello stesso gruppo di imprese o dello stesso consorzio rispetto a quelli svolti a favore di soggetti esterni al gruppo di imprese o al consorzio."
+            "AMB.PU.2 Quali organizzazioni del settore pubblico rientrano nell\u2019ambito di applicazione della disciplina NIS?",
+            "Oltre alle pubbliche amministrazioni, indipendentemente dalla dimensione dell\u2019ente (in termini di dipendenti e bilancio) elencate nel bilancio consolidato dello Stato (",
+            "elenco ISTAT"
+          ]
+        },
+        {
+          "type": "replace",
+          "context_pre": [
+            "[ex articolo 3, comma 5, lettera d] gestori di registri dei nomi di dominio di primo livello;",
+            "[ex articolo 3, comma 5, lettera d] fornitori di servizi di sistema dei nomi di dominio;",
+            "[ex articolo 3, comma 5, lettera e] fornitori di servizi di registrazione dei nomi di dominio."
+          ],
+          "before": [
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare ulteriori soggetti (pubblici o privati) che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS).",
+            "Con riferimento all\u2019allegato IV del decreto NIS, si evidenzia che le organizzazioni che svolgono esclusivamente attivit\u00e0 riconducibili alle tipologie di soggetto ivi elencate sono tenute ad adempiere agli obblighi previsti dal decreto NIS, a partire dalla registrazione, dalla data di ricezione della notifica di individuazione da parte dell\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate (ex. articolo 3, commi 8 e 13, del decreto NIS)."
+          ],
+          "after": [
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare ulteriori soggetti (pubblici o privati) che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. art.3 comma 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS).",
+            "Con riferimento all\u2019allegato IV del decreto NIS, si evidenzia che le organizzazioni che svolgono esclusivamente attivit\u00e0 riconducibili alle tipologie di soggetto ivi elencate sono tenute ad adempiere agli obblighi previsti dal decreto NIS, a partire dalla registrazione, dalla data di ricezione della notifica di individuazione da parte dell\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate (ex. articolo 3, commi 8 e 13, del decreto NIS) (vds FAQ AMB.GE.9)."
+          ],
+          "context_post": [
+            "Organizzazioni estere",
+            "AMB.ES.1 Quali organizzazioni estere (EU) rientrano nell\u2019ambito di applicazione della disciplina NIS?",
+            "In linea con la Direttiva 2022/2555 (direttiva NIS), il decreto 138/2024 (cd. decreto NIS) si applica a tutte le organizzazioni che soddisfano i criteri di cui all\u2019articolo 3 (in relazione alle dimensioni e alla tipologia di attivit\u00e0 svolta) che sono stabiliti sul territorio nazionale (ex. articolo 5, comma 1, primo periodo, del decreto NIS)."
+          ]
+        },
+        {
+          "type": "replace",
+          "context_pre": [
+            ") \u00e8 da individuarsi tra le sedi di quest\u2019ultima, senza che rilevino a tal fine le imprese a questa collegate (ex articolo 1, comma 1, lettera cc), della",
+            "Determinazione ACN 379887/2025",
+            ") e le relative sedi."
+          ],
+          "before": [
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare organizzazioni europee stabilite sul territorio nazionale che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex articolo 3, comma 13, del decreto NIS)."
+          ],
+          "after": [
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare organizzazioni europee stabilite sul territorio nazionale che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. art. 3 comma 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex articolo 3, comma 13, del decreto NIS) (vds FAQ AMB.GE.9)."
+          ],
+          "context_post": [
+            "AMB.ES.2 Quali soggetti esteri (extra-UE) rientrano nell\u2019ambito di applicazione della disciplina NIS?",
+            "In linea con la Direttiva 2022/2555 (direttiva NIS), il decreto 138/2024 (cd. decreto NIS) si applica a tutte le organizzazioni che soddisfano i criteri di cui all\u2019articolo 3 (in relazione alle dimensioni e alla tipologia di attivit\u00e0 svolta) che sono stabiliti sul territorio nazionale (ex articolo 5, comma 1, primo periodo, del decreto NIS).",
+            "Pertanto, rientrano nell\u2019ambito di applicazione del decreto NIS anche le organizzazioni di diritto estero (extra-UE) che sono stabilite in Italia. Inoltre, qualora una organizzazione sia stabilita in pi\u00f9 Stati membri, \u00e8 possibile che sia soggetta alla giurisdizione di pi\u00f9 Stati membri."
+          ]
+        },
+        {
+          "type": "replace",
+          "context_pre": [
+            "Tuttavia, tenuto conto della natura transfrontaliera di alcune tipologie di soggetti del settore delle infrastrutture digitali e del settore dei servizi digitali, in linea con la direttiva, l\u2019articolo 5 del decreto NIS prevede specifiche eccezioni a quanto illustrato.",
+            "In particolare, i fornitori di reti pubbliche di comunicazione elettronica e i fornitori di servizi di comunicazione elettronica accessibili al pubblico son soggetti alla giurisdizione congiunta di tutti gli Stati membri in cui offrono servizi (ex. articolo 5, comma 1, lettera a).",
+            "Inoltre, i fornitori di servizi di sistema dei nomi di dominio DNS, i registri dei nomi di dominio di primo livello, i soggetti che forniscono servizi di registrazione dei nomi di dominio, i fornitori di servizi di cloud computing, i fornitori di servizi di data center, i fornitori di reti di distribuzione dei contenuti, i fornitori di servizi gestiti, i fornitori di servizi di sicurezza gestiti, nonch\u00e9  i fornitori di mercati online, di motori di ricerca online o di piattaforme di servizi di social network, sono sottoposti alla giurisdizione dello Stato membro in cui \u00e8 stato designato il rappresentante nell\u2019Unione (articolo 5, comma 3) se non \u00e8 presente alcuno stabilimento nell\u2019Unione europea."
+          ],
+          "before": [
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare organizzazioni estere stabilite sul territorio nazionale che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. articolo 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS)."
+          ],
+          "after": [
+            "Infine, rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare organizzazioni estere stabilite sul territorio nazionale che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex. art. 3 comma 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex. articolo 3, comma 13, del decreto NIS) (vds FAQ AMB.GE.9)."
+          ],
+          "context_post": [
+            "AMB.ES.3 Quali organizzazioni estere (EU e non EU) non rientrano nell\u2019ambito di applicazione della disciplina NIS ?",
+            "In linea con la direttiva 2022/2555 (Direttiva NIS), il decreto 138/2024 (cd. decreto NIS) si applica a tutte le organizzazioni che soddisfano i criteri di cui all\u2019articolo 3 (in relazione alle dimensioni e alla tipologia di attivit\u00e0 svolta) che sono stabilite sul territorio nazionale (ex articolo 5, comma 1, primo periodo, del decreto NIS).",
+            "Pertanto, in linea generale, non rientrano nell\u2019ambito di applicazione del decreto NIS le organizzazioni che non sono stabilite sul territorio nazionale, salvo alcune eccezioni indicate dall\u2019articolo 5 del decreto NIS, in coerenza con la direttiva e tenuto conto della natura transfrontaliera di alcune tipologie di soggetti del settore delle infrastrutture digitali e del settore dei servizi digitali."
           ]
         }
       ],
-      "ai_summary": "Aggiornate le FAQ Ambito [GEN.6, REG.1, REG.2]: chiarimenti su procedura di convalida PEC (link 7 giorni).",
+      "ai_summary": "Aggiornate le FAQ Ambito [GE.9]: chiarimenti su procedura di convalida PEC (link 7 giorni).",
       "ai_analysis": {
         "impact": "medio",
         "targets": [],
         "actions": []
-      },
-      "last_change_date": "29/12/2026 09:08"
+      }
     },
     {
       "id": "faq_nis_categorizzazione",
       "name": "FAQ NIS: Categorizzazione",
       "url": "https://www.acn.gov.it/portale/faq/nis/categorizzazione",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1598,35 +1615,39 @@
       "id": "faq_nis_misure_di_sicurezza_e_notifica_di_incidenti",
       "name": "FAQ NIS: Misure Di Sicurezza E Notifica Di Incidenti",
       "url": "https://www.acn.gov.it/portale/faq/nis/misure-di-sicurezza-e-notifica-di-incidenti",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Modificato",
       "has_changes": true,
       "has_history": true,
-      "summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.20, MSB.3]: chiarimenti su credenziali di accesso (SPID, CIE, CNS, eIDAS), procedura di convalida PEC (link 7 giorni).",
+      "summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.21, GI.1, ODA.8]: chiarimenti su procedura di convalida PEC (link 7 giorni).",
       "additions": [
-        "MSB.20. Cosa si intende per attuazione del piano di formazione di cui alla misura PR.AT-01?",
-        "La misura PR.AT-01 richiede di definire, attuare, aggiornare e documentare un piano di formazione che comprenda almeno la pianificazione delle attivit\u00e0 previste e l'indicazione dei contenuti, nonch\u00e9 le eventuali modalit\u00e0 di verifica dell'acquisizione dei contenuti.",
-        "Tale piano deve prevedere, inoltre, ai sensi della misura PR.AT-02, una formazione dedicata al personale con ruoli specializzati. Si evidenzia che tale piano - incluso tra i documenti elencati nell\u2019Appendice C della Guida alla lettura delle specifiche di base - deve essere sottoposto all'approvazione degli organi di amministrazione e direttivi entro il termine per l'adozione delle misure di sicurezza di base (vds. FAQ MSB.3).",
-        "Per l'attuazione delle predette misure non \u00e8 richiesta la completa erogazione della formazione a tutto il personale entro il predetto termine, essendo sufficiente la pianificazione delle attivit\u00e0 formative, purch\u00e9 essa sia concreta e indichi puntualmente le attivit\u00e0 formative previste, i relativi destinatari, i contenuti e preveda tempistiche certe di erogazione."
+        "MSB.21. \u00c8 possibile predisporre documentazione comune a pi\u00f9 soggetti NIS appartenenti al medesimo gruppo di imprese?",
+        "Il decreto NIS si applica alle singole persone giuridiche e non ai gruppi di imprese (vds. FAQ AMB.GI.1). Pertanto, l'approvazione dei documenti di cui all'articolo 23, comma 1, lett. a) del decreto NIS - riportati anche nell\u2019appendice C della guida alla lettura delle specifiche di base resta in capo unicamente ed esclusivamente agli organi di amministrazione e direttivi di ciascun soggetto NIS (vds. FAQ ODA.8 e ODA.10).",
+        "Ne consegue che, ad esempio, una policy di gruppo, ancorch\u00e9 unica nel contenuto, deve essere approvata con distinto atto dagli organi di amministrazione e direttivi di ciascun soggetto NIS cui si applica.",
+        "MSB.22. In quale lingua devono essere redatti i documenti richiesti dalla disciplina NIS?",
+        "Il decreto NIS non specifica la lingua in cui devono essere redatti i documenti richiesti dalla disciplina NIS anche al fine di documentare l\u2019attuazione delle misure di sicurezza (vds. FAQ MSB.11). Trattandosi di una norma nazionale \u00e8 evidente che i soggetti NIS debbano essere in condizione di produrre i predetti documenti in lingua italiana. Resta ferma tuttavia la possibilit\u00e0 che tali documenti siano redatti e conservati dal soggetto NIS anche in una lingua diversa dall'italiano, purch\u00e9 si tratti di una delle lingue ufficiali dell'Unione europea e purch\u00e9 i loro contenuti siano comprensibili a chi \u00e8 chiamato ad approvarli e ad applicarli all\u2019interno del soggetto NIS.",
+        "Nell\u2019esercizio delle attivit\u00e0 di monitoraggio, analisi e supporto nonch\u00e9 di vigilanza di cui agli articoli 35 e 36 del decreto NIS, \u00e8 fatta salva la possibilit\u00e0 per l'Agenzia di richiedere la traduzione dei predetti documenti con valore legale."
       ],
       "removals": [],
       "atti_list": [],
-      "last_change_date": "29/12/2026 09:08",
+      "last_change_date": "29/12/2026 17:29",
       "is_minor": false,
       "diff_blocks": [
         {
           "type": "insert",
           "context_pre": [
-            "Nei casi in cui l\u2019operatore economico aggiudicatario sia costituito in forma di RTI, le misure di sicurezza dovranno essere soddisfatte dai soli componenti che erogano (anche parzialmente) la prestazione contrattuale che ha impatti sulla sicurezza informatica (vds MSB.8). Ci\u00f2 tenuto conto dei diversi ruoli e delle possibili ripartizioni delle attivit\u00e0 nell\u2019ambito del RTI medesimo, nonch\u00e9 dei principi di accountability, adeguatezza e proporzionalit\u00e0 nella gestione del rischio di cui alla normativa NIS2 e in coerenza con un approccio risk-based.",
-            "MSB.19 Con riferimento ai contratti misti, nei quali coesistano prestazioni di diversa natura \u2014 ad esempio componenti ICT e componenti non ICT \u2014 come devono essere applicati i requisiti delle misure di sicurezza?",
-            "Come indicato nella FAQ MSB.17, l\u2019applicazione dei requisiti di sicurezza deve essere modulata tenendo conto della loro proporzionalit\u00e0, pertinenza e adeguatezza rispetto alle specifiche prestazioni affidate, evitando l\u2019imposizione generalizzata di obblighi non coerenti con la natura dell\u2019affidamento o con il rischio di cybersicurezza concretamente rilevabile."
-          ],
-          "before": [],
-          "after": [
-            "MSB.20. Cosa si intende per attuazione del piano di formazione di cui alla misura PR.AT-01?",
             "La misura PR.AT-01 richiede di definire, attuare, aggiornare e documentare un piano di formazione che comprenda almeno la pianificazione delle attivit\u00e0 previste e l'indicazione dei contenuti, nonch\u00e9 le eventuali modalit\u00e0 di verifica dell'acquisizione dei contenuti.",
             "Tale piano deve prevedere, inoltre, ai sensi della misura PR.AT-02, una formazione dedicata al personale con ruoli specializzati. Si evidenzia che tale piano - incluso tra i documenti elencati nell\u2019Appendice C della Guida alla lettura delle specifiche di base - deve essere sottoposto all'approvazione degli organi di amministrazione e direttivi entro il termine per l'adozione delle misure di sicurezza di base (vds. FAQ MSB.3).",
             "Per l'attuazione delle predette misure non \u00e8 richiesta la completa erogazione della formazione a tutto il personale entro il predetto termine, essendo sufficiente la pianificazione delle attivit\u00e0 formative, purch\u00e9 essa sia concreta e indichi puntualmente le attivit\u00e0 formative previste, i relativi destinatari, i contenuti e preveda tempistiche certe di erogazione."
+          ],
+          "before": [],
+          "after": [
+            "MSB.21. \u00c8 possibile predisporre documentazione comune a pi\u00f9 soggetti NIS appartenenti al medesimo gruppo di imprese?",
+            "Il decreto NIS si applica alle singole persone giuridiche e non ai gruppi di imprese (vds. FAQ AMB.GI.1). Pertanto, l'approvazione dei documenti di cui all'articolo 23, comma 1, lett. a) del decreto NIS - riportati anche nell\u2019appendice C della guida alla lettura delle specifiche di base resta in capo unicamente ed esclusivamente agli organi di amministrazione e direttivi di ciascun soggetto NIS (vds. FAQ ODA.8 e ODA.10).",
+            "Ne consegue che, ad esempio, una policy di gruppo, ancorch\u00e9 unica nel contenuto, deve essere approvata con distinto atto dagli organi di amministrazione e direttivi di ciascun soggetto NIS cui si applica.",
+            "MSB.22. In quale lingua devono essere redatti i documenti richiesti dalla disciplina NIS?",
+            "Il decreto NIS non specifica la lingua in cui devono essere redatti i documenti richiesti dalla disciplina NIS anche al fine di documentare l\u2019attuazione delle misure di sicurezza (vds. FAQ MSB.11). Trattandosi di una norma nazionale \u00e8 evidente che i soggetti NIS debbano essere in condizione di produrre i predetti documenti in lingua italiana. Resta ferma tuttavia la possibilit\u00e0 che tali documenti siano redatti e conservati dal soggetto NIS anche in una lingua diversa dall'italiano, purch\u00e9 si tratti di una delle lingue ufficiali dell'Unione europea e purch\u00e9 i loro contenuti siano comprensibili a chi \u00e8 chiamato ad approvarli e ad applicarli all\u2019interno del soggetto NIS.",
+            "Nell\u2019esercizio delle attivit\u00e0 di monitoraggio, analisi e supporto nonch\u00e9 di vigilanza di cui agli articoli 35 e 36 del decreto NIS, \u00e8 fatta salva la possibilit\u00e0 per l'Agenzia di richiedere la traduzione dei predetti documenti con valore legale."
           ],
           "context_post": [
             "Incidenti significativi di base",
@@ -1635,7 +1656,7 @@
           ]
         }
       ],
-      "ai_summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.20, MSB.3]: chiarimenti su credenziali di accesso (SPID, CIE, CNS, eIDAS), procedura di convalida PEC (link 7 giorni).",
+      "ai_summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.21, GI.1, ODA.8]: chiarimenti su procedura di convalida PEC (link 7 giorni).",
       "ai_analysis": {
         "impact": "medio",
         "targets": [],
@@ -1646,7 +1667,7 @@
       "id": "faq_nis_monitoraggio_vigilanza_esecuzione",
       "name": "FAQ NIS: Monitoraggio Vigilanza Esecuzione",
       "url": "https://www.acn.gov.it/portale/faq/nis/monitoraggio-vigilanza-esecuzione",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1660,7 +1681,7 @@
       "id": "faq_nis_parent",
       "name": "FAQ NIS (Parent)",
       "url": "https://www.acn.gov.it/portale/faq/nis",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1674,7 +1695,7 @@
       "id": "faq_nis_profili_generali",
       "name": "FAQ NIS: Profili Generali",
       "url": "https://www.acn.gov.it/portale/faq/nis/profili-generali",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1688,8 +1709,8 @@
       "id": "faq_nis_registrazione",
       "name": "FAQ NIS: Registrazione",
       "url": "https://www.acn.gov.it/portale/faq/nis/registrazione",
-      "last_check": "29/12/2026 09:08",
-      "status": "Modificato",
+      "last_check": "29/12/2026 17:29",
+      "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
       "summary": "Aggiornate le FAQ Registrazione [GE.1, GEN.6, GEN.7] con chiarimenti su: \"Si evidenzia infine che alle organizzazioni registrate e gi\u00e0 presenti nell\u2019elenco dei sogg\".",
@@ -1700,7 +1721,7 @@
         "Si evidenzia infine che alle organizzazioni registrate e gi\u00e0 presenti nell\u2019elenco dei soggetti NIS, che non abbiano modificato le informazioni precedentemente condivise, non \u00e8 richiesta la registrazione annuale (gennaio e febbraio di ogni anno). In particolare, esclusivamente in assenza di modifiche rispetto alle informazioni condivise con la dichiarazione sottomessa nell\u2019annualit\u00e0 precedente o con successive dichiarazioni integrative trasmesse nella stessa annualit\u00e0 nell\u2019ambito del procedimento di consolidamento dell\u2019elenco dei soggetti NIS, per tali soggetti non \u00e8 necessario provvedere alla registrazione annuale (v. FAQ v. AMB.GE.1, GEN.6 e GEN.7)."
       ],
       "atti_list": [],
-      "is_minor": false,
+      "last_change_date": "29/12/2026 09:08",
       "diff_blocks": [
         {
           "type": "replace",
@@ -1722,19 +1743,19 @@
           ]
         }
       ],
+      "is_minor": false,
       "ai_summary": "Aggiornate le FAQ Registrazione [GE.1, GEN.6, GEN.7] con chiarimenti su: \"Si evidenzia infine che alle organizzazioni registrate e gi\u00e0 presenti nell\u2019elenco dei sogg\".",
       "ai_analysis": {
         "impact": "medio",
         "targets": [],
         "actions": []
-      },
-      "last_change_date": "29/12/2026 09:08"
+      }
     },
     {
       "id": "faq_nis_ruoli_e_procedure",
       "name": "FAQ NIS: Ruoli E Procedure",
       "url": "https://www.acn.gov.it/portale/faq/nis/ruoli-e-procedure",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -1748,8 +1769,8 @@
       "id": "faq_nis_settori_sottosettori_e_tipologie_di_soggetto",
       "name": "FAQ NIS: Settori Sottosettori E Tipologie Di Soggetto",
       "url": "https://www.acn.gov.it/portale/faq/nis/settori-sottosettori-e-tipologie-di-soggetto",
-      "last_check": "29/12/2026 09:08",
-      "status": "Modificato",
+      "last_check": "29/12/2026 17:29",
+      "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
       "summary": "Aggiornate le FAQ Settori Sottosettori E Tipologie Di Soggetto [GE.9] con chiarimenti su: \"Resta ferma, in ogni caso, la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta\".",
@@ -1777,7 +1798,7 @@
         ", senza necessit\u00e0 di individuazione ai sensi dell\u2019art. 3, comma 13, del medesimo decreto."
       ],
       "atti_list": [],
-      "is_minor": false,
+      "last_change_date": "29/12/2026 09:08",
       "diff_blocks": [
         {
           "type": "insert",
@@ -2043,19 +2064,19 @@
           ]
         }
       ],
+      "is_minor": false,
       "ai_summary": "Aggiornate le FAQ Settori Sottosettori E Tipologie Di Soggetto [GE.9] con chiarimenti su: \"Resta ferma, in ogni caso, la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta\".",
       "ai_analysis": {
         "impact": "medio",
         "targets": [],
         "actions": []
-      },
-      "last_change_date": "29/12/2026 09:08"
+      }
     },
     {
       "id": "global_footer",
       "name": "Footer Globale ACN",
       "url": "https://www.acn.gov.it/portale/atti-generali",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": false,
@@ -2070,7 +2091,7 @@
       "id": "global_header",
       "name": "Header Globale ACN",
       "url": "https://www.acn.gov.it/portale/atti-generali",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2085,7 +2106,7 @@
       "id": "linee_guida",
       "name": "Linee Guida ACN",
       "url": "https://www.acn.gov.it/portale/linee-guida",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2099,7 +2120,7 @@
       "id": "nis_aggiornamento_informazioni",
       "name": "NIS: Aggiornamento Informazioni",
       "url": "https://www.acn.gov.it/portale/nis/aggiornamento-informazioni",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2113,7 +2134,7 @@
       "id": "nis_ambito",
       "name": "NIS: Ambito",
       "url": "https://www.acn.gov.it/portale/nis/ambito",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2127,7 +2148,7 @@
       "id": "nis_faq",
       "name": "NIS: Faq",
       "url": "https://www.acn.gov.it/portale/nis/faq",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2141,7 +2162,7 @@
       "id": "nis_home",
       "name": "NIS Home",
       "url": "https://www.acn.gov.it/portale/nis",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2155,7 +2176,7 @@
       "id": "nis_la_normativa",
       "name": "NIS: La Normativa",
       "url": "https://www.acn.gov.it/portale/nis/la-normativa",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Modificato (Recente)",
       "has_changes": true,
       "has_history": true,
@@ -2659,7 +2680,7 @@
       "id": "nis_modalita_specifiche_base",
       "name": "NIS: Modalita Specifiche Base",
       "url": "https://www.acn.gov.it/portale/nis/modalita-specifiche-base",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2673,7 +2694,7 @@
       "id": "nis_notizie_ed_eventi",
       "name": "NIS: Notizie Ed Eventi",
       "url": "https://www.acn.gov.it/portale/nis/notizie-ed-eventi",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2687,7 +2708,7 @@
       "id": "nis_obblighi",
       "name": "NIS: Obblighi",
       "url": "https://www.acn.gov.it/portale/nis/obblighi",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2701,7 +2722,7 @@
       "id": "nis_registrazione",
       "name": "NIS: Registrazione",
       "url": "https://www.acn.gov.it/portale/nis/registrazione",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2715,7 +2736,7 @@
       "id": "pdf_39f9f139a9",
       "name": "\ud83d\udcc4 PDF: ISTAT_lista_AAPP_30settembre2025_def_2.pdf",
       "url": "https://www.istat.it/wp-content/uploads/2022/10/ISTAT_lista_AAPP_30settembre2025_def_2.pdf",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2729,7 +2750,7 @@
       "id": "pdf_403942e3c6",
       "name": "\ud83d\udcc4 PDF: RegolamentoCloud.pdf",
       "url": "https://www.acn.gov.it/portale/documents/20119/111690/RegolamentoCloud.pdf",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2743,7 +2764,7 @@
       "id": "pdf_80b8113e88",
       "name": "\ud83d\udcc4 PDF: ISTAT_lista_AAPP_30settembre2024.pdf",
       "url": "https://www.istat.it/wp-content/uploads/2022/10/ISTAT_lista_AAPP_30settembre2024.pdf",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2757,7 +2778,7 @@
       "id": "pdf_9a28ca48f3",
       "name": "\ud83d\udcc4 PDF: 1642754054-all1det307acn.pdf",
       "url": "https://assets.innovazione.gov.it/1642754054-all1det307acn.pdf",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2771,7 +2792,7 @@
       "id": "pdf_cb7f4eec7e",
       "name": "\ud83d\udcc4 PDF: 1642694063-det_306_all1_20220118_modello.pdf",
       "url": "https://assets.innovazione.gov.it/1642694063-det_306_all1_20220118_modello.pdf",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,
@@ -2785,7 +2806,7 @@
       "id": "pnrr",
       "name": "PNRR Cybersecurity",
       "url": "https://www.acn.gov.it/portale/pnrr",
-      "last_check": "29/12/2026 09:08",
+      "last_check": "29/12/2026 17:29",
       "status": "Nessuna modifica",
       "has_changes": false,
       "has_history": true,

@@ -6,7 +6,25 @@
     <atom:link href="https://frascoh.github.io/monitor-acn-nis2/feed.xml" rel="self" type="application/rss+xml" />
     <description>Monitoraggio in tempo reale delle variazioni normative ACN e Direttiva NIS2 in Italia.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:08:42 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:29:17 +0100</lastBuildDate>
+    <item>
+      <title>[MEDIO] FAQ NIS: Misure Di Sicurezza E Notifica Di Incidenti</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-faq_nis_misure_di_sicurezza_e_notifica_di_incidenti</link>
+      <guid isPermaLink="false">faq_nis_misure_di_sicurezza_e_notifica_di_incidenti-2026-12-29T17:29:17.358631+01:00</guid>
+      <pubDate>Tue, 29 Dec 2026 17:29:17 +0100</pubDate>
+      <description>Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.21, GI.1, ODA.8]: chiarimenti su procedura di convalida PEC (link 7 giorni).
+Variazioni rilevate: +6 aggiunte / -0 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/faq/nis/misure-di-sicurezza-e-notifica-di-incidenti</description>
+    </item>
+    <item>
+      <title>[MEDIO] FAQ NIS: Ambito</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-faq_nis_ambito</link>
+      <guid isPermaLink="false">faq_nis_ambito-2026-12-29T17:29:17.194921+01:00</guid>
+      <pubDate>Tue, 29 Dec 2026 17:29:17 +0100</pubDate>
+      <description>Aggiornate le FAQ Ambito [GE.9]: chiarimenti su procedura di convalida PEC (link 7 giorni).
+Variazioni rilevate: +6 aggiunte / -6 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/faq/nis/ambito</description>
+    </item>
     <item>
       <title>[MEDIO] FAQ NIS: Settori Sottosettori E Tipologie Di Soggetto</title>
       <link>https://frascoh.github.io/monitor-acn-nis2/#card-faq_nis_settori_sottosettori_e_tipologie_di_soggetto</link>
