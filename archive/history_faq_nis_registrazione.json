@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-29T09:08:37.301392+01:00",
+    "date_formatted": "29/12/2026 09:08",
+    "additions": [
+      "Si evidenzia infine che alle organizzazioni registrate e gi\u00e0 presenti nell\u2019elenco dei soggetti NIS, che non abbiano modificato le informazioni precedentemente condivise, non \u00e8 richiesta la registrazione annuale (gennaio e febbraio di ogni anno). In particolare, esclusivamente in assenza di modifiche rispetto alle informazioni condivise con la dichiarazione sottomessa nell\u2019annualit\u00e0 precedente o con successive dichiarazioni integrative trasmesse nella stessa annualit\u00e0 nell\u2019ambito del procedimento di consolidamento dell\u2019elenco dei soggetti NIS, per tali soggetti non \u00e8 necessario provvedere alla registrazione annuale (v. FAQ v. AMB.GE.1, GEN.6, GEN.7 e AMB.GE.9)."
+    ],
+    "removals": [
+      "Si evidenzia infine che alle organizzazioni registrate e gi\u00e0 presenti nell\u2019elenco dei soggetti NIS, che non abbiano modificato le informazioni precedentemente condivise, non \u00e8 richiesta la registrazione annuale (gennaio e febbraio di ogni anno). In particolare, esclusivamente in assenza di modifiche rispetto alle informazioni condivise con la dichiarazione sottomessa nell\u2019annualit\u00e0 precedente o con successive dichiarazioni integrative trasmesse nella stessa annualit\u00e0 nell\u2019ambito del procedimento di consolidamento dell\u2019elenco dei soggetti NIS, per tali soggetti non \u00e8 necessario provvedere alla registrazione annuale (v. FAQ v. AMB.GE.1, GEN.6 e GEN.7)."
+    ],
+    "is_minor": false,
+    "ai_summary": "Aggiornate le FAQ Registrazione [GE.1, GEN.6, GEN.7] con chiarimenti su: \"Si evidenzia infine che alle organizzazioni registrate e gi\u00e0 presenti nell\u2019elenco dei sogg\".",
+    "ai_analysis": {
+      "impact": "medio",
+      "targets": [],
+      "actions": []
+    },
+    "diff_blocks": [
+      {
+        "type": "replace",
+        "context_pre": [
+          "sono disponibili FAQ settoriali (sezione \u201cSettori, sottosettori e tipologie di soggetto\u201d)",
+          "che forniscono una guida alla lettura dedicata del decreto nonch\u00e9 chiarimenti specifici circa l\u2019ambito di applicazione.",
+          "Per completezza di informazione, si rappresenta che rimane ferma la facolt\u00e0 per l\u2019Autorit\u00e0 nazionale competente NIS, su proposta delle Autorit\u00e0 di settore interessate, di individuare organizzazioni soggette alla giurisdizione nazionale che operano nei settori, sottosettori o che svolgono attivit\u00e0 riconducibili alle tipologie di soggetto di cui agli allegati I, II, III e IV, del decreto NIS (ex articolo 3, comma 9), quali soggetti importanti o essenziali. In tal caso, queste organizzazioni riceveranno una notifica al proprio domicilio digitale (ex articolo 3, comma 13, del decreto NIS)."
+        ],
+        "before": [
+          "Si evidenzia infine che alle organizzazioni registrate e gi\u00e0 presenti nell\u2019elenco dei soggetti NIS, che non abbiano modificato le informazioni precedentemente condivise, non \u00e8 richiesta la registrazione annuale (gennaio e febbraio di ogni anno). In particolare, esclusivamente in assenza di modifiche rispetto alle informazioni condivise con la dichiarazione sottomessa nell\u2019annualit\u00e0 precedente o con successive dichiarazioni integrative trasmesse nella stessa annualit\u00e0 nell\u2019ambito del procedimento di consolidamento dell\u2019elenco dei soggetti NIS, per tali soggetti non \u00e8 necessario provvedere alla registrazione annuale (v. FAQ v. AMB.GE.1, GEN.6 e GEN.7)."
+        ],
+        "after": [
+          "Si evidenzia infine che alle organizzazioni registrate e gi\u00e0 presenti nell\u2019elenco dei soggetti NIS, che non abbiano modificato le informazioni precedentemente condivise, non \u00e8 richiesta la registrazione annuale (gennaio e febbraio di ogni anno). In particolare, esclusivamente in assenza di modifiche rispetto alle informazioni condivise con la dichiarazione sottomessa nell\u2019annualit\u00e0 precedente o con successive dichiarazioni integrative trasmesse nella stessa annualit\u00e0 nell\u2019ambito del procedimento di consolidamento dell\u2019elenco dei soggetti NIS, per tali soggetti non \u00e8 necessario provvedere alla registrazione annuale (v. FAQ v. AMB.GE.1, GEN.6, GEN.7 e AMB.GE.9)."
+        ],
+        "context_post": [
+          "REG.2 Quali sono le scadenze previste per registrarsi sulla piattaforma ACN?",
+          "I soggetti che si riconoscono in uno dei settori/sottosettori/tipologie (v. FAQ AMB.GE.1) previste dal decreto NIS (",
+          "d.lgs. n. 138/2024"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-10-23T18:52:57.825024+02:00",
     "date_formatted": "23/10/2026 18:52",
     "additions": [
@@ -74,24 +112,5 @@
         ]
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-28T16:33:54.248275+02:00",
-    "date_formatted": "28/09/2026 16:33",
-    "additions": [
-      "Ti trovi in"
-    ],
-    "removals": [],
-    "ai_summary": "Aggiornamento di navigazione: aggiunta voce 'Ti trovi in' nel percorso breadcrumb.",
-    "is_minor": true
-  },
-  {
-    "timestamp": "2026-08-11T09:07:27.971518+02:00",
-    "date_formatted": "11/08/2026 09:07",
-    "additions": [
-      "Monitoraggio, vigilanza ed esecuzione"
-    ],
-    "removals": [],
-    "is_minor": true
   }
 ]

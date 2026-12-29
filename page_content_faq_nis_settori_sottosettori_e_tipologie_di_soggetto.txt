@@ -101,11 +101,13 @@ Conseguentemente, le aziende venditrici di energia elettrica a mercato libero a 
 A1.1.a.3 I punti vendita che offrono alla loro clientela punti di ricarica elettrica rientrano nell’ambito di applicazione della nuova disciplina NIS?
 I punti vendita che offrono alla loro clientela punti di ricarica elettrica non rientrano nella definizione della tipologia di soggetto di “gestore di un punto di ricarica responsabili della gestione e del funzionamento di un punto di ricarica che fornisce un servizio di ricarica a utenti finali, anche in nome e per conto di un fornitore di servizi di mobilità”.
 Rientrano in tale definizione solo i soggetti di cui all’articolo 5 del dm MASE n. 106 del 16 marzo 2023, ovvero tutti quei soggetti obbligati a registrarsi sulla Piattaforma nazionale unica dei punti di ricarica per i veicoli a energia elettrica – PUN ai sensi della suddetta norma.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 A1.1.a.4 Tutte le medie e grandi imprese che hanno impianti di produzione da fonti rinnovabili (es. fotovoltaico) rientrano nell’ambito di applicazione della nuova disciplina NIS?
 L’allegato I, settore 1) sotto-settore a) Energia elettrica nel definire, tra le altre, la seguente tipologia di soggetto “produttori quali definiti all’articolo 2, punto 38), della direttiva (UE) 2019/944” non richiama anche l’articolo 2, comma 8, che identifica i cc.dd. prosumer, definiti quali “clienti attivi”.
 Pertanto, alle organizzazioni che non svolgono altre attività riconducibili agli allegati I e II e che rispondono ai requisiti della definizione di “clienti attivi”
 non
 rientrano nell’ambito di applicazione del decreto NIS.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 A1.1.b.1 Quali organizzazioni che operano nel sottosettore Energia/Teleriscaldamento e teleraffrescamento rientrano nell’ambito di applicazione della nuova disciplina NIS?
 Ai sensi del decreto NIS, il sottosettore teleriscaldamento e teleraffrescamento è considerato altamente critico. Rientrano nel suo ambito di applicazione tutte le organizzazioni stabilite sul territorio nazionale che superano i massimali per le piccole imprese stabiliti dalla
 Raccomandazione 2003/361/CE
@@ -133,7 +135,7 @@ i soggetti atti alla gestione delle scorte petrolifere, comprese le scorte di si
 ” ex. articolo 2, lettera f), della direttiva medesima).
 Per completezza di informazione, si rimanda alla FAQ REG.1 che delinea il processo generale di autovalutazione che le organizzazioni sono tenute a svolgere per determinare l’esigenza, o meno, di procedere con la registrazione.
 A1.1.c.2 Nel sotto-settore “petrolio”, di cui al punto 1, lettera c) dell’allegato I al decreto NIS, rientra solo il petrolio greggio o rientrano anche i prodotti raffinati?
-Nel sotto-settore “petrolio”, di cui al punto 1, lettera c) dell’allegato I al decreto NIS, rientra solo il petrolio greggio. Sono fatte salve le eventuali identificazioni governative che l’Autorità ha fatto e intenderà fare.
+Nel sotto-settore “petrolio”, di cui al punto 1, lettera c) dell’allegato I al decreto NIS, rientra solo il petrolio greggio. Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9).
 A1.1.d.1 Quali organizzazioni che operano nel sottosettore Energia/Gas rientrano nell’ambito di applicazione della nuova disciplina NIS?
 Ai sensi del decreto NIS, il sottosettore gas è considerato altamente critico. Rientrano nel suo ambito di applicazione tutte le organizzazioni stabilite sul territorio nazionale che superano i massimali per le piccole imprese stabiliti dalla
 Raccomandazione 2003/361/CE
@@ -174,15 +176,20 @@ A1.1.d.2 Il GNL distribuito liquido tal quale (non rigassificato e non immesso i
 Il GNL trasportato/distribuito in forma liquida, non rigassificato e quindi non immesso in rete,
 non
 rientra nell’ambito di applicazione del decreto legislativo 4 settembre 2024, n. 138.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 A1.1.d.3 Il biometano e il biogas rientrano nel campo di applicazione del decreto NIS?
 Le imprese operanti nel settore della produzione, fornitura, acquisto o, in qualsiasi forma rientrano nell’ambito di applicazione della nuova disciplina NIS, mentre ne sono escluse le imprese operanti nell’ambito del trasporto e della distribuzione di biometano e biogas in forma liquida e non immesso in rete.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 A1.1.d.4 Il Gas di Petrolio Liquefatto (GPL) rientra nel settore Energia, sotto-settore petrolio di cui all’allegato I. punto 1.lettera c), del decreto NIS?
 No.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 A1.1.d.5 Il Gas di Petrolio Liquefatto (GPL) rientra nel settore di cui all’allegato II, punto 3), del decreto NIS “Fabbricazione, produzione e distribuzione di sostanze chimiche”?
 Si richiama quanto indicato nella FAQ A2.3.2, nella quale, in fase di prima applicazione ed in attesa della costituzione di un consenso a livello unionale, è stato evidenziato che i soggetti operanti nel settore della "Fabbricazione, produzione e distribuzione di sostanze chimiche" ma esentati dagli obblighi di registrazione REACH, sono da ritenersi esclusi dall'applicazione della nuova disciplina NIS.
 Per quanto concerne, in particolare, il Gas di Petrolio Liquefatto, pertanto, il soggetto economico non rientrerà nell’ambito di applicazione solo se, in quanto fabbricante/distributore, non tratta alcun prodotto soggetto a registrazione ai sensi REACH.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 A1.1.d.6 I titolari di impianti stradali di distribuzione carburanti - punti vendita GNL e GNC-rientrano nell’ambito di applicazione della nuova disciplina NIS quali imprese fornitrici del metano ai sensi dell’art. 2, punto 8) della direttiva 2009/73/CE?
 I punti di vendita che erogano GNL e GNC per autotrazione non sono considerate imprese fornitrici di gas ai sensi dell’art. 2, punto 8) della direttiva 2009/73/CE e non rientrano quindi nell’ambito di applicazione della nuova disciplina NIS.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 A1.1.e.1 Quali organizzazioni che operano nel sottosettore Energia/Idrogeno rientrano nell’ambito di applicazione della nuova disciplina NIS?
 Ai sensi del decreto NIS, il sottosettore idrogeno è considerato altamente critico. Rientrano nel suo ambito di applicazione tutte le organizzazioni stabilite sul territorio nazionale che superano i massimali per le piccole imprese stabiliti dalla
 Raccomandazione 2003/361/CE
@@ -263,6 +270,7 @@ A1.2.d.2 Nel sottosettore Trasporti/Trasporto su strada, cosa si intende per ges
 Il concetto di “gestori di sistemi di trasporto intelligenti” è assimilato a quello di “fornitori di servizi ITS” di cui all’articolo 4, paragrafo 5, della direttiva (UE) 2010/40. Pertanto, si ritiene
 [1]
 che il decreto NIS non si applica alle medie e grandi imprese del settore trasporti, sottosettore trasporto su strada, per la sola fruizione di servizi ITS forniti da terzi in quanto utenti, anche qualora tali utenti rielaborano a loro volta internamente i dati e i servizi tramite propri sistemi informativi e di rete.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9).
 A1.2.c.1 Quali organizzazioni che operano nel sottosettore Trasporti/Trasporto per vie d’acqua rientrano nell’ambito di applicazione della nuova disciplina NIS?
 Ai sensi del decreto NIS, il sottosettore trasporto per vie d’acqua è considerato altamente critico. Rientrano nel suo ambito di applicazione tutte le organizzazioni stabilite sul territorio nazionale che superano i massimali per le piccole imprese stabiliti dalla
 Raccomandazione 2003/361/CE
@@ -870,6 +878,7 @@ Per completezza di informazione, si rimanda alla FAQ REG.1 che delinea il proces
 A2.6.2 La disciplina NIS si applica a qualsiasi forma di mercato online?
 Il decreto NIS si applica ai soggetti che gestiscono mercati online tramite i quali sono venduti prodotti di terzi, ovvero che offrono (e gestiscono) una piattaforma di mercati online che terzi impiegano per vendere prodotti.
 Al contempo, il decreto NIS non si applica ai soggetti che rivendono propri prodotti tramite un mercato online, proprio o di terzi. Pertanto, la sola vendita online di propri prodotti non implica la riconducibilità all’ambito di applicazione del decreto NIS.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 A2.6.3 La disciplina NIS si applica a tutti i registrar e a tutti i loro agenti? A quali obblighi devono adempiere?
 Il decreto NIS si applica a tutti i soggetti, indipendentemente dalla loro dimensione, che svolgono attività di registrazione di nomi di dominio. In particolare, fermo restando quanto previsto dall’articolo 5 (vds. FAQ A2.6.1), si applica a tutti i registrar soggetti alla giurisdizione nazionale e agli agenti che agiscono per conto di registrar, come un fornitore o un rivenditore di servizi di registrazione per la privacy o di proxy.
 Si evidenzia che, pertanto, sono ricompresi nell’ambito di applicazione anche quegli intermediari tra i clienti e i registrar che non svolgono attività di carattere tecnico ma che raccolgono le informazioni necessarie ad acquistare un nome di dominio.
@@ -880,6 +889,7 @@ Con riferimento alle organizzazioni che svolgono attività di mediazione (ovvero
 Rientrano nell’ambito di applicazione anche quelle organizzazione che, nel mediare la fornitura di servizi digitali, assolvono alla funzione di help desk o service desk tecnici nel contesto della rivendita in quanto possono impattare sulla continuità dei servizi.
 Al contempo, indipendentemente dall’applicabilità del decreto NIS alle organizzazioni che mediano la fornitura di servizi digitali, i fornitori dei servizi mediati sono soggetti alla Direttiva 2022/2555 e, qualora sia applicabile la giurisdizione nazionale, al decreto NIS.
 Fermo restando quanto illustrato nella FAQ A2.6.3, non rientrano nell’ambito di applicazione del decreto NIS, invece, le organizzazioni che svolgono la sola attività di marketing e amministrativa contabile/contrattualistica per la rivendita di servizi digitali.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 Ricerca
 A2.7.1 Quali organizzazioni che operano nel settore Ricerca rientrano nell’ambito di applicazione della disciplina NIS?
 Ai sensi del decreto NIS, il settore ricerca è considerato critico. Rientrano nel suo ambito di applicazione tutte le organizzazioni stabilite sul territorio nazionale che superano i massimali per le piccole imprese stabiliti dalla
@@ -891,7 +901,7 @@ organizzazioni di ricerca
 Per completezza di informazione, si rimanda alla FAQ REG.1 che delinea il processo generale di autovalutazione che le organizzazioni sono tenute a svolgere per determinare l’esigenza, o meno, di procedere con la registrazione.
 A2.7.2 Gli istituti di istruzione che svolgono attività di ricerca rientrano nell’ambito di applicazione della disciplina NIS?
 Nel richiamare la FAQ A2.7.2, con riferimento al settore Ricerca, gli istituti di istruzione – anche qualora svolgano attività di ricerca – non rientrano, in linea generale, nell’ambito di applicazione del decreto NIS.
-Al contempo, rimane ferma, ai sensi dell’articolo 3, commi 8 e 13, e dell’articolo 11, comma 4, lettera b), la facoltà per l’Autorità nazionale compente NIS, su proposta del Ministero dell’università e della ricerca, di individuare quali soggetti NIS essenziali o importanti gli istituti di istruzione che svolgono attività di ricerca (vds. allegato IV del decreto NIS).
+Al contempo, rimane ferma, ai sensi dell’articolo 3, commi 8 e 13, e dell’articolo 11, comma 4, lettera b), la facoltà per l’Autorità nazionale compente NIS, su proposta del Ministero dell’università e della ricerca, di individuare quali soggetti NIS essenziali o importanti gli istituti di istruzione che svolgono attività di ricerca (vds. allegato IV del decreto NIS) (vds. FAQ AMB.GE.9).
 [1] Tali chiarimenti trovano applicazione nelle more della costituzione di un consenso a livello Unionale.
 Amministrazioni centrali, regionali, locali e di altro tipo
 A3.1 Come posso verificare se un soggetto rientra nell'Allegato III?
@@ -921,6 +931,7 @@ Pertanto, non sono soggette all’obbligo di registrazione come Amministrazioni 
 Tuttavia, al pari di ogni altro soggetto, tali Organizzazioni rientrano nell’ambito di applicazione della disciplina NIS ove le attività effettivamente svolte siano riconducibili ad alcuna delle tipologie di soggetto previste dagli Allegati I e II del decreto NIS.
 In particolare, le Aziende Pubbliche di Servizi alla Persona appaiono riconducibili al settore “Sanitario” e alla tipologia di soggetto “Prestatori di assistenza sanitaria quali definiti all'articolo 3, lettera g), della direttiva 2011/24/UE del Parlamento europeo e del Consiglio” ove l’Azienda superi i massimali previsti per la piccola impresa dalla Raccomandazione 2003/361/CE e le attività svolte ricomprendano, anche in via meramente secondaria o residuale, la prestazione di assistenza sanitaria quale definita dall’art. articolo 3, lettera a), della direttiva 2011/24/UE.
 Si invita, dunque, ciascuna Azienda Pubblica di Servizi alla Persona ad effettuare un’approfondita autovalutazione in ordine alla possibile riconducibilità dell’Organizzazione alla predetta tipologia di soggetto, rinviando sul punto alla FAQ REG.1 che delinea il processo generale di autovalutazione che le organizzazioni sono tenute a svolgere per determinare l’esigenza, o meno, di procedere con la registrazione.
+Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta delle Autorità di settore interessate, di individuazione ai sensi dell’articolo 3, commi 8, 9 e 13, del decreto NIS (vds. FAQ AMB.GE.9)
 A3.c.4.3 Le Aziende ospedaliere/ospedaliero-universitarie rientrano nell’ambito di applicazione della disciplina NIS?
 Sì. Le Aziende ospedaliere e le Aziende ospedaliero-universitarie rientrano nell’ambito di applicazione del D.lgs. 4 settembre 2024, n. 138.
 Tali enti operano nel “settore sanitario”, espressamente ricompreso tra i settori ad alta criticità individuati dall’Allegato I del D.lgs. 4 settembre 2024, n. 138. In particolare, la normativa include tra i soggetti rilevanti le strutture che erogano assistenza sanitaria, la cui compromissione potrebbe avere un impatto significativo sulla salute pubblica e sulla continuità dei servizi essenziali.
@@ -958,12 +969,12 @@ Soggetti che forniscono servizi di trasporto pubblico locale;
 Istituti di istruzione che svolgono attività di ricerca;
 Soggetti che svolgono attività di interesse culturale;
 Società in house, società partecipate e società a controllo pubblico, come definite nel decreto legislativo 19 agosto 2016, n.175.
-L’inclusione di tali soggetti avviene esclusivamente mediante provvedimento di identificazione autoritativa, ai sensi dell’articolo 3, comma 13, del decreto NIS.
+L’inclusione di tali soggetti avviene esclusivamente mediante provvedimento di identificazione autoritativa, ai sensi dell’articolo 3, comma 13, del decreto NIS (vds. FAQ AMB.GE.9).
 A4.3.1 Le fondazioni museali o che svolgono attività culturali rientrano nell’ambito di applicazione del decreto NIS?
 Non necessariamente. Tali soggetti sono suscettibili di riconduzione nel novero dei “Soggetti che svolgono attività di interesse culturale” solo ove identificati ai sensi dell’articolo 3, comma 13, del decreto NIS e dall’Allegato IV.
 Resta salva, in ogni caso, la possibilità che tali Organizzazioni rientrino nell’ambito di applicazione del decreto NIS in caso di svolgimento di attività riconducibili a una o più delle tipologie di soggetto previste dagli Allegati I e II del decreto NIS. In tal caso l’obbligo di registrazione ai sensi dell’art. 7, comma 1, del decreto NIS sorge
 ex lege
-, senza necessità di individuazione ai sensi dell’art. 3, comma 13, del medesimo decreto.
+, senza necessità di individuazione ai sensi dell’art. 3, comma 13, del medesimo decreto (vds. FAQ AMB.GE.9).
 A4.3.2 Le biblioteche e i musei che fanno parte del Ministero della Cultura rientrano nell’ambito di applicazione del decreto NIS?
 Le strutture centrali e periferiche del Ministero rientrano già nel perimetro dei soggetti essenziali ai sensi dell’Allegato III, punto 1, del d.lgs. 138/2024.
 L’elenco ex Allegato IV, punto III riguarda esclusivamente soggetti terzi.

@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-29T09:08:36.074527+01:00",
+    "date_formatted": "29/12/2026 09:08",
+    "additions": [
+      "MSB.20. Cosa si intende per attuazione del piano di formazione di cui alla misura PR.AT-01?",
+      "La misura PR.AT-01 richiede di definire, attuare, aggiornare e documentare un piano di formazione che comprenda almeno la pianificazione delle attivit\u00e0 previste e l'indicazione dei contenuti, nonch\u00e9 le eventuali modalit\u00e0 di verifica dell'acquisizione dei contenuti.",
+      "Tale piano deve prevedere, inoltre, ai sensi della misura PR.AT-02, una formazione dedicata al personale con ruoli specializzati. Si evidenzia che tale piano - incluso tra i documenti elencati nell\u2019Appendice C della Guida alla lettura delle specifiche di base - deve essere sottoposto all'approvazione degli organi di amministrazione e direttivi entro il termine per l'adozione delle misure di sicurezza di base (vds. FAQ MSB.3).",
+      "Per l'attuazione delle predette misure non \u00e8 richiesta la completa erogazione della formazione a tutto il personale entro il predetto termine, essendo sufficiente la pianificazione delle attivit\u00e0 formative, purch\u00e9 essa sia concreta e indichi puntualmente le attivit\u00e0 formative previste, i relativi destinatari, i contenuti e preveda tempistiche certe di erogazione."
+    ],
+    "removals": [],
+    "is_minor": false,
+    "ai_summary": "Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.20, MSB.3]: chiarimenti su credenziali di accesso (SPID, CIE, CNS, eIDAS), procedura di convalida PEC (link 7 giorni).",
+    "ai_analysis": {
+      "impact": "medio",
+      "targets": [],
+      "actions": []
+    },
+    "diff_blocks": [
+      {
+        "type": "insert",
+        "context_pre": [
+          "Nei casi in cui l\u2019operatore economico aggiudicatario sia costituito in forma di RTI, le misure di sicurezza dovranno essere soddisfatte dai soli componenti che erogano (anche parzialmente) la prestazione contrattuale che ha impatti sulla sicurezza informatica (vds MSB.8). Ci\u00f2 tenuto conto dei diversi ruoli e delle possibili ripartizioni delle attivit\u00e0 nell\u2019ambito del RTI medesimo, nonch\u00e9 dei principi di accountability, adeguatezza e proporzionalit\u00e0 nella gestione del rischio di cui alla normativa NIS2 e in coerenza con un approccio risk-based.",
+          "MSB.19 Con riferimento ai contratti misti, nei quali coesistano prestazioni di diversa natura \u2014 ad esempio componenti ICT e componenti non ICT \u2014 come devono essere applicati i requisiti delle misure di sicurezza?",
+          "Come indicato nella FAQ MSB.17, l\u2019applicazione dei requisiti di sicurezza deve essere modulata tenendo conto della loro proporzionalit\u00e0, pertinenza e adeguatezza rispetto alle specifiche prestazioni affidate, evitando l\u2019imposizione generalizzata di obblighi non coerenti con la natura dell\u2019affidamento o con il rischio di cybersicurezza concretamente rilevabile."
+        ],
+        "before": [],
+        "after": [
+          "MSB.20. Cosa si intende per attuazione del piano di formazione di cui alla misura PR.AT-01?",
+          "La misura PR.AT-01 richiede di definire, attuare, aggiornare e documentare un piano di formazione che comprenda almeno la pianificazione delle attivit\u00e0 previste e l'indicazione dei contenuti, nonch\u00e9 le eventuali modalit\u00e0 di verifica dell'acquisizione dei contenuti.",
+          "Tale piano deve prevedere, inoltre, ai sensi della misura PR.AT-02, una formazione dedicata al personale con ruoli specializzati. Si evidenzia che tale piano - incluso tra i documenti elencati nell\u2019Appendice C della Guida alla lettura delle specifiche di base - deve essere sottoposto all'approvazione degli organi di amministrazione e direttivi entro il termine per l'adozione delle misure di sicurezza di base (vds. FAQ MSB.3).",
+          "Per l'attuazione delle predette misure non \u00e8 richiesta la completa erogazione della formazione a tutto il personale entro il predetto termine, essendo sufficiente la pianificazione delle attivit\u00e0 formative, purch\u00e9 essa sia concreta e indichi puntualmente le attivit\u00e0 formative previste, i relativi destinatari, i contenuti e preveda tempistiche certe di erogazione."
+        ],
+        "context_post": [
+          "Incidenti significativi di base",
+          "ISB.G.1 Quali incidenti devono essere notificati allo CSIRT Italia?",
+          "Ai sensi del decreto NIS, i soggetti NIS sono tenuti a notificare allo CSIRT Italia gli incidenti che sono considerati significativi. Al fine di semplificare tale valutazione e fornire dei parametri oggettivi, l\u2019Autorit\u00e0 nazionale competente NIS ha definito quattro fattispecie (tre per tutti i soggetti e una ulteriore per i soli soggetti essenziali) che, ove si verifichino, sono considerate incidenti significativi."
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-28T18:12:46.177519+01:00",
     "date_formatted": "28/12/2026 18:12",
     "additions": [

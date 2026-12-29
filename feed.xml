@@ -6,7 +6,43 @@
     <atom:link href="https://frascoh.github.io/monitor-acn-nis2/feed.xml" rel="self" type="application/rss+xml" />
     <description>Monitoraggio in tempo reale delle variazioni normative ACN e Direttiva NIS2 in Italia.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:12:46 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:08:42 +0100</lastBuildDate>
+    <item>
+      <title>[MEDIO] FAQ NIS: Settori Sottosettori E Tipologie Di Soggetto</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-faq_nis_settori_sottosettori_e_tipologie_di_soggetto</link>
+      <guid isPermaLink="false">faq_nis_settori_sottosettori_e_tipologie_di_soggetto-2026-12-29T09:08:42.404569+01:00</guid>
+      <pubDate>Tue, 29 Dec 2026 09:08:42 +0100</pubDate>
+      <description>Aggiornate le FAQ Settori Sottosettori E Tipologie Di Soggetto [GE.9] con chiarimenti su: "Resta ferma, in ogni caso, la facoltà per l’Autorità nazionale competente NIS, su proposta".
+Variazioni rilevate: +15 aggiunte / -4 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/faq/nis/settori-sottosettori-e-tipologie-di-soggetto</description>
+    </item>
+    <item>
+      <title>[MEDIO] FAQ NIS: Registrazione</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-faq_nis_registrazione</link>
+      <guid isPermaLink="false">faq_nis_registrazione-2026-12-29T09:08:37.301392+01:00</guid>
+      <pubDate>Tue, 29 Dec 2026 09:08:37 +0100</pubDate>
+      <description>Aggiornate le FAQ Registrazione [GE.1, GEN.6, GEN.7] con chiarimenti su: "Si evidenzia infine che alle organizzazioni registrate e già presenti nell’elenco dei sogg".
+Variazioni rilevate: +1 aggiunte / -1 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/faq/nis/registrazione</description>
+    </item>
+    <item>
+      <title>[MEDIO] FAQ NIS: Misure Di Sicurezza E Notifica Di Incidenti</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-faq_nis_misure_di_sicurezza_e_notifica_di_incidenti</link>
+      <guid isPermaLink="false">faq_nis_misure_di_sicurezza_e_notifica_di_incidenti-2026-12-29T09:08:36.074527+01:00</guid>
+      <pubDate>Tue, 29 Dec 2026 09:08:36 +0100</pubDate>
+      <description>Aggiornate le FAQ Misure Di Sicurezza E Notifica Di Incidenti [MSB.20, MSB.3]: chiarimenti su credenziali di accesso (SPID, CIE, CNS, eIDAS), procedura di convalida PEC (link 7 giorni).
+Variazioni rilevate: +4 aggiunte / -0 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/faq/nis/misure-di-sicurezza-e-notifica-di-incidenti</description>
+    </item>
+    <item>
+      <title>[MEDIO] FAQ NIS: Ambito</title>
+      <link>https://frascoh.github.io/monitor-acn-nis2/#card-faq_nis_ambito</link>
+      <guid isPermaLink="false">faq_nis_ambito-2026-12-29T09:08:35.897842+01:00</guid>
+      <pubDate>Tue, 29 Dec 2026 09:08:35 +0100</pubDate>
+      <description>Aggiornate le FAQ Ambito [GEN.6, REG.1, REG.2]: chiarimenti su procedura di convalida PEC (link 7 giorni).
+Variazioni rilevate: +11 aggiunte / -2 rimozioni.
+Fonte ufficiale ACN: https://www.acn.gov.it/portale/faq/nis/ambito</description>
+    </item>
     <item>
       <title>[MEDIO] NIS: La Normativa</title>
       <link>https://frascoh.github.io/monitor-acn-nis2/#card-nis_la_normativa</link>
